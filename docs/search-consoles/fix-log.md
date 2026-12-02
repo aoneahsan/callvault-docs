@@ -11,6 +11,13 @@ the home page, then passed. Rendered `/white-label/faq/` at 1440. Live-verified,
 `1d4fdc3`, IndexNow 200): `/white-label/faq` → 301 → 200 with FAQPage; Person, Organization and WebSite on every page;
 `/updates/archive/` carries no noindex; old tag, author and `/docs/developers` URLs land; 0 unslashed sitemap URLs.
 
+**2026-12-02 desktop check:** Google Search Console successfully read the Docs sitemap (62 discovered URLs) and feed
+(6). URL Inspection still says the Docs homepage is **Crawled – currently not indexed** from its 2026-10-01 crawl,
+before these fixes. The live test says the homepage is available to Google and can be indexed. Request indexing
+returned “We had a problem submitting your indexing request. Please try again later”; no successful request or
+indexing result is claimed. Bing URL Inspection says the Docs homepage is indexed, and Bing's sitemap is successful
+with 62 discovered URLs. Yandex lists the property but its sitemap tool is in read-only mode.
+
 | Box | SA | What was wrong (evidence) | Root fix (file) | Contract | Live proof |
 |---|---|---|---|---|---|
 | found · slashed URLs 404 | P26 | `trailingSlash: false` wrote `x.html` | `docusaurus.config.ts` `trailingSlash: true`; sitemap dates compare routes slashless (`routeOf`); ignore patterns gain slashed forms; `static/docs/developers.html` (a hand-made redirect that would 404 slashed) replaced by a redirect entry | fails on any `x.html` page, unslashed canonical or sitemap URL | see Retest |
@@ -27,7 +34,7 @@ the home page, then passed. Rendered `/white-label/faq/` at 1440. Live-verified,
 | 2 · 11 compare pages | the competitor facts are past the 14-day refresh | `/comparison-hub` refresh | re-read each competitor's own pages |
 | 1 · home not indexed | needs a stronger above-the-fold angle (Story Bible copy) | content pass | unique home copy, links in from the app and aoneahsan.com |
 | 6 · 22 other pages | quality and authority signal | content pass | a unique angle per page; two inbound links each |
-| Google re-crawl and Validate fix | console | daily audit | Validate fix |
+| Google re-crawl and Validate fix | the 2026-12-02 request failed in Google's console | connected desktop browser | Retry after the submission error clears; check for a new crawl and indexed state before validation |
 
 ### Retest
 
