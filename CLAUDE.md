@@ -1,15 +1,15 @@
 # CallVault Documentation Site Guide
 
-**Last Updated:** 2026-10-31
+**Last Updated:** 2026-12-02
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), packages latest — 2026-12-02
 
 
 | Context | Value |
 |---|---|
 | Last optimized | 2026-11-06 |
 | Next routine optimization eligible | 2026-12-06 |
-| Guide bytes | 4,575 B |
+| Guide bytes | 4,674 B |
 | Covered subtree | Public Docusaurus repository; dependencies and generated site output excluded |
 | Method | Compact repository router with public product facts resolved from approved sources |
 | Fleet record | `/home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json` |
@@ -57,9 +57,10 @@ write one documentation page.
 ## One-shot verification
 
 ```bash
-corepack enable
+yarn --version
 yarn install --immutable
 yarn typecheck
+yarn lint
 yarn build
 ```
 

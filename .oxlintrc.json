@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": [".docusaurus/**", "build/**", "node_modules/**"],
+  "options": {
+    "typeAware": true
+  },
+  "rules": {
+    "typescript/no-deprecated": "error"
+  }
+}

@@ -10,7 +10,7 @@ The public documentation site for **CallVault** — a personal Android call-reco
 ## 🛠️ Develop&nbsp;[#](#develop)
 
 ```bash
-corepack enable     # use the pinned Yarn version (yarn@4.18.1)
+yarn --version      # use the pinned Yarn version (yarn@4.19.0)
 yarn install --immutable
 yarn start          # local dev server
 ```
@@ -20,6 +20,7 @@ yarn start          # local dev server
 
 ```bash
 yarn typecheck
+yarn lint
 yarn build          # production build — also validates every internal link
 yarn serve          # serve the built site to verify search + rendering
 ```
@@ -38,6 +39,7 @@ test -z "$(git status --porcelain)"
 git fetch o main
 test "$(git rev-parse HEAD)" = "$(git rev-parse o/main)"
 yarn typecheck
+yarn lint
 yarn build
 test -f build/CNAME && test -f build/.nojekyll
 CALLVAULT_PAGES_TEMP="$(mktemp -d)"

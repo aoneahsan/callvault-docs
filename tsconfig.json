@@ -12,6 +12,7 @@
     "moduleResolution": "bundler",
     "module": "esnext",
     "noEmit": true,
+    "strict": true,
     "paths": {
       "@site/*": [
         "./*"

@@ -8,7 +8,6 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
 
-// eslint-disable-next-line @typescript-eslint/no-var-requires
 const structuredData = require('./src/plugins/structured-data.js');
 
 const SITE_URL = 'https://callvault-docs.aoneahsan.com';
@@ -35,7 +34,7 @@ async function blogSourceDays(): Promise<Map<string, string>> {
     const frontMatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(source)?.[1];
     if (!frontMatter) throw new Error(`Blog post has no front matter: ${file}`);
     if (/^(?:draft|unlisted):\s*true\s*$/m.test(frontMatter)) continue;
-    const slug = /^slug:\s*['\"]?([^'\"\r\n]+)['\"]?\s*$/m.exec(frontMatter)?.[1]
+    const slug = /^slug:\s*['"]?([^'"\r\n]+)['"]?\s*$/m.exec(frontMatter)?.[1]
       ?? file.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.mdx?$/, '');
     const route = `/updates/${slug.trim().replace(/^\/+|\/+$/g, '')}`;
     if (days.has(route)) throw new Error(`Duplicate blog sitemap route: ${route}`);
