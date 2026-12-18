@@ -3,8 +3,10 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
-## callvault-docs#1 — docs home Google won't index (projects-finalization-record#2, phase-2026-12-18-homes) + boxes 1, 3, 6 · 2026-12-18 · commit: pending (main session)
-Status: built, deploy pending (main session)
+## callvault-docs#1 — docs home Google won't index (projects-finalization-record#2, phase-2026-12-18-homes) + boxes 1, 3, 6 · 2026-12-18 · commit `b83d7d6` · GitHub Pages `gh-pages` `37bef65`
+Status: **live-verified, google-pending**
+
+Live proof 2026-12-18 (main session): `/`, `/ecosystem/`, `/sitemap.xml`, `/llms.txt` are 200 and byte-identical to `build/`. IndexNow 200.
 
 | Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof (command → result) |
 |---|---|---|---|---|---|
