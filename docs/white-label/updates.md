@@ -21,3 +21,9 @@ Renewals come in 3, 6 and 12 months. A renewal adds its months to the later of t
 ## Without a renewal
 
 Your app keeps running on the last version it received. Nothing is switched off, and your users' recordings stay where they are.
+
+## Related
+
+- [What a white-label CallVault includes](./delivered.md), including the self-update your users get between renewals.
+- [Questions businesses ask before licensing CallVault](./faq.md).
+- [The post announcing CallVault white-label licences](/updates/callvault-white-label).

@@ -19,7 +19,7 @@ Stay on Cube ACR if one of these is you:
 
 Move if these matter more:
 
-- Cube ACR’s Play listing says it contains ads. CallVault has none, free or paid.
+- Cube ACR’s Play listing says it contains ads. No third-party ads in CallVault, free or paid.
 - Your old calls can come along: CallVault imports from a recorder’s folder, though we haven’t tested Cube ACR’s files yet.
 - Backups play in a browser, at work or at home. Its listing doesn’t mention that.
 
@@ -45,5 +45,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+| No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |

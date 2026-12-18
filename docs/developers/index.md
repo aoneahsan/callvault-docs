@@ -83,3 +83,5 @@ Anyone who can sign in to your Google account could otherwise make a key. [Two-s
 ## Every change is emailed
 
 CallVault emails you when a key is made, when an assistant connects, when two-step is turned on or off, when a recovery code is used and when a webhook address is turned off after failing. Each email names where the change came from, like "CallVault app on an Android phone", so one you didn't make stands out.
+
+How the data these keys and assistants read is stored, synced and protected is in [the CallVault architecture section](/architecture).

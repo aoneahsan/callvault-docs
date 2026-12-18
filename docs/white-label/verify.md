@@ -28,3 +28,9 @@ The service reads `https://<domain>/.well-known/callvault-white-label-license.js
 ## Inside the app
 
 A white-label build checks its own licence once when it starts and again when it comes back to the front, never on a timer. If the licence is revoked or doesn't cover the build's domain, the app shows "This licence is not active" with a link to this check. Nothing on the phone is deleted, and an offline phone keeps working.
+
+## Related
+
+- [How a white-label CallVault is set up](./setup.md), including where the licence file is served.
+- [Questions businesses ask before licensing CallVault](./faq.md).
+- [White-label and licensing overview](./index.md).

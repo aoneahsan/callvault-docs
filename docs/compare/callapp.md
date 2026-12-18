@@ -19,7 +19,7 @@ Stay on CallApp if one of these is you:
 Move if these matter more:
 
 - It doesn’t need to be your SMS app or read your address book. It records calls and that’s the whole job.
-- CallApp’s Play listing says it contains ads. Nothing in CallVault is ad-supported.
+- CallApp’s Play listing says it contains ads. No third-party ads in CallVault.
 - Its listing doesn’t mention backing recordings up. CallVault keeps a private copy, if you want one, that plays in a browser.
 
 ## How do you move?
@@ -44,5 +44,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+| No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |

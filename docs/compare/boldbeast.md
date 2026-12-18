@@ -44,5 +44,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | Yes (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+| No third-party ads | Yes | Yes (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |

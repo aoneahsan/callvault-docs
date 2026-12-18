@@ -46,5 +46,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | Not stated on their site |
+| No third-party ads | Yes | Not stated on their site |
 | Open source | No | Yes (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">source</a>) |

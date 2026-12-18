@@ -1,6 +1,6 @@
 # CallVault Documentation Site Guide
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-18
 
 <!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), packages latest — 2026-12-02
 
@@ -30,6 +30,8 @@ this repository. Never preload all pages or the app's internal planning set.
 | `src/css/custom.css` | Brand theme |
 | `src/pages/sitemap.tsx`, `src/pages/feed.tsx` | Human `/sitemap` and `/feed` pages, fed by the `callvault-discovery` plugin data |
 | `static/` | Source images, CNAME, robots, and llms files |
+| `src/components/MoreFromZaions/`, `src/theme/Footer/`, `src/pages/ecosystem.tsx`, `src/data/ecosystem.json` | "More from Zaions" above every footer and `/ecosystem/`, from the vendored roster (never CallVault) |
+| `src/plugins/home-contract.mts` | Docs-home rules of `yarn seo:contract` (words, Start here, guides, FAQPage, footer links, ecosystem, "No third-party ads") |
 | `docusaurus.config.ts`, `sidebars.ts` | Site metadata, plugins, and navigation; inline `callvault-discovery` plugin publishes page data and copies `updates/rss.xml` to `/feed.xml` |
 
 ## Repository rules

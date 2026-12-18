@@ -8,6 +8,8 @@ keywords: [white label call recorder faq, buy call recorder source code]
 
 # White-label FAQ
 
+Short answers here; the longer ones are in [what a white-label CallVault includes](./delivered.md) and [how a white-label CallVault is set up](./setup.md). The [white-label overview](./index.md) compares a licence with a buyout.
+
 ## Do I get the source code with a licence?
 
 No. A licence lets you offer CallVault under your name while we build and run it. The code changes hands only with a [buyout](https://callvault.aoneahsan.com/white-label/buyout).

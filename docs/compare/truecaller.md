@@ -20,7 +20,7 @@ Stay on Truecaller if one of these is you:
 Move if these matter more:
 
 - A recorder and nothing else: it doesn’t need to identify who is calling you, and never reads your address book.
-- Recording is free here. Truecaller lists it under Premium, and its Play listing says the app contains ads; CallVault has none.
+- Recording is free here. Truecaller lists it under Premium, and its Play listing says the app contains ads. No third-party ads in CallVault.
 
 ## How do you move?
 
@@ -44,5 +44,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Yes (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
-| Shows no ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+| No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |

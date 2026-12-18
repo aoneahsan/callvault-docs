@@ -43,5 +43,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.smsrobot.callu&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+| No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.smsrobot.callu&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |

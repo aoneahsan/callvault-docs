@@ -16,3 +16,8 @@ keywords: [white label app setup, rebrand android app domain]
 6. **Your update period starts** on the day you paid, not the day the build went live.
 
 Each deployment serves its licence at `/.well-known/callvault-white-label-license.json`, so anyone can [check it](./verify.md).
+
+## Related
+
+- [What a white-label CallVault includes](./delivered.md): the APK, download page, backup and dashboard you are setting up.
+- [Questions businesses ask before licensing CallVault](./faq.md), from source code to payment.

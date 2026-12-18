@@ -36,6 +36,8 @@ If your phone maker's own recorder does better, or you run a BCR-compatible one,
 
 An import can also carry a contact name, when the recorder that made it saved one. That is the only way a name reaches CallVault, which never reads your address book and never asks to.
 
+Coming from a particular app? [Moving to CallVault from another recorder](/compare) has a step-by-step guide for each of 11 recorders, and says who should stay put.
+
 ## What the labels mean
 
 Every track carries the source CallVault actually found. A track is never labeled "caller" or "other party" unless that is verified, which is why some tracks read as a channel and not as a person.
@@ -49,3 +51,5 @@ Alongside the audio, CallVault stores the call's details: the number, the direct
 ## Complete the next step
 
 Heard what you needed? [Playback and export](/user-guide/playback) covers the tracks and the combined mix. Heard a problem? [Troubleshooting](/reference/troubleshooting) starts with the faint-other-side case.
+
+Not installed yet? [Getting started with CallVault](/getting-started) covers the APK, its checksum and the permissions recording needs.

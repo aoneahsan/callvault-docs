@@ -6,6 +6,7 @@ import type { Config, LoadContext, Plugin } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { themes as prismThemes } from 'prism-react-renderer';
 import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platforms';
+import ecosystemRoster from './src/data/ecosystem.json';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
 
 const structuredData = require('./src/plugins/structured-data.js');
@@ -320,6 +321,8 @@ const config: Config = {
               if (blogDay) return { ...item, lastmod: blogDay };
               // `/apps` lists the released surfaces; it changes when their proof date does.
               if (route === '/apps') return { ...item, lastmod: APPS_LASTMOD };
+              // `/ecosystem` lists the vendored roster; it changes when the roster is vendored again.
+              if (route === '/ecosystem') return { ...item, lastmod: ecosystemRoster.vendoredOn };
               if (route === '/updates') {
                 if (!newestPostDay) throw new Error('Blog index has no dated posts');
                 return { ...item, lastmod: newestPostDay };
@@ -421,6 +424,9 @@ const config: Config = {
         {
           title: 'CallVault',
           items: [
+            { label: 'CallVault website', href: `${APP_URL}/` },
+            { label: 'Pricing', href: `${APP_URL}/pricing` },
+            { label: 'Download the APK', href: platformHref('apk') },
             { label: 'Privacy policy', href: `${APP_URL}/privacy-policy` },
             { label: 'Terms', href: `${APP_URL}/terms` },
             { label: 'Data deletion', href: `${APP_URL}/data-deletion` },
@@ -433,6 +439,7 @@ const config: Config = {
             { label: 'Updates', to: '/updates' },
             { label: 'Feed', to: '/feed' },
             { label: 'Sitemap', to: '/sitemap' },
+            { label: 'More from Zaions', to: '/ecosystem/' },
           ],
         },
       ],

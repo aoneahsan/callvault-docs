@@ -44,5 +44,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | No (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | Not stated on their site |
+| No third-party ads | Yes | Not stated on their site |
 | Open source | No | Not stated on their site |

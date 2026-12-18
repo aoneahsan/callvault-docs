@@ -1,0 +1,30 @@
+{
+  "source": "projects-finalization-record/ecosystem/products.json, rows with showcase: true, minus CallVault",
+  "sourceCommit": "42348988d740248a324334b242199ed9122fab01",
+  "vendoredOn": "2026-12-18",
+  "angle": "The problem each product starts from. Every line is built from the roster's own sourced facts; nothing is added.",
+  "products": [
+    {"id": "smsapp", "name": "SMS App", "url": "https://smsapp.aoneahsan.com", "home": true, "line": "When one message has to reach many Pakistani numbers, it sends from your own Android phone and SIM, and nothing goes until you release the job."},
+    {"id": "netcage", "name": "NetCage", "url": "https://netcage.aoneahsan.com", "home": true, "line": "When one Android app should stay offline, NetCage refuses its Wi-Fi, mobile data or both, on a schedule if you like."},
+    {"id": "native-update", "name": "Native Update", "url": "https://nativeupdate.aoneahsan.com", "home": true, "line": "When a Capacitor app fix can't wait for store review, it ships the new bundle over the air."},
+    {"id": "lifewell", "name": "LifeWell", "url": "https://lifewell.aoneahsan.com", "home": true, "line": "When you want to remember what the people in your life told you and what they like, each one gets a page."},
+    {"id": "trizlink", "name": "Trizlink", "url": "https://trizlink.com", "home": true, "line": "When a link has to change where it goes without changing itself, with a QR code and a bio page beside it."},
+    {"id": "ztools", "name": "ZTools", "url": "https://ztools.zaions.com", "home": true, "line": "When you need to format, convert or encode something quickly, and want to know whether it leaves your browser."},
+    {"id": "clearhire", "name": "ClearHire", "url": "https://clearhire.aoneahsan.com", "home": true, "line": "When a resume has to hold up, a past employer can confirm the company, title and dates beside the line."},
+    {"id": "windowsweep", "name": "windowsweep", "url": "https://windowsweep.aoneahsan.com", "home": true, "line": "When a Windows disk fills with caches and update leftovers, it names every path before removing one."},
+    {"id": "linux-cleanup", "name": "linux-cleanup", "url": "https://linux-cleanup.aoneahsan.com", "home": true, "line": "When a Linux disk fills with caches, it previews each path and runs a dry run before anything goes."},
+    {"id": "video-controls-plus", "name": "Video Controls Plus", "url": "https://vcpeai.aoneahsan.com", "home": true, "line": "When a web video needs slowing down, looping or a timestamped note, without leaving the page."},
+    {"id": "habitforge", "name": "HabitForge", "url": "https://habitforge.aoneahsan.com", "home": true, "line": "When a streak counter isn't enough, your check-ins become a rope that frays where you stopped."},
+    {"id": "achat", "name": "AchatAI", "url": "https://achat.aoneahsan.com", "home": true, "line": "When you want to talk to chosen people without handing out a phone number, or open a room with no account."},
+    {"id": "capacitor-auth-manager", "name": "Capacitor Auth Manager", "url": "https://capacitor-auth-manager-docs.aoneahsan.com", "home": false, "line": "When a Capacitor app needs Google sign-in on web, Android and iOS from one call, with no Firebase."},
+    {"id": "eatthis", "name": "Eat This", "url": "https://eatthis.aoneahsan.com", "home": false, "line": "When you know the nutrient you need but not the food, it searches by nutrient, feeling or time of day."},
+    {"id": "empora", "name": "Empora", "url": "https://empora.aoneahsan.com", "home": false, "line": "When a WooCommerce store needs several add-ons, one WordPress plugin holds them and you switch on what you use."},
+    {"id": "labflow", "name": "LabFlow", "url": "https://labflow.aoneahsan.com", "home": false, "line": "When a diagnostic lab runs on paper and spreadsheets, it tracks orders, samples and results through to release."},
+    {"id": "macleanup", "name": "macleanup", "url": "https://github.com/aoneahsan/macleanup", "home": false, "line": "When a Mac needs cleaning, 28 numbered sections let you look before you run one."},
+    {"id": "pregnancypal", "name": "PregnancyPal", "url": "https://pregnancypal.aoneahsan.com", "home": false, "line": "When the weeks of a pregnancy need a record, it logs blood pressure, symptoms, kicks and visits."},
+    {"id": "rentparty", "name": "RentParty", "url": "https://rentparty.aoneahsan.com", "home": false, "line": "When game night has to stop halfway, the property game pauses and keeps every deed in place."},
+    {"id": "strata-storage", "name": "Strata Storage", "url": "https://stratastorage-docs.aoneahsan.com", "home": false, "line": "When an app stores data in several places, one API covers localStorage, IndexedDB, cookies and native storage."},
+    {"id": "tilawah", "name": "Tilawah", "url": "https://tilawah.aoneahsan.com", "home": false, "line": "When learning Quran recitation, recorded Tajweed and Tafseer lessons sit beside live one-on-one sessions."},
+    {"id": "waylock", "name": "Waylock", "url": "https://waylock.aoneahsan.com", "home": false, "line": "When a day has many stops, it puts them in order and opens the route in Google Maps. In internal testing, no public install yet."}
+  ]
+}

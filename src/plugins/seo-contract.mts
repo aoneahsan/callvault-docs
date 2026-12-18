@@ -14,6 +14,7 @@
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {homeProblems} from './home-contract.mts';
 import {type Redirect, seoRedirects} from './seo-redirects.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
@@ -129,6 +130,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const redirects = seoRedirects(siteDir);
   const skip = new Set(locales);
   problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip}));
+  problems.push(...homeProblems(buildDir, config));
   for (const locale of builtLocales) {
     problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects, skip: new Set()}));
   }

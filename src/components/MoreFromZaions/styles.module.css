@@ -1,0 +1,13 @@
+/** "More from Zaions": a band in the inverse of the docs surface, in CallVault's own teal. */
+.section { padding: 2.5rem 0; background: var(--ifm-color-primary-darkest); color: #edf9f9; }
+[data-theme='dark'] .section { background: #d4eff0; color: #0d3e4a; }
+.heading { margin: 0 0 .4rem; color: inherit; font-size: 1.5rem; }
+.intro { max-width: 44rem; margin: 0 0 1.25rem; opacity: .9; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .9rem; margin: 0; padding: 0; list-style: none; }
+.card { padding: 1rem 1.1rem; border: 1px solid rgb(255 255 255 / 22%); border-radius: var(--ifm-card-border-radius); }
+[data-theme='dark'] .card { border-color: rgb(13 62 74 / 25%); }
+.name { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.name:hover { color: inherit; }
+.line { margin: .35rem 0 0; font-size: .92rem; opacity: .9; }
+.all { display: inline-block; margin-top: 1.25rem; color: inherit; font-weight: 700; text-decoration: underline; }
+.all:hover { color: inherit; }

@@ -18,7 +18,7 @@ Stay on Call Recorder Automatic if one of these is you:
 
 Move if these matter more:
 
-- Google Play marks this one as containing ads. CallVault shows none on any plan.
+- Google Play marks this one as containing ads. No third-party ads in CallVault, on any plan.
 - CallVault never reads your contacts. It has no caller ID to feed.
 
 ## How do you move?
@@ -43,5 +43,5 @@ Move if these matter more:
 | Plays recordings in a web library | Yes | Not stated on their site |
 | Imports recordings other apps made | Yes | Not stated on their site |
 | Writes a transcript of the call | No | Not stated on their site |
-| Shows no ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+| No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |

@@ -33,3 +33,9 @@ CallVault's platform group is the mobile app. A licence for it covers these part
 - An iPhone app. iPhone doesn't let an ordinary app record calls, so there is no iPhone build. Anything for iPhone users is agreed as custom work.
 - A Google Play listing. The app ships as your own signed APK from your site. If you choose to publish under your own store account, that account and its review are yours.
 - The source code, which changes hands only with a [buyout](https://callvault.aoneahsan.com/white-label/buyout).
+
+## Related
+
+- [How an order becomes a signed build on your domain](./setup.md).
+- [Updates and renewals after the first six months](./updates.md).
+- [White-label and licensing overview](./index.md).

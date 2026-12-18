@@ -57,3 +57,5 @@ Prefer to do it yourself? Download the newer APK from the releases page and chec
 ## What to do next
 
 Read [Permissions and onboarding](/getting-started/permissions), which covers what each item on Capture setup asks for.
+
+Stuck later on? [The CallVault reference section](/reference) holds the FAQ and troubleshooting.

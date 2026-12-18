@@ -35,3 +35,5 @@ A white-label build records the way CallVault does: through the microphone path 
 - [Check a licence](./verify.md)
 - [White-label FAQ](./faq.md)
 - [The licence terms in plain words](https://callvault.aoneahsan.com/white-label/license-terms)
+
+Why the licence exists, and what it means for people who already use CallVault, is in [the post announcing CallVault white-label licences](/updates/callvault-white-label).

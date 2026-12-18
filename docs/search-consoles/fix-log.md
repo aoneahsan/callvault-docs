@@ -3,6 +3,39 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## callvault-docs#1 — docs home Google won't index (projects-finalization-record#2, phase-2026-12-18-homes) + boxes 1, 3, 6 · 2026-12-18 · commit: pending (main session)
+Status: built, deploy pending (main session)
+
+| Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof (command → result) |
+|---|---|---|---|---|---|
+| (A) docs home: intro, Start here, Popular guides, FAQ + FAQPage, last updated, ≥ 500 words | SA-P34/P30 | live `/`: 510 visible words, no Start here, no guide list, no FAQ on the home | `docs/intro.md` rewritten (224-word intro written for the docs reader, 5 steps, 12 guides, 6 questions under "Questions about these docs", "Last updated: 18 December 2026"); `src/plugins/structured-data.js` `faqUnderH2` marks up only the visible H3 questions | `src/plugins/home-contract.mts` `homeProblems`: ≥ 500 visible words, Start here 3-5, guides 8-12, FAQPage 4-6, "Last updated", body links to the product home and `/pricing` | pending deploy; local `build/index.html` 1,349 visible words, FAQPage 6 |
+| (B) More from Zaions + /ecosystem/ in the footer | SA-P35 | 1 sibling host linked | `src/components/MoreFromZaions/index.tsx` (12 products from `src/data/ecosystem.json`, roster commit `42348988`, CallVault excluded twice, do-follow) above the footer on every page through `src/theme/Footer/index.tsx`; `src/pages/ecosystem.tsx` lists all 22 with an ItemList; sitemap lastmod = the roster's `vendoredOn` (`docusaurus.config.ts`) | 8-12 sibling hosts, never CallVault, no nofollow; `/ecosystem/` exists; footer links it | pending deploy |
+| (B) footer: product home, /pricing, download | SA-P35 | footer had no pricing link | `docusaurus.config.ts` footer `CallVault` column: website, Pricing, Download the APK; `More`: More from Zaions | footer links all three | pending deploy |
+| 1 | SA-P34 | home thin | as (A) | as (A) | pending deploy |
+| 3 | SA-P32 | white-label pages not indexed | kept indexable and in the sitemap (owner law); they were already CallVault-specific; each now links its siblings with descriptive anchors (`docs/white-label/*.md`) | existing contract (no noindex) | pending deploy |
+| 6 | SA-P35 | 22 pages with ≤ 1 body inbound link | link mesh: `/architecture/`, `/getting-started/`, `/reference/`, `/updates/`, `/user-guide/search-favorites/`, `/updates/callvault-white-label/`, `/compare/` and the white-label pages now have ≥ 2 body inbound links (home, `developers/index.md`, `install.md`, `recording.md`, `playback.md`, white-label pages) | — | pending deploy |
+| found | owner decision 8 | "It has no ads" (home), "Shows no ads" / "CallVault has none" (compare guides) | "No third-party ads": `docs/intro.md`; compare guides regenerated from the app repo's `competitors.json` | `homeProblems` fails any other ads wording in `build/**/*.{html,txt}` | pending deploy |
+| found | SA-P26 | `static/llms.txt` linked docs pages without the trailing slash; HowTo `url` slashless | `static/llms.txt`, `structured-data.js` howTo url | — | pending deploy |
+
+Fail-before (the extended contract over the 2026-12-02 `build/`): `seo-contract: 25 problem(s)`, first lines `home: 496 visible words (min 500)`, `home: no body link to https://callvault.aoneahsan.com/`, `home: "Start here" has 0 steps (3-5)`, `home: FAQPage has 0 questions (4-6)`, `/ecosystem/ has no page`, `compare/bcr/index.html: says "Shows no ads"`. Pass-after: `yarn build` → `seo-contract: 1 locale(s) pass`.
+
+### Pending
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| deploy + live proof | agents never deploy | main session | render at 1440/390, publish `build/` to `gh-pages`, re-measure `/` with the Googlebot UA, IndexNow for `/`, `/ecosystem/` and the changed pages |
+| 6: the 11 `/compare/<slug>/` guides | each has 1 docs inbound link (the hub) plus the app site's compare page; a "similar recorders" block belongs in the generator `../callvault/tool/compare/build_pages.dart`, which is at the 500-line cap and needs a split first | agent | split the generator, add 3 related guides per page |
+| 6: per-page unique enrichment | a content batch; planned, not executed without owner confirmation | owner → agent | confirm the batch plan in the report |
+| Story GATE 4 for the new home words | owner gate | owner | review `docs/intro.md` and `src/data/ecosystem.json` lines |
+| 2: compare refresh | data checked 2026-11-27, past 14 days | agent | `/comparison-hub` |
+| Google indexing | Google's decision | daily audit | request indexing after deploy |
+
+### Retest
+```bash
+curl -sA 'Mozilla/5.0 (compatible; Googlebot/2.1)' https://callvault-docs.aoneahsan.com/ | python3 -c "import re,sys;s=sys.stdin.read();s=re.sub(r'<!--[\s\S]*?-->',' ',s);s=re.sub(r'<(script|style|svg|noscript)\b[^>]*>[\s\S]*?</\1>',' ',s);print(len([w for w in re.sub(r'<[^>]+>',' ',s).split() if re.search('[A-Za-z0-9]',w)]))"   # >= 500
+curl -s https://callvault-docs.aoneahsan.com/ | grep -o '"FAQPage"\|data-cv-ecosystem\|href=https://callvault.aoneahsan.com/pricing' | sort | uniq -c
+curl -sI https://callvault-docs.aoneahsan.com/ecosystem/ | head -1   # 200
+```
+
 ## callvault-docs#1 — URL-level indexing + AEO fix list · 2026-11-27 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
 Status: boxes 4, 5, 7, 8 and 9 plus the slash switch fixed; 1, 2 and 6 Pending; 3 answered by owner law. `yarn build`

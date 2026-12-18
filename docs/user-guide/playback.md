@@ -35,6 +35,8 @@ Sharing and saving copy the audio out of CallVault's private storage — treat t
 file the way you'd treat any sensitive recording, and keep in mind the
 [call-recording-law notes](/getting-started/legal-disclaimer) if you plan to send it on.
 
+Looking for one call before you play it? [Search and favorites](/user-guide/search-favorites) finds it by number, contact name or note.
+
 ## Delete
 
 Deleting is covered on its own — you can remove a recording from just this device or from

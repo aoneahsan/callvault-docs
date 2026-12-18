@@ -104,6 +104,40 @@ function faqPage(html, route) {
   };
 }
 
+/**
+ * FAQPage for a page whose questions are the H3s under one H2 (the docs home's "Questions about these docs"),
+ * built from the rendered text so the markup can only say what the page shows.
+ */
+function faqUnderH2(html, route, sectionTitle) {
+  const article = articleOf(html);
+  if (!article) return null;
+  const section = h2Sections(article).find((s) => s.heading === sectionTitle);
+  if (!section) return null;
+  const heading = /<h3\b[^>]*>([\s\S]*?)<\/h3>/g;
+  const marks = [];
+  let match;
+  while ((match = heading.exec(section.html)) !== null) {
+    marks.push({name: textOf(match[1]), start: heading.lastIndex, at: match.index});
+  }
+  const questions = marks
+    .map((mark, i) => ({
+      name: mark.name,
+      text: textOf(section.html.slice(mark.start, i + 1 < marks.length ? marks[i + 1].at : section.html.length)),
+    }))
+    .filter((q) => q.name && q.text);
+  if (!questions.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    url: route ? `${SITE}/${route}/` : `${SITE}/`,
+    mainEntity: questions.map((q) => ({
+      '@type': 'Question',
+      name: q.name,
+      acceptedAnswer: {'@type': 'Answer', text: q.text},
+    })),
+  };
+}
+
 function howTo(html) {
   const article = articleOf(html);
   if (!article) return null;
@@ -124,7 +158,7 @@ function howTo(html) {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     name: title,
-    url: `${SITE}/getting-started/install`,
+    url: `${SITE}/getting-started/install/`,
     step: steps,
   };
   if (description) data.description = description;
@@ -136,6 +170,7 @@ const PAGES = [
   ['reference/faq/index.html', (html) => faqPage(html, 'reference/faq')],
   ['white-label/faq/index.html', (html) => faqPage(html, 'white-label/faq')],
   ['getting-started/install/index.html', howTo],
+  ['index.html', (html) => faqUnderH2(html, '', 'Questions about these docs')],
 ];
 
 // Only utility pages: the search screen and the 404. Public pages are never noindex (owner, 2026-11-27); the tag and

@@ -23,27 +23,27 @@
     {
       "id": "phase01",
       "title": "callvault-docs.aoneahsan.com (aoneahsan/callvault-docs#1)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase01.1",
           "title": "1. Home page is not indexed (Crawled - currently not indexed: fetched and rejected). Strengthen it first: unique, specific copy above the fold, links in from the product site / docs / aoneahsan.com project page.",
-          "status": "pending",
-          "note": "Source: aoneahsan/callvault-docs#1, reported 2026-11-27.",
+          "status": "done-locally",
+          "note": "2026-12-18: covered by phase-2026-12-18-homes.1-.3. Original: Source: aoneahsan/callvault-docs#1, reported 2026-11-27.",
           "awaitingUser": false
         },
         {
           "id": "phase01.2",
           "title": "3. 5 /white-label pages not indexed. They are boilerplate repeated across ~25 products. Add <meta name=\"robots\" content=\"noindex,follow\"> and drop them from sitemap.xml (or move the white-label offer to one hub on aoneahsan.com and 301).",
-          "status": "pending",
-          "note": "Source: aoneahsan/callvault-docs#1, reported 2026-11-27.",
+          "status": "done-locally",
+          "note": "2026-12-18: kept indexable and in the sitemap (owner law 2026-11-27). The pages were already CallVault-specific (APK, no iPhone, call recording); each now links its siblings with descriptive anchors (delivered/setup/faq/updates/verify/index all have 4 body inbound links). Original: Source: aoneahsan/callvault-docs#1, reported 2026-11-27.",
           "awaitingUser": false
         },
         {
           "id": "phase01.3",
           "title": "6. 22 other content pages not indexed (full list below). For each: make sure it says something no sister site says, link to it from at least 2 related pages with descriptive anchor text, and keep its lastmod honest.",
-          "status": "pending",
-          "note": "Source: aoneahsan/callvault-docs#1, reported 2026-11-27.",
+          "status": "in_progress",
+          "note": "2026-12-18: link mesh added: architecture, getting-started, reference, updates, user-guide/search-favorites, updates/callvault-white-label and the white-label pages now have >= 2 body inbound links; /compare/ has 2. Pending: the 11 /compare/<slug>/ guides have 1 docs inbound (+ the app site's compare page); per-page unique enrichment is a planned content batch awaiting owner confirmation. Original: Source: aoneahsan/callvault-docs#1, reported 2026-11-27.",
           "awaitingUser": false
         }
       ]
@@ -51,13 +51,13 @@
     {
       "id": "phase02",
       "title": "Tasks (aoneahsan/callvault#1)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase02.1",
           "title": "1. Docs home page not in Google's index (repo: `aoneahsan/callvault-docs`)",
-          "status": "pending",
-          "note": "`https://callvault-docs.aoneahsan.com/` — Crawled - currently not indexed. Indexing will be requested on the next run (today's Google quota is used up). Source: aoneahsan/callvault#1, reported 2026-11-26.",
+          "status": "done-locally",
+          "note": "2026-12-18: same as phase-2026-12-18-homes.1. Original: `https://callvault-docs.aoneahsan.com/` — Crawled - currently not indexed. Indexing will be requested on the next run (today's Google quota is used up). Source: aoneahsan/callvault#1, reported 2026-11-26.",
           "awaitingUser": false
         }
       ]
@@ -65,27 +65,27 @@
     {
       "id": "phase-2026-12-18-homes",
       "title": "Home pages Google won't index: (A) content, (B) cross-linking (aoneahsan/projects-finalization-record#2)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase-2026-12-18-homes.1",
           "title": "(A) Docs home: 150-250 word unique intro, 'Start here' (3-5 steps), 'Popular guides' (8-12 links with one-line descriptions), FAQ 4-6 Qs + FAQPage JSON-LD, last-updated date; at least 500 visible words (now 510)",
-          "status": "pending",
-          "note": "Don't copy the product home's text. Spec in projects-finalization-record#2 section (A). Page: https://callvault-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "status": "done-locally",
+          "note": "2026-12-18: docs/intro.md rewritten: 224-word intro (docs angle, not the product home), Start here (5 steps), Popular guides (12), FAQ 6 under 'Questions about these docs' with FAQPage from src/plugins/structured-data.js faqUnderH2, Last updated 18 December 2026; built home 1,349 visible words. Deploy pending (main session). Original: Don't copy the product home's text. Spec in projects-finalization-record#2 section (A). Page: https://callvault-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
           "awaitingUser": false
         },
         {
           "id": "phase-2026-12-18-homes.2",
           "title": "(B) Add a server-rendered 'More apps by Ahsan Mahmood' block (8-12 sibling products, name + one line + link) and an /ecosystem page linked from the footer (links to our other sites today: 1 hosts)",
-          "status": "pending",
-          "note": "Copy the Empora / Native Update /ecosystem pattern. Every product home with ~20 ecosystem links is indexed except linux-cleanup. Page: https://callvault-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "status": "done-locally",
+          "note": "2026-12-18: src/components/MoreFromZaions (12 siblings, roster vendored in src/data/ecosystem.json, CallVault excluded) above the footer on every page via src/theme/Footer; /ecosystem/ (src/pages/ecosystem.tsx, all 22, ItemList) linked from the footer. Original: Copy the Empora / Native Update /ecosystem pattern. Every product home with ~20 ecosystem links is indexed except linux-cleanup. Page: https://callvault-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
           "awaitingUser": false
         },
         {
           "id": "phase-2026-12-18-homes.3",
           "title": "(B) Docs footer/sidebar: links to the product home, /pricing and the download page",
-          "status": "pending",
-          "note": "Page: https://callvault-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "status": "done-locally",
+          "note": "2026-12-18: footer CallVault column adds the website, Pricing and Download the APK; More column adds More from Zaions. Original: Page: https://callvault-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
           "awaitingUser": false
         }
       ]
@@ -96,6 +96,11 @@
       "date": "2026-12-18",
       "phase": "phase-2026-12-18-homes",
       "summary": "Owner decision: fix unindexed home pages via content, then cross-linking, then off-page; master issue aoneahsan/projects-finalization-record#2."
+    },
+    {
+      "date": "2026-12-18",
+      "phase": "phase-2026-12-18-homes",
+      "summary": "Docs home rewritten, More from Zaions + /ecosystem/, footer links, FAQPage on the home, link mesh for the listed pages, No third-party ads wording; seo:contract extended (src/plugins/home-contract.mts) and proven to fail on the 2026-12-02 build. Deploy pending in the main session."
     }
   ],
   "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Run the project's typecheck/lint/build, deploy, and re-check the live HTML (view-source, not the rendered DOM). 5) Mark the sub-task complete with a one-line note of what changed, tick the matching checkbox in the source issue and comment there with the evidence. 6) When every sub-task is complete, close the source issue(s). One commit per session."
