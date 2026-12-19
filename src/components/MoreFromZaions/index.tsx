@@ -34,7 +34,7 @@ function Card({product}: {product: Sibling}): ReactNode {
 /**
  * "More from Zaions": the products Ahsan Mahmood builds besides CallVault, rendered at build time so crawlers read it.
  *
- * @param props.all - list every sibling (the `/ecosystem` page) instead of the twelve marked for every page
+ * @param props.all - list every sibling (the `/ecosystem` page) instead of the main ones marked for every page
  * @returns the section
  */
 export default function MoreFromZaions({all = false}: {all?: boolean}): ReactNode {

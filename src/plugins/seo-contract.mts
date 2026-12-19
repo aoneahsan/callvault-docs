@@ -18,6 +18,8 @@ import {homeProblems} from './home-contract.mts';
 import {type Redirect, seoRedirects} from './seo-redirects.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
+/** CallVault's page on the builder's portfolio, linked do-follow from the footer of every page. */
+const PROJECT_PAGE_URL = 'https://aoneahsan.com/projects/com.aoneahsan.callvault';
 
 function htmlFiles(dir: string, base = dir): string[] {
   return readdirSync(dir, {withFileTypes: true}).flatMap((entry) => {
@@ -58,6 +60,10 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
       problems.push('a JSON-LD block does not parse');
     }
   }
+  // Search-audit "raise indexing odds", part 3: every page links the aoneahsan.com project page, do-follow.
+  const projectLink = [...html.matchAll(/<a\s[^>]*>/g)].map(([anchor]) => anchor).find((anchor) => anchor.includes(`href="${PROJECT_PAGE_URL}"`) || anchor.includes(`href=${PROJECT_PAGE_URL}`));
+  if (!projectLink) problems.push('no link to the CallVault project page');
+  else if (/rel=["']?[^"'>]*(?:nofollow|ugc|sponsored)/.test(projectLink)) problems.push('the CallVault project page link is not followed');
   return problems.map((problem) => `${file}: ${problem}`);
 }
 

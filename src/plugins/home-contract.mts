@@ -80,7 +80,7 @@ export function homeProblems(buildDir: string, config: string): string[] {
 
   const eco = /<section[^>]*data-cv-ecosystem[^>]*>([\s\S]*?)<\/section>/.exec(home)?.[1] ?? '';
   const siblings = [...hosts(eco)].filter((host) => host !== 'callvault-docs.aoneahsan.com');
-  if (siblings.length < 8 || siblings.length > 12) problems.push(`home: More from Zaions links ${siblings.length} products (8-12)`);
+  if (siblings.length < 15 || siblings.length > 20) problems.push(`home: More from Zaions links ${siblings.length} products (15-20)`);
   if (hosts(eco).has(new URL(PRODUCT).host)) problems.push('home: More from Zaions lists CallVault itself');
   if (/rel=["']?[^"'>]*nofollow/.test(eco)) problems.push('home: More from Zaions marks our own links nofollow');
   const ecoPage = path.join(buildDir, 'ecosystem', 'index.html');

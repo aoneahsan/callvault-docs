@@ -3,6 +3,22 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## 2026-12-19 — "More from Zaions" in the owner's order
+
+The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.
+
+The build's contract counts the band's followed product links, so a short or missing band stops the build. Retest: open the home page without scripts and compare the band with the roster's `mainOrder`.
+
+## 2026-12-19 — aoneahsan/callvault-docs#1 (raise indexing odds, part 3): link to the aoneahsan.com project page
+
+**Why.** The search audit's "raise indexing odds" box asks that product, docs and the aoneahsan.com project page link each other both ways with descriptive anchors. The project page (`https://aoneahsan.com/projects/com.aoneahsan.callvault`, 200) had no link back from the docs.
+
+**Fix.** Footer column "More": "The CallVault project page" (`docusaurus.config.ts:443`), so every page carries it, do-follow.
+
+**Contract.** `src/plugins/seo-contract.mts:22`, `:63-66` (chained after the build) requires the link on every page and refuses nofollow/ugc/sponsored. Removing it from `build/index.html` fails ("/ index.html: no link to the CallVault project page", exit 1); restored, "seo-contract: 1 locale(s) pass".
+
+**Live proof.** pending deploy (gh-pages).
+
 ## callvault-docs#1 — docs home Google won't index (projects-finalization-record#2, phase-2026-12-18-homes) + boxes 1, 3, 6 · 2026-12-18 · commit `b83d7d6` · GitHub Pages `gh-pages` `37bef65`
 Status: **live-verified, google-pending**
 

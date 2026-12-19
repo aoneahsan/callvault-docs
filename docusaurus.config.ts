@@ -440,6 +440,7 @@ const config: Config = {
             { label: 'Feed', to: '/feed' },
             { label: 'Sitemap', to: '/sitemap' },
             { label: 'More from Zaions', to: '/ecosystem/' },
+            { label: 'The CallVault project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.callvault' },
           ],
         },
       ],
