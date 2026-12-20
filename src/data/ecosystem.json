@@ -6,7 +6,7 @@
   "products": [
     {
       "id": "rentparty",
-      "name": "RentParty",
+      "name": "Rent Party",
       "url": "https://rentparty.aoneahsan.com",
       "home": true,
       "line": "When game night has to stop halfway, the property game pauses and keeps every deed in place."
@@ -120,7 +120,7 @@
     {
       "id": "macleanup",
       "name": "macleanup",
-      "url": "https://github.com/aoneahsan/macleanup",
+      "url": "https://macleanup.aoneahsan.com",
       "home": true,
       "line": "When a Mac needs cleaning, 28 numbered sections let you look before you run one."
     },

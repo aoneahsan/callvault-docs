@@ -3,6 +3,14 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## 2026-12-20 — comparison guides: every rival source read again
+
+**Why.** The 12 guides under `/compare` said "checked 27 November 2026".
+
+**Fix.** Each rival's own page was opened again on 2026-12-20. No price and no stated feature changed, so the guides change only their date: 20 December 2026 in the description and the first paragraph of each, and in the index.
+
+**Live proof.** Pending deploy. Retest: open `/compare/` and expect "last checked 20 December 2026".
+
 ## 2026-12-19 — "More from Zaions" in the owner's order
 
 The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.
