@@ -14,7 +14,7 @@
             <link>https://callvault-docs.aoneahsan.com/updates/callvault-other-apps/</link>
             <guid>https://callvault-docs.aoneahsan.com/updates/callvault-other-apps/</guid>
             <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Access keys, an MCP server for Claude, ChatGPT, Claude Code and Cursor, signed webhooks and two-step sign-in. Outside apps read your recordings' details and never change or delete anything.]]></description>
+            <description><![CDATA[Access keys, an MCP server for Claude, ChatGPT, Claude Code and Cursor, signed webhooks and two-step sign-in. Outside apps read only, never change or delete.]]></description>
             <content:encoded><![CDATA[<p>You can now point your own tools at your CallVault account. A backup script can read your recordings with an access key, Claude or ChatGPT can answer "How many calls did I record last week?", and your server can hear the moment a recording's audio finishes uploading.</p>
 <!-- -->
 <p>All of it is read only. Nothing outside CallVault can change or delete a recording, a note or a setting. Contact names and phone numbers never leave: a recording reaches an outside app titled by its direction and time, like "Incoming call, 20 Nov, 16:42".</p>
@@ -63,7 +63,7 @@
             <link>https://callvault-docs.aoneahsan.com/updates/callvault-1-2-0/</link>
             <guid>https://callvault-docs.aoneahsan.com/updates/callvault-1-2-0/</guid>
             <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A package and platform refresh, web dashboard polish, SEO improvements, and a new documentation site.]]></description>
+            <description><![CDATA[CallVault 1.2.0 brings a package and platform refresh, polish for the web dashboard, SEO improvements and a new documentation site, released 22 July 2026.]]></description>
             <content:encoded><![CDATA[<p>CallVault 1.2.0 brings the app's dependencies and platform up to date, polishes the web
 dashboard, and adds this documentation site.</p>
 <!-- -->
