@@ -104,3 +104,10 @@ curl -s "$H/white-label/faq/" | grep -oE '"@type":"(FAQPage|Person|Organization)
 curl -s "$H/updates/archive/" | grep -c 'noindex'   # 0
 curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 64 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
