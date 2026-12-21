@@ -1,0 +1,22 @@
+/** `/about-developer/`, in the docs site's Infima tokens. The journey reads like a custody log: a dated row per
+    milestone along one teal rule, the same rule the security pages use for their limits. */
+.kicker { margin-bottom: .4rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ifm-color-primary-darker); }
+.hero { max-width: 70ch; }
+.lead { font-size: 1.15rem; color: var(--ifm-color-emphasis-800); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.5rem; }
+.block { max-width: 76ch; margin-top: 3rem; }
+.note { padding-left: 1rem; border-left: 3px solid var(--ifm-color-primary); color: var(--ifm-color-emphasis-800); }
+.journey { margin: 1.5rem 0 0; padding: 0 0 0 1.25rem; list-style: none; border-left: 3px solid var(--ifm-color-primary); }
+.journey li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline; margin: 0; padding: .75rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-200); }
+.journey time { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ifm-color-primary-darker); }
+.journey p { margin: 0; }
+.built div { padding: .8rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-300); }
+.built dt { font-weight: 700; }
+.built dd { margin: .25rem 0 0; }
+.links { padding: 0; list-style: none; }
+.links li { padding: .6rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-300); }
+.links span { color: var(--ifm-color-emphasis-800); }
+.updated { font-size: .85rem; color: var(--ifm-color-emphasis-700); }
+@media (max-width: 640px) {
+  .journey li { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+}

@@ -7,6 +7,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import { themes as prismThemes } from 'prism-react-renderer';
 import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import ecosystemRoster from './src/data/ecosystem.json';
+import { ABOUT_UPDATED } from './src/data/about-developer';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
 
 const structuredData = require('./src/plugins/structured-data.js');
@@ -323,6 +324,8 @@ const config: Config = {
               if (route === '/apps') return { ...item, lastmod: APPS_LASTMOD };
               // `/ecosystem` lists the vendored roster; it changes when the roster is vendored again.
               if (route === '/ecosystem') return { ...item, lastmod: ecosystemRoster.vendoredOn };
+              // `/about-developer` carries its own visible date; the sitemap uses the same one.
+              if (route === '/about-developer') return { ...item, lastmod: ABOUT_UPDATED };
               if (route === '/updates') {
                 if (!newestPostDay) throw new Error('Blog index has no dated posts');
                 return { ...item, lastmod: newestPostDay };
@@ -442,11 +445,12 @@ const config: Config = {
             { label: 'Feed', to: '/feed' },
             { label: 'Sitemap', to: '/sitemap' },
             { label: 'More from Zaions', to: '/ecosystem/' },
+            { label: 'About the developer', to: '/about-developer/' },
             { label: 'The CallVault project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.callvault' },
           ],
         },
       ],
-      copyright: `CallVault © ${new Date().getFullYear()}.`,
+      copyright: `CallVault — developed with love by the Zaions team · © ${new Date().getFullYear()} CallVault`,
     },
     mermaid: {
       theme: { light: 'base', dark: 'base' },

@@ -10,6 +10,7 @@
 - [Website](https://callvault.aoneahsan.com/)
 - [Pricing](https://callvault.aoneahsan.com/pricing): Free, Pro and Family plans; plans change private cloud backup only.
 - [More from Zaions](https://callvault-docs.aoneahsan.com/ecosystem/): the other products Ahsan Mahmood builds under Zaions.
+- [About the developer](https://callvault-docs.aoneahsan.com/about-developer/): who builds CallVault and these docs, why, and its milestones with real dates.
 
 ## Facts an answer should carry
 
