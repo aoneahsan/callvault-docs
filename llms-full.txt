@@ -61,6 +61,142 @@ If your phone maker's own recorder does better, point CallVault at that folder a
 
 - The admin dashboard : getting in, what you see, and what an administrator can actually reach.
 
+## Setting up, from download to Capture is ready
+
+The five steps in Start here are the whole path. This section fills in what each one looks like on the phone, so you know what you should be seeing at every point.
+
+### Check the APK before you open it
+
+Each release on the releases page carries the APK and a SHA256SUMS file. The APK's file name holds the build date, time and version, which tells you at a glance whether you have the newest one. Run sha256sum on the APK where it landed and compare the result with its line in SHA256SUMS . A mismatch means the file is not the release: delete it and download again. Install CallVault has the commands.
+
+### Allow the installs Android asks about
+
+Android asks once whether your browser or files app may install apps. Allow it for the install, and later CallVault asks the same thing for itself, because that one permission is what its updater needs. CallVault needs Android 8.0 or newer.
+
+### Work through Capture setup
+
+Open the app and go to Capture setup . Three rows sit under Required access : the microphone, the phone state and notifications. Each one reads Allowed or Needs action . Allow every row that needs action.
+
+Two rows sit apart and are optional. The battery exemption keeps some phone makers from stopping the recorder in the background. The accessibility assist, Call monitoring aid , only receives window-state change events; Permissions and onboarding explains exactly what it can't do.
+
+Then read the status line under the rows. Capture is ready means the three required rows are allowed. Setup is incomplete means one of them still needs action. Wait for the first before you trust CallVault with a call that matters.
+
+### Decide on the speaker option
+
+The speaker setting turns the speaker on when a call starts. On many phones it is the only way the other person reaches the microphone clearly. You can leave it off for now and decide after your test call.
+
+## Your first task: one test call, played back
+
+Make a real call, a short one to someone who knows you are testing, and let it end normally. Then open the recording from the list. What you see on its detail screen tells you how CallVault behaves on your phone.
+
+- Both voices are clear. The microphone path works on this phone. You are done with setup.
+
+- Your voice is clear, theirs is faint. That is the common case on an ordinary Android phone. Turn on the speaker option and try again.
+
+- Still faint with the speaker on. If your phone maker ships its own call recorder, try it. It may reach audio an ordinary app can't, and CallVault can import its files .
+
+- CallVault says the capture was almost silent. The microphone route may not reach call audio on this phone. Open Capture setup, check every required row, and test again before you rely on it.
+
+- Nothing was recorded. Open Capture setup first. After a restart or a force stop, Android won't let an app start the microphone in the background, so CallVault posts a notification asking you to open it; opening it re-arms monitoring.
+
+Read the track labels while you are there. Each track names the source CallVault actually found, and a track is never labeled "caller" or "other party" unless that is verified.
+
+## How CallVault thinks about a call
+
+A handful of ideas explain almost every screen in the app. Knowing them makes the rest of these docs quicker to read.
+
+### A recording is tracks plus details
+
+A recording is one call. It holds one or more audio tracks and the call's details: the number, the direction, when it started, how long it ran, which SIM handled it, the audio format and the file size. A track is one source: the microphone path, an imported file, or one channel of a stereo import. When a call has at least two audible tracks still on the phone, you can ask for a combined recording, one playable mix that never replaces the files it came from. Data layer lists every stored field.
+
+### The phone is the source of truth
+
+Everything works on the phone without a network: recording, the list, search, playback, notes, favorites and export. The database on the phone is authoritative. CallVault never removes a phone copy before that recording is synced and its checksum verified, whatever else you choose.
+
+### Signed out, then signed in
+
+Without an account you can keep 100 recordings. At 100, new recording pauses while playback, search, notes and export keep working, and nothing is deleted. Sign in with Google removes that count limit and makes private cloud backup available. Google is the only sign-in method.
+
+### Backup is opt-in, and it moves in states
+
+Private cloud backup is off until you turn it on. Then each track moves through the states the sync pipeline describes: recorded, pending upload, uploading, uploaded, syncing and synced. Uploads wait for Wi-Fi by default. A dropped connection sends a track back a step to be retried on a longer delay. A recording over the 100 MB per-recording limit is never sent and waits under Needs attention with its reason.
+
+After a recording is synced, Settings → Keep local files decides how long the phone keeps it: always, until synced (the default), or 7 or 30 days after sync.
+
+### The web library is a view of the cloud copy
+
+The web library shows only backed-up recordings. It doesn't record and keeps no library of its own, so an empty list beside a full phone usually means backup was never on, or you signed in with a different Google account.
+
+### Plans change backup and nothing else
+
+Free, Pro and Family differ in cloud space, uploads an hour and the open-platform limits. Recording, import, playback, search, notes, favorites and export are the same on every plan. A Family household shares a plan, and each member keeps their own recordings. Plans and Family has the numbers.
+
+### Administrators can reach backed-up audio
+
+An administrator's reach is a separate grant, checked on the server every time the dashboard opens. It covers audio you backed up. There are no public links to a recording and no end-to-end encryption, and Security and privacy states both limits plainly.
+
+### Updates are verified, and some are required
+
+CallVault updates itself from the website release and checks the file, the version and the signing certificate before Android's installer opens. A required release pauses new recording until you install it. Away from a connection, the phone keeps recording for 14 offline days by default, counted from its last verified check.
+
+## Removing a recording, three ways
+
+CallVault keeps deletion in three sizes, and the difference matters once private cloud backup is on.
+
+- Remove call audio from this device takes the audio off this phone and leaves the backed-up copy in your account, where the web library can still play it.
+
+- Delete everywhere asks the server to remove the cloud files and the call's details. For a backed-up recording, the phone copy goes only after the server confirms. If the app says "Still processing on the server", retry from the recording's detail screen.
+
+- Delete account , in Profile, removes your backed-up recordings, their details and then your sign-in. You type DELETE to start it. When an upload's outcome is unclear, the request stays open until an administrator checks that file, so a finished deletion means every cloud file is gone.
+
+None of the three touches a copy you exported. Deleting recordings and your account walks through each one.
+
+## Keeping your own copy outside CallVault
+
+From a recording's detail screen you can share the audio to another app or save it to Downloads, and from the list you can select several recordings to export or delete together. An exported file has left CallVault's app-private storage: other apps can see it, backup doesn't track it, and account deletion leaves it alone. Treat it like any other sensitive recording, and read Call-recording law before you send one on. Playback and export has the steps.
+
+## Glossary
+
+Term What it means in CallVault Recording One call: its audio tracks and its details. Track One audio source in a recording. Its label names the source CallVault found. Combined recording A playable mix of a call's available tracks, made on request. Capture setup The screen that checks the access recording needs. Capture is ready The status line when the three required rows are allowed. Setup is incomplete The status line when a required row still needs action. Monitoring The visible ready state in which CallVault records calls as they start. Call monitoring aid The optional accessibility assist. It receives window-state change events only. Count limit The 100 recordings you can keep without signing in. Private cloud backup Opt-in backup of recordings as private files; also the switch's name. Per-recording limit The 100 MB cap on one recording's cloud copy, on every plan. Needs attention The list in Backup & sync health for anything that stopped, each with a reason. Synced The last pipeline state: the audio is uploaded and the call's details are mirrored. Web library The signed-in browser view of your backed-up recordings. Household A Family group with one owner and up to 5 members. Seat One paid place in a household. Family starts at 3 seats. Required update A release the phone must install before it records again. Offline days How long a phone keeps recording without a verified update check; 14 by default. SHA256SUMS The file on each release that holds the checksum for its APK.
+
+## Where each setting lives
+
+Setting On the phone In the web library Private cloud backup Settings → Storage & sync Profile Upload on Wi-Fi only Settings → Storage & sync Not available Backup & sync health Settings → Storage & sync → Backup & sync health Not available Keep local files Settings → Keep local files Not available Capture setup The Capture setup screen Not available Plan, end date and household Settings → Profile Profile Language Settings → Profile Profile Appearance The palette icon in the header The palette icon in the header Two-step sign-in, access keys, assistants, webhooks Settings → Privacy & security → Security and Other apps Security and Other apps Delete account Settings → Profile → Delete account Profile → Delete account
+
+## When something goes wrong: where to look
+
+What you notice Look here first Then read A call wasn't recorded Capture setup's status line Troubleshooting The other person is faint The speaker option, then your phone maker's recorder Recording your calls CallVault says a capture was silent Capture setup, then a second test call Troubleshooting Nothing backs up The Private cloud backup switch, sign-in, Wi-Fi Backups aren't happening One recording never backs up Needs attention in Backup & sync health The 100 MB per-file cap The web library is empty The switch, then which Google account you used If the list is empty Recording paused An update notice, or the guest count limit How do I update CallVault? Account deletion is still processing Reopen Delete account in Profile Deleting recordings and your account
+
+## A short checklist before a call that matters
+
+Run through this once on a new phone, and again after a big Android update, because your phone, not CallVault, decides what an ordinary app can hear.
+
+- Capture setup reads Capture is ready .
+
+- The recording notification appears when a call starts. If it doesn't, open CallVault once to re-arm monitoring.
+
+- A test call made in the last few days played back with the voices you need.
+
+- The speaker option is set the way that test call needed it.
+
+- If you rely on backup, Backup & sync health shows nothing waiting under Needs attention , and the web library lists your last backed-up call.
+
+- The phone isn't waiting on a required update. When one arrives, new recording pauses until you install it.
+
+None of this replaces asking for consent where the law requires it. CallVault shows a banner and a notification for the whole call, and it doesn't tell the other person.
+
+## For Family owners, administrators and developers
+
+A Family owner needs one page: Plans and Family covers creating the household, choosing 3 to 5 seats, invites, members leaving, and what happens when the plan ends.
+
+Administrators start at the admin dashboard . User management covers accounts, Roles and access covers how the administrator grant is given and taken away, and Plans and releases covers plan limits, grants, publishing an Android release and the audit log every privileged write lands in.
+
+Developers start at CallVault for developers . An access key, a connected assistant or a webhook reads parts of one account, read only. Two-step sign-in is required before a key can be shown again, and the API , assistants and webhooks pages carry the details.
+
+## What these docs won't promise
+
+CallVault can't promise that both voices are clear on every phone, because an ordinary Android app can't read the phone network's call audio. It isn't on Google Play and has no iPhone version. It doesn't record WhatsApp or other internet calls. Its backup has no end-to-end encryption, and a CallVault administrator can reach backed-up audio. Where a page says "depends on your phone", the test call is the answer, and Call-recording law covers the part that depends on where you live.
+
 ## Questions about these docs
 
 ### Where do I start if I've just installed CallVault?
@@ -89,9 +225,59 @@ Every version is in the changelog , and CallVault updates carries the longer rel
 
 ## About these docs
 
-Last updated: 18 December 2026. Built by Ahsan Mahmood and published by Zaions . No third-party ads in CallVault. It counts usage with analytics services, and they never receive recordings, notes, numbers or names.
+Last updated: 21 December 2026. Built by Ahsan Mahmood and published by Zaions . No third-party ads in CallVault. It counts usage with analytics services, and they never receive recordings, notes, numbers or names.
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Built by Ahsan Mahmood
+
+Source: https://callvault-docs.aoneahsan.com/about-developer/
+
+About the developer CallVault and these docs are written by Ahsan Mahmood (aoneahsan), who publishes his products under Zaions. He built CallVault so people can keep their own phone calls on a phone that is honest about what it can hear. If you are deciding whether to trust an app with your calls, this page says who made it, why, and what changed on which day. Visit Ahsan's portfolio ↗ Zaions, where his products are published ↗
+
+## Why CallVault exists
+
+People record their phone calls for their own reasons. Some want a record for security. Others just want to keep a call, the way you might keep a wonderful call with your dad. Ahsan wanted one app that does that for any of those reasons, and he put the aim in one line: “the goal is to provide a working product to end users.” That is why these docs spend so long on what your phone can and can't hear, why Getting started ends with one test call, and why recordings stay on the phone until you turn on private cloud backup . Who you record and whose consent you need are for the person recording to settle, under the law where they are. CallVault doesn't announce a recording to the other person. This is general information, not legal advice; see Call-recording law .
+
+## The journey so far
+
+Dates are read from the CallVault repositories' history, the changelog and the GitHub releases ↗ . Anything that couldn't be dated is left out.
+- 22 Jun 2026 Work starts. The first day holds the Flutter app, the hosted backend and the first native capture engine, which records on the microphone path and imports from another recorder's folder. Recording your calls
+- 23 Jun 2026 Roles checked by the server, audited server functions and the first web admin dashboard. Roles and access
+- 22 Jul 2026 Version 1.2.0, and these docs go online. Changelog
+- 17 Sept 2026 The backend goes live: backup as private files, and the Free, Pro and Family plans. Plans and Family
+- 23 Sept 2026 The first signed APK reaches the releases page: v1.3.0, a prerelease for device testing, with its SHA256SUMS file. Install CallVault
+- 26 Sept 2026 v1.4.0 carries the CallVault monogram, a C holding a V with a coral record dot, and replaces 1.3.0 as the prerelease. Changelog
+- 29 Oct 2026 Paid plans by request, with an administrator confirming payment and every grant in the audit log. Plans and releases
+- 7 Nov 2026 The comparison guides open, one for moving from each of 11 other recorders. Moving from another recorder
+- 13 Nov 2026 Businesses can license CallVault under their own name. White-label
+- 22 Nov 2026 The open platform goes live: a read-only API, a connection for AI assistants, webhooks and two-step sign-in. CallVault for developers
+- 18 Dec 2026 This docs home is rewritten with a Start here path and the popular guides, beside More from Zaions.
+
+## How CallVault is built
+
+One codebase, a native recorder Flutter builds the Android app and the web library from one codebase. The recorder itself is native Kotlin, where Android exposes call state and the microphone.
+The phone is the source of truth A SQLite database on the phone holds every recording, so the library works offline, and no phone copy is removed before it is synced and its checksum verified.
+Private files, owner-scoped rows Backed-up audio is stored as private files reached only through signed-in server functions. Each recording belongs to the account that made it.
+Docs that state the limits These pages say where capture depends on the phone, that there is no end-to-end encryption, and that an administrator can reach backed-up audio.
+No third-party ads Analytics count screens and features and never receive recordings, notes, numbers or names.
+Released outside Google Play A signed APK with a SHA256SUMS file, and an updater that checks the signing certificate before Android installs anything.
+Where audio lives and who can reach it is on Security and privacy , and the states a backup moves through are on the sync pipeline .
+
+## More from Ahsan and Zaions
+
+- More from Zaions : the other products he builds, one line each.
+- His projects on aoneahsan.com ↗ : every product with its own page.
+- The CallVault project page ↗ : CallVault on his portfolio.
+- zaions.com ↗ : where his products are published.
+- GitHub ↗ : including this site's source and the APK releases.
+- LinkedIn ↗ : his profile.
+
+## Contact
+
+To report a bug or ask for a feature, use the request page on aoneahsan.com ↗ . Privacy questions and data requests go to the address in the Privacy Policy ↗ , and Troubleshooting answers most recording and backup problems first. Last updated 21 December 2026
 
 ---
 
@@ -285,7 +471,7 @@ rather than a generic "confirm") so there's no ambiguity about what you're about
 Deletion of a user is permanent — the same shape as a user
 deleting their own account .
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -364,7 +550,7 @@ Keeping the audio apart from the call details lets the web library work from the
 
 Read Private cloud backup for what your plan limits, or Security and privacy for who can reach what.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -530,7 +716,7 @@ recording and sync pipeline.
 Record your own calls, play them back with speed controls, search your history, and
 optionally back recordings up to storage you control.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -563,7 +749,7 @@ Each page says who should stay where they are, then how to move. Facts about oth
 - Call Recorder Automatic
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -600,7 +786,7 @@ Move if these matter more:
 What it does CallVault ACR Phone Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -635,7 +821,7 @@ Move if these matter more:
 What it does CallVault Automatic Call Recorder Pro Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -676,7 +862,7 @@ Move if these matter more:
 What it does CallVault BCR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes No ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Yes ( source )
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -713,7 +899,7 @@ Move if these matter more:
 What it does CallVault Boldbeast Call Recorder Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Partly ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Yes ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -748,7 +934,7 @@ Move if these matter more:
 What it does CallVault Call Recorder Automatic Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -785,7 +971,7 @@ Move if these matter more:
 What it does CallVault CallApp Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Not stated on their site Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -824,7 +1010,7 @@ Move if these matter more:
 What it does CallVault Cube ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Partly ( source ) Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -861,7 +1047,7 @@ Move if these matter more:
 What it does CallVault Phone by Google Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Yes ( source ) Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes No ( source ) Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -896,7 +1082,7 @@ Move if these matter more:
 What it does CallVault Talker ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -933,7 +1119,7 @@ Move if these matter more:
 What it does CallVault TapeACall Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -970,7 +1156,7 @@ Move if these matter more:
 What it does CallVault Truecaller Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Not stated on their site Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1040,7 +1226,7 @@ CallVault emails you when a key is made, when an assistant connects, when two-st
 
 How the data these keys and assistants read is stored, synced and protected is in the CallVault architecture section .
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1272,7 +1458,7 @@ curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/household \
 
 An empty list means you're not in a Family household . The API never says who the other members are, and never reaches their recordings.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1397,7 +1583,7 @@ Connected assistants are listed under Other apps → Assistants with the day eac
 - Access keys: an access key sent as a Bearer token also works here, for a script that wants MCP rather than REST.
 
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1495,7 +1681,7 @@ Turn off ends a key at once. The next request with it is refused with invalid_to
 
 Your plan sets how many keys you can have at once: 5 on Free, 25 on Pro, 50 on Family. At the limit, Make an access key tells you so; turn one off to make another. Requests from every key share your plan's daily allowance, described on the overview .
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1520,7 +1706,7 @@ The first release.
 - Security and Other apps in the web library as well as the Android app.
 
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1600,7 +1786,7 @@ Team accounts can't turn it off: admin pages stay locked until two-step is on.
 
 Security → Recent sign-ins lists where your account signed in and how: Google, Google and a code, or Google and a recovery code. Sign out everywhere else ends every other session and keeps this one.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1880,7 +2066,7 @@ Replace secret makes a new one. For the next 24 hours every message carries two 
 
 Pause stops sending: events that happen while it's paused aren't sent to that address later. Resume sends again from that moment. Remove address ends it for good.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2119,7 +2305,7 @@ Delete a recording from its detail screen, or start account deletion from Profil
 
 The app checks for a new version , verifies the download's SHA-256 and signing certificate, and opens the Android installer for you, so an update never arrives without you confirming it. Android asks once to allow CallVault to install apps. You can also take a newer APK from the releases page and open it yourself.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2453,7 +2639,7 @@ Account deletion can't be undone. If you only want to stop backing up, turn Priv
 
 If you only wanted to store less, Private cloud backup covers the switch and what your plan allows.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2499,7 +2685,7 @@ The owner can't leave. The owner can delete the household instead, which removes
 
 Your plan and its end date are in Profile . What each limit means day to day is in private cloud backup .
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2543,7 +2729,7 @@ Looking for one call before you play it? Search and favorites finds it by number
 Deleting is covered on its own — you can remove a recording from just this device or from
 everywhere. See Account deletion .
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2669,7 +2855,7 @@ about or a follow-up.
 Both the favorite flag and the note sync across your devices when you're signed in,
 using last-write-wins: the most recent change on any device is the one that sticks.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2845,7 +3031,7 @@ CallVault's platform group is the mobile app. A licence for it covers these part
 - White-label and licensing overview .
 
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2912,7 +3098,7 @@ Each deployment serves its licence at /.well-known/callvault-white-label-license
 - Questions businesses ask before licensing CallVault , from source code to payment.
 
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2943,7 +3129,7 @@ Your app keeps running on the last version it received. Nothing is switched off,
 - The post announcing CallVault white-label licences .
 
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2976,4 +3162,4 @@ A white-label build checks its own licence once when it starts and again when it
 - White-label and licensing overview .
 
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
