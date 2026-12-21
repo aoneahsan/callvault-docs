@@ -1,6 +1,6 @@
 ---
 title: "Moving from Truecaller to CallVault"
-description: "How to move from Truecaller to CallVault, what changes, and who should stay on Truecaller. Facts checked 20 December 2026."
+description: "How to move from Truecaller to CallVault, what changes when you do, and who should stay on Truecaller instead. Facts checked 20 December 2026."
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [compare, moving]

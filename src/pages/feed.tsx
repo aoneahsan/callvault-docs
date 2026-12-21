@@ -12,7 +12,7 @@ export default function Feed(): React.JSX.Element {
   const { updates } = usePluginData('callvault-discovery') as { updates: Update[] };
 
   return (
-    <Layout title="Feed" description="CallVault updates, newest first, with RSS and Atom feeds.">
+    <Layout title="CallVault updates feed" description="Every CallVault release note and announcement, newest first, with the RSS and Atom feeds a feed reader can follow to hear when a new version ships.">
       <main className="container container--fluid margin-vert--xl" style={{ maxWidth: '48rem' }}>
         <h1>Feed</h1>
         <ul>

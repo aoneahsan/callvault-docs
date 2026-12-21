@@ -1,6 +1,6 @@
 ---
 title: "Developer changelog"
-description: "Changes to CallVault's API, MCP server, webhooks and two-step sign-in, newest first, with the date each reached the live service."
+description: "Changes to CallVault's API, MCP server, webhooks and two-step sign-in, newest first, with the date each change reached the live service and the part it touched."
 sidebar_label: Changelog
 sidebar_position: 7
 topics: [developers, changelog]

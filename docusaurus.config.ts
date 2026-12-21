@@ -283,7 +283,7 @@ const config: Config = {
         blog: {
           routeBasePath: 'updates',
           blogTitle: 'CallVault updates',
-          blogDescription: 'Release notes and announcements for CallVault.',
+          blogDescription: "Release notes and announcements for CallVault, newest first: what changed in the Android app, the web library and the docs, with the day each one shipped.",
           showReadingTime: true,
           blogSidebarTitle: 'Recent updates',
           feedOptions: {
@@ -375,6 +375,8 @@ const config: Config = {
       logo: {
         alt: 'CallVault logo',
         src: 'img/logo.svg',
+        width: 128,
+        height: 32,
       },
       items: [
         {

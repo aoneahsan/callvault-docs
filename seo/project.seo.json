@@ -1,0 +1,67 @@
+{
+  "id": "callvault",
+  "name": "CallVault",
+  "alternateNames": ["Call Vault"],
+  "kind": "product",
+  "tagline": "The call ends. The details stay on your phone.",
+  "definition": "CallVault is an Android app that records your own phone calls and keeps them on the phone.",
+  "description": "CallVault records your own Android calls and keeps them on the phone. Private cloud backup is off until you turn it on. CallVault ships as a signed APK.",
+  "primaryKeyword": "android call recorder",
+  "secondaryKeywords": [
+    "private call recorder for Android",
+    "call recorder APK",
+    "call recordings kept on the phone",
+    "call recorder with private cloud backup"
+  ],
+  "audience": "Android phone owners who want a private record of their own calls, kept on the phone and searchable later.",
+  "category": "UtilitiesApplication",
+  "platforms": ["Android 8.0 and later", "Web browser (signed-in library)"],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/apps",
+    "features": "/walkthrough",
+    "ecosystem": "/ecosystem",
+    "changelog": "/news",
+    "compare": "/compare",
+    "faq": "/#cvh-faq",
+    "privacy": "/privacy-policy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    { "name": "Free", "price": 0, "currency": "USD", "unit": null, "includes": "Recording, import, playback, search, notes and export, with 2 GB of private cloud backup" },
+    { "name": "Pro", "price": 4.99, "currency": "USD", "unit": "month", "includes": "20 GB of private cloud backup" },
+    { "name": "Pro", "price": 39, "currency": "USD", "unit": "year", "includes": "20 GB of private cloud backup" },
+    { "name": "Family", "price": 9.99, "currency": "USD", "unit": "seat per month, 3-seat minimum, up to 5 members", "includes": "30 GB of private cloud backup for each member" },
+    { "name": "Family", "price": 79, "currency": "USD", "unit": "seat per year, 3-seat minimum, up to 5 members", "includes": "30 GB of private cloud backup for each member" }
+  ],
+  "releaseDate": "2026-07-08",
+  "version": "1.7.0",
+  "themeColor": "#166c7d",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/Icon-512.png",
+    "og": "/og-image.png",
+    "screenshots": []
+  },
+  "alternatives": [],
+  "facts": [],
+  "related": [],
+  "retired": [],
+  "privatePaths": ["/app", "/admin", "/sign-in", "/blocked", "/update-required", "/oauth"],
+  "locales": ["en"],
+  "socials": [],
+  "sites": {
+    "product": { "origin": "https://callvault.aoneahsan.com", "indexNowKey": "6cc1125223fee182604ace9607a73e7f", "touchIcon": "/icons/apple-touch-icon.png" },
+    "docs": { "origin": "https://callvault-docs.aoneahsan.com", "indexNowKey": "6cc1125223fee182604ace9607a73e7f", "touchIcon": "/img/apple-touch-icon.png", "touchIconSize": "180x180", "ecosystem": "/ecosystem/" }
+  },
+  "lastReviewed": "2026-12-21"
+}

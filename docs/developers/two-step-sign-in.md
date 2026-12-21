@@ -1,6 +1,6 @@
 ---
 title: "Two-step sign-in"
-description: "Turn on two-step sign-in for CallVault on the phone or in the web library: a six-digit authenticator code after Google, ten single-use recovery codes, an optional seven-day remembered phone or browser, and what to do when a phone is lost."
+description: "Turn on two-step sign-in for CallVault: a six-digit authenticator code after Google, ten single-use recovery codes, and an optional seven-day remembered device."
 sidebar_label: Two-step sign-in
 sidebar_position: 6
 topics: [developers, security, two-step, mfa, recovery-codes]

@@ -1,11 +1,12 @@
 ---
 title: CallVault now opens to your own scripts and assistants, read only
-description: Access keys, an MCP server for Claude, ChatGPT, Claude Code and Cursor, signed webhooks and two-step sign-in. Outside apps read your recordings' details and never change or delete anything.
+description: "Access keys, an MCP server for Claude, ChatGPT, Claude Code and Cursor, signed webhooks and two-step sign-in. Outside apps read only, never change or delete."
 slug: callvault-other-apps
 authors:
   - name: "The CallVault team"
     url: https://callvault.aoneahsan.com
 date: 2026-11-22
+title_meta: CallVault opens to scripts and assistants
 ---
 
 You can now point your own tools at your CallVault account. A backup script can read your recordings with an access key, Claude or ChatGPT can answer "How many calls did I record last week?", and your server can hear the moment a recording's audio finishes uploading.

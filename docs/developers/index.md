@@ -1,6 +1,6 @@
 ---
 title: "CallVault for developers"
-description: "What your own script, an assistant such as Claude or ChatGPT, or your own server can read from your CallVault account, the addresses they use and what each plan allows. Everything outside CallVault is read only."
+description: "What your own script, an assistant such as Claude or ChatGPT, or your server can read from your CallVault account, and what each plan allows. All read only."
 sidebar_label: Overview
 sidebar_position: 1
 slug: /developers

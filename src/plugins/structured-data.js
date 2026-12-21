@@ -1,3 +1,4 @@
+const {execFileSync} = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
@@ -13,6 +14,25 @@ const path = require('path');
  */
 
 const SITE = 'https://callvault-docs.aoneahsan.com';
+
+/** The person who writes these docs, the same node every CallVault page names. */
+const AUTHOR = {
+  '@type': 'Person',
+  '@id': 'https://aoneahsan.com/#person',
+  name: 'Ahsan Mahmood',
+  url: 'https://aoneahsan.com',
+  sameAs: ['https://github.com/aoneahsan', 'https://www.linkedin.com/in/aoneahsan'],
+};
+
+/** The day a source file was first committed, or '' when git can't say. */
+function firstCommitted(file) {
+  try {
+    const days = execFileSync('git', ['log', '--follow', '--format=%cs', '--', file], {encoding: 'utf8'}).trim().split('\n');
+    return days[days.length - 1] || '';
+  } catch {
+    return '';
+  }
+}
 
 const NAMED = {
   amp: '&',
@@ -154,14 +174,20 @@ function howTo(html) {
   const description = decodeEntities(
     (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '',
   );
+  // Dates are the page's own: the last-updated time Docusaurus printed and the day the source first went in.
+  const modified = ((html.match(/<time datetime=["']?([\d-]{10})/) || [])[1]) || '';
+  const published = firstCommitted('docs/getting-started/install.md') || modified;
   const data = {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     name: title,
     url: `${SITE}/getting-started/install/`,
+    author: AUTHOR,
     step: steps,
   };
   if (description) data.description = description;
+  if (published) data.datePublished = published;
+  if (modified) data.dateModified = modified;
   return data;
 }
 

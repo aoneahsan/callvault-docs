@@ -1,6 +1,6 @@
 ---
 title: "Moving from ACR Phone to CallVault"
-description: "How to move from ACR Phone to CallVault, what changes, and who should stay on ACR Phone. Facts checked 20 December 2026."
+description: "How to move from ACR Phone to CallVault, what changes when you do, and who should stay on ACR Phone instead. Facts checked 20 December 2026."
 sidebar_label: "ACR Phone"
 sidebar_position: 3
 topics: [compare, moving]

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Talker ACR to CallVault"
-description: "How to move from Talker ACR to CallVault, what changes, and who should stay on Talker ACR. Facts checked 20 December 2026."
+description: "How to move from Talker ACR to CallVault, what changes when you do, and who should stay on Talker ACR instead. Facts checked 20 December 2026."
 sidebar_label: "Talker ACR"
 sidebar_position: 9
 topics: [compare, moving]

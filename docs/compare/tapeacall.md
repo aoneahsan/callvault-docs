@@ -1,6 +1,6 @@
 ---
 title: "Moving from TapeACall to CallVault"
-description: "How to move from TapeACall to CallVault, what changes, and who should stay on TapeACall. Facts checked 20 December 2026."
+description: "How to move from TapeACall to CallVault, what changes when you do, and who should stay on TapeACall instead. Facts checked 20 December 2026."
 sidebar_label: "TapeACall"
 sidebar_position: 10
 topics: [compare, moving]

@@ -62,7 +62,7 @@ export default function Sitemap(): React.JSX.Element {
   };
 
   return (
-    <Layout title="Sitemap" description="Every CallVault documentation page and update.">
+    <Layout title="Sitemap of the CallVault docs" description="Every CallVault documentation page and update on one list: getting started, the user and admin guides, architecture, developers, comparisons and releases.">
       <main className="container margin-vert--xl">
         <h1>Sitemap</h1>
         <ul>

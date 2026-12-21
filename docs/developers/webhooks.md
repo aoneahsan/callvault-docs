@@ -1,6 +1,6 @@
 ---
-title: "Webhooks"
-description: "CallVault sends your server a signed POST when a recording is added or its audio finishes uploading. Every event with a sample payload, signature checks in Node and Python, a message to test against, and the retry schedule."
+title: "Webhooks from CallVault"
+description: "CallVault sends your server a signed POST when a recording is added or its audio finishes uploading: each event, signature checks, a test message and retries."
 sidebar_label: Webhooks
 sidebar_position: 5
 topics: [developers, webhooks, standard-webhooks, signing]

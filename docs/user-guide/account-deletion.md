@@ -1,6 +1,6 @@
 ---
 title: "Deleting recordings & your account"
-description: "Delete a recording locally or request cloud removal, and learn how to resume account deletion if it needs another pass."
+description: "Delete a recording from this phone or ask for its cloud copy to be removed, delete your whole account, and resume account deletion if it needs another pass."
 sidebar_position: 7
 topics: [delete, account-deletion, privacy, data]
 keywords: [delete call recording, delete account, remove data, self-service deletion]

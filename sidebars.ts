@@ -14,7 +14,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Getting started',
-        description: 'Install CallVault, grant the permissions it needs, and read the call-recording-law disclaimer.',
+        description: "Install CallVault from its signed APK, grant the permissions Capture setup asks for, and read the call-recording-law disclaimer before your first call.",
         slug: '/getting-started',
       },
       items: [
@@ -28,8 +28,8 @@ const sidebars: SidebarsConfig = {
       label: 'User guide',
       link: {
         type: 'generated-index',
-        title: 'User guide',
-        description: 'Everything you can do with CallVault on the phone and in the web app.',
+        title: 'User guide: recording, backup and more',
+        description: "Everything you can do with CallVault on the phone and in the web app: recording, playback, search and favorites, private backup, plans, profile and deletion.",
         slug: '/user-guide',
       },
       items: [
@@ -48,8 +48,8 @@ const sidebars: SidebarsConfig = {
       label: 'Admin guide',
       link: {
         type: 'generated-index',
-        title: 'Admin guide',
-        description: 'The web admin dashboard, how roles are granted, and user management.',
+        title: 'Admin guide: dashboard, roles and users',
+        description: 'How to run CallVault as an administrator: the web admin dashboard, how roles are granted, plans and releases, and managing users and their data.',
         slug: '/admin-guide',
       },
       items: [
@@ -64,8 +64,8 @@ const sidebars: SidebarsConfig = {
       label: 'Architecture',
       link: {
         type: 'generated-index',
-        title: 'Architecture',
-        description: 'How CallVault is built: the sync pipeline, the data layer, security, and the web/native split.',
+        title: 'How CallVault is built',
+        description: "How CallVault is built: the sync pipeline that backs up each track, the phone's own database, the security and privacy limits, and the web and native split.",
         slug: '/architecture',
       },
       items: [
@@ -112,7 +112,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Reference & FAQ',
-        description: 'Troubleshooting and frequently asked questions.',
+        description: "Troubleshooting for missed recordings, a faint other party, backups and sign-in, plus straight answers to the questions people ask most about CallVault.",
         slug: '/reference',
       },
       items: ['reference/troubleshooting', 'reference/faq'],

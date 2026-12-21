@@ -1,6 +1,6 @@
 ---
 title: "Plans and Family"
-description: "Compare CallVault Free, Pro and Family cloud backup limits and Family's per-seat price, then request a paid plan on the CallVault website."
+description: "Compare CallVault Free, Pro and Family cloud backup limits and Family's per-seat price, then request a paid plan on the CallVault website and see how it lands."
 sidebar_position: 8
 topics: [plans, pricing, family, backup]
 keywords: [call recorder cloud storage plans, family plan call recorder, callvault pricing]

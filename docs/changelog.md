@@ -1,6 +1,6 @@
 ---
-title: Changelog
-description: Release notes for CallVault, latest first.
+title: "CallVault changelog"
+description: "Release notes for CallVault, latest first: what each version changed in recording, backup, the web library and updates, with the day it was released."
 slug: /changelog
 sidebar_position: 99
 sidebar_label: Changelog

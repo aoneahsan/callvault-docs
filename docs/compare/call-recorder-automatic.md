@@ -1,5 +1,5 @@
 ---
-title: "Moving from Call Recorder Automatic to CallVault"
+title: "From Call Recorder Automatic to CallVault"
 description: "How to move from Call Recorder Automatic to CallVault, what changes, and who should stay on Call Recorder Automatic. Facts checked 20 December 2026."
 sidebar_label: "Call Recorder Automatic"
 sidebar_position: 12

@@ -1,6 +1,6 @@
 ---
 title: "Moving from BCR to CallVault"
-description: "How to move from BCR to CallVault, what changes, and who should stay on BCR. Facts checked 20 December 2026."
+description: "How to move from BCR to CallVault step by step, what changes when you do, and who should stay on BCR instead. Facts checked 20 December 2026."
 sidebar_label: "BCR"
 sidebar_position: 4
 topics: [compare, moving]

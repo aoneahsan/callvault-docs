@@ -1,6 +1,6 @@
 ---
 title: "Moving to CallVault from another recorder"
-description: "Step-by-step moves to CallVault from 11 other Android call recorders, and who should stay put."
+description: "Step-by-step moves to CallVault from 11 other Android call recorders, who should stay where they are, and how to bring old recordings across untouched."
 sidebar_label: "Overview"
 sidebar_position: 1
 slug: /compare

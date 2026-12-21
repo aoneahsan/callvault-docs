@@ -1,6 +1,6 @@
 ---
 title: "Check a CallVault licence"
-description: "How to check that a white-label CallVault is licensed, by licence key or by the domain it runs on, and what each answer means."
+description: "How to check that a white-label CallVault is licensed, by its licence key or by the domain it runs on, what each answer means, and who runs the check for you."
 sidebar_position: 5
 topics: [white-label, licensing]
 keywords: [verify white label licence, callvault licence check]

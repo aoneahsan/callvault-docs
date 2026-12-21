@@ -1,6 +1,6 @@
 ---
 title: "Moving from Cube ACR to CallVault"
-description: "How to move from Cube ACR to CallVault, what changes, and who should stay on Cube ACR. Facts checked 20 December 2026."
+description: "How to move from Cube ACR to CallVault step by step, what changes when you do, and who should stay on Cube ACR instead. Facts checked 20 December 2026."
 sidebar_label: "Cube ACR"
 sidebar_position: 2
 topics: [compare, moving]

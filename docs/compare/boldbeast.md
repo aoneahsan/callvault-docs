@@ -1,5 +1,5 @@
 ---
-title: "Moving from Boldbeast Call Recorder to CallVault"
+title: "From Boldbeast Call Recorder to CallVault"
 description: "How to move from Boldbeast Call Recorder to CallVault, what changes, and who should stay on Boldbeast Call Recorder. Facts checked 20 December 2026."
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7

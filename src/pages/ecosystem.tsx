@@ -21,8 +21,8 @@ export default function Ecosystem(): ReactNode {
   };
   return (
     <Layout
-      title="More from Zaions: other apps by Ahsan Mahmood"
-      description={`The ${SIBLINGS.length} other products Ahsan Mahmood builds under Zaions, each with the problem it starts from and a link to it.`}>
+      title="More from Zaions: apps by Ahsan Mahmood"
+      description={`The ${SIBLINGS.length} other products Ahsan Mahmood builds under Zaions, from Android tools and web apps to developer packages, each with the problem it starts from and a link.`}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(itemList)}</script>
       </Head>

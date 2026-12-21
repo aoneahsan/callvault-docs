@@ -27,7 +27,7 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get CallVault',
-  description: 'Every place CallVault is released: the Android app as a signed APK, the website, and these docs.',
+  description: "Every place CallVault is released: the Android app as a signed APK you install yourself, the website with its signed-in web library, and these docs.",
   lead: 'Record on your Android phone, look back from the web library, and keep these docs a tab away.',
 } as const;
 

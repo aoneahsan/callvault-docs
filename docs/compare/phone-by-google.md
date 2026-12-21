@@ -1,6 +1,6 @@
 ---
 title: "Moving from Phone by Google to CallVault"
-description: "How to move from Phone by Google to CallVault, what changes, and who should stay on Phone by Google. Facts checked 20 December 2026."
+description: "How to move from Phone by Google to CallVault, what changes when you do, and who should stay on Phone by Google instead. Facts checked 20 December 2026."
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [compare, moving]

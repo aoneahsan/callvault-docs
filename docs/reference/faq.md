@@ -1,9 +1,10 @@
 ---
-title: "FAQ"
+title: "Frequently asked questions"
 description: "Straight answers about CallVault: why it isn't on Google Play, what it can hear, what leaves your device, cloud storage, and the Family plan."
 sidebar_position: 2
 topics: [faq, questions, help]
 keywords: [callvault faq, is call recording legal, both sides recording, call recorder cloud storage]
+sidebar_label: FAQ
 ---
 
 # Frequently asked questions

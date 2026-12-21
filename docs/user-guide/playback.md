@@ -1,6 +1,6 @@
 ---
 title: Playback & speed
-description: Play back a recording, change playback speed, and export or share a call from the detail screen.
+description: "Play back a recording on CallVault, change the playback speed, play one track or the combined recording, and export or share a call from its detail screen."
 sidebar_position: 2
 topics: [playback, audio, speed, export, share]
 keywords: [play call recording, playback speed, export recording, share call audio]

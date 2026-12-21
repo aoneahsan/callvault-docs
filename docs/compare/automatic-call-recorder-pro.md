@@ -1,5 +1,5 @@
 ---
-title: "Moving from Automatic Call Recorder Pro to CallVault"
+title: "Automatic Call Recorder Pro to CallVault"
 description: "How to move from Automatic Call Recorder Pro to CallVault, what changes, and who should stay on Automatic Call Recorder Pro. Facts checked 20 December 2026."
 sidebar_label: "Automatic Call Recorder Pro"
 sidebar_position: 8

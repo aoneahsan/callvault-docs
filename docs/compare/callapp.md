@@ -1,6 +1,6 @@
 ---
 title: "Moving from CallApp to CallVault"
-description: "How to move from CallApp to CallVault, what changes, and who should stay on CallApp. Facts checked 20 December 2026."
+description: "How to move from CallApp to CallVault step by step, what changes when you do, and who should stay on CallApp instead. Facts checked 20 December 2026."
 sidebar_label: "CallApp"
 sidebar_position: 11
 topics: [compare, moving]

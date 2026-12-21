@@ -1,6 +1,6 @@
 ---
 title: "The CallVault API"
-description: "Read your CallVault recordings, notes, audio links, plan and household over REST with an access key: every route with a curl example, the response envelope, errors, pages, rate limits and the OpenAPI document."
+description: "Read your CallVault recordings, notes, audio links, plan and household over REST with an access key: every route with a curl example, errors and rate limits."
 sidebar_label: The API
 sidebar_position: 3
 topics: [developers, api, rest, openapi]
