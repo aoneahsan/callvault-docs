@@ -1,6 +1,6 @@
 ---
 title: "Install CallVault"
-description: "Download the signed APK from the CallVault releases page, check its SHA-256, finish Capture setup, then test one real call."
+description: "Install CallVault on Android 8.0 or newer: download the signed APK from the releases page, check its SHA-256, finish Capture setup, then test one real call."
 sidebar_position: 1
 topics: [install, apk, android, updates]
 keywords: [install apk android, sideload call recorder, verify sha256 apk, update sideloaded app]

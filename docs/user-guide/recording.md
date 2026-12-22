@@ -1,6 +1,6 @@
 ---
 title: "Recording your calls"
-description: "CallVault records through the phone's microphone path, and it can import recordings your phone's own recorder or a BCR-compatible recorder already made. Every track carries the source CallVault actually found."
+description: "CallVault records through the phone's microphone path and can import recordings from the phone's own recorder or a BCR-compatible one, marked with their source."
 sidebar_position: 1
 topics: [recording, capture, microphone, bcr, tracks]
 keywords: [record calls android, both sides call recording, mic recording, bcr folder watch]

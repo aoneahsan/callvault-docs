@@ -1,6 +1,6 @@
 ---
 title: "Data layer: the phone's database first"
-description: "The phone's own database is the source of truth. Turn private cloud backup on and a copy of each recording, plus its call details, is kept as private files on CallVault's servers."
+description: "The phone's own database is CallVault's source of truth. With private cloud backup on, each recording and its call details are also kept as private files."
 sidebar_position: 2
 topics: [architecture, data, sqlite, storage, backup]
 keywords: [callvault data model, drift sqlite, where are recordings stored, private cloud backup]

@@ -1,6 +1,6 @@
 ---
 title: "The sync pipeline"
-description: "A recording is usable the moment the call ends. Each track backs up on its own, retries on an increasing delay, and CallVault never removes a phone copy before that recording is synced and its checksum verified."
+description: "A CallVault recording is usable when the call ends. Each track backs up alone and retries with a growing delay; no phone copy goes before its checksum checks."
 sidebar_position: 1
 topics: [architecture, pipeline, state-machine, sync]
 keywords: [sync pipeline, state machine, retry backoff, offline first pipeline]

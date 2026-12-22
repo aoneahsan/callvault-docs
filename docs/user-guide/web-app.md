@@ -1,6 +1,6 @@
 ---
 title: "The web library"
-description: "The web library shows only backed-up recordings. Sign in with Google to play them, read your stats and manage your account."
+description: "The CallVault web library plays only backed-up recordings. Sign in with Google to play them, see your stats, switch backup on or off and manage your account."
 sidebar_position: 5
 topics: [web-app, browser, backup]
 keywords: [callvault web app, browse recordings online, backed up recordings]

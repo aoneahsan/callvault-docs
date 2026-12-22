@@ -1,6 +1,6 @@
 ---
 title: "Permissions & onboarding"
-description: "What Capture setup asks for, what each row on it means, and what \"Capture is ready\" actually confirms."
+description: "What CallVault's Capture setup asks for: microphone, phone state and notifications, plus an optional battery exemption, and what Capture is ready confirms."
 sidebar_position: 2
 topics: [permissions, onboarding, privacy, android]
 keywords: [callvault permissions, record audio permission, battery optimization, onboarding]

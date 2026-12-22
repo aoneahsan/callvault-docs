@@ -1,6 +1,6 @@
 ---
 title: "Security & privacy"
-description: "Recordings sit in app-private storage no other app can read, uploads go over HTTPS only, and there is no end-to-end encryption. The limits are here beside the promises."
+description: "CallVault keeps recordings in app-private storage and uploads over HTTPS only. There is no end-to-end encryption; this page puts the limits beside the promises."
 sidebar_position: 3
 topics: [security, privacy, encryption, app-lock]
 keywords: [callvault security, privacy, app lock, https only]
