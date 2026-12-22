@@ -83,7 +83,7 @@ filters, and search survive a refresh or a shared link.</li>
             <link>https://callvault-docs.aoneahsan.com/updates/callvault-1-1-0/</link>
             <guid>https://callvault-docs.aoneahsan.com/updates/callvault-1-1-0/</guid>
             <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Record your own calls, play them back with speed controls, search your history, and optionally back recordings up to storage you control.]]></description>
+            <description><![CDATA[CallVault 1.1.0, the first public release: record your own calls, play them back with speed controls, search your history, and back recordings up if you choose.]]></description>
             <content:encoded><![CDATA[<p>The first public release of CallVault — a personal Android call recorder that keeps your
 calls offline-first and, if you want, backs them up to storage you control.</p>
 <!-- -->

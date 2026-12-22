@@ -289,7 +289,7 @@ How to run CallVault as an administrator: the web admin dashboard, how roles are
 
 ## 📄️The admin dashboard
 
-An Overview of platform totals and recent activity, then six tabs: users, plans, releases, cloud usage, the audit log and roles. Reached at /admin on the web and from Settings in the app.
+The CallVault admin dashboard: platform totals and recent activity, then tabs for users, plans, releases, cloud usage, the audit log and roles, at /admin.
 
 ## 📄️Roles & access
 
@@ -301,7 +301,7 @@ From a user's detail screen a CallVault administrator can change their role, dis
 
 ## 📄️Plans and releases
 
-For administrators: publishing a release, the policy every phone follows, plan limits and grants, cloud usage, and the audit log.
+For CallVault administrators: publishing a release from its GitHub files, the update policy phones follow, plan limits, grants, cloud usage and the audit log.
 
 ---
 
@@ -506,15 +506,15 @@ How CallVault is built: the sync pipeline that backs up each track, the phone's 
 
 ## 📄️The sync pipeline
 
-A recording is usable the moment the call ends. Each track backs up on its own, retries on an increasing delay, and CallVault never removes a phone copy before that recording is synced and its checksum verified.
+A CallVault recording is usable when the call ends. Each track backs up alone and retries with a growing delay; no phone copy goes before its checksum checks.
 
 ## 📄️Data layer
 
-The phone's own database is the source of truth. Turn private cloud backup on and a copy of each recording, plus its call details, is kept as private files on CallVault's servers.
+The phone's own database is CallVault's source of truth. With private cloud backup on, each recording and its call details are also kept as private files.
 
 ## 📄️Security & privacy
 
-Recordings sit in app-private storage no other app can read, uploads go over HTTPS only, and there is no end-to-end encryption. The limits are here beside the promises.
+CallVault keeps recordings in app-private storage and uploads over HTTPS only. There is no end-to-end encryption; this page puts the limits beside the promises.
 
 ## 📄️One codebase, two builds
 
@@ -2086,11 +2086,11 @@ Install CallVault from its signed APK, grant the permissions Capture setup asks 
 
 ## 📄️Install CallVault
 
-Download the signed APK from the CallVault releases page, check its SHA-256, finish Capture setup, then test one real call.
+Install CallVault on Android 8.0 or newer: download the signed APK from the releases page, check its SHA-256, finish Capture setup, then test one real call.
 
 ## 📄️Permissions & onboarding
 
-What Capture setup asks for, what each row on it means, and what "Capture is ready" actually confirms.
+What CallVault's Capture setup asks for: microphone, phone state and notifications, plus an optional battery exemption, and what Capture is ready confirms.
 
 ## 📄️Call-recording law (not legal advice)
 
@@ -2243,7 +2243,7 @@ Troubleshooting for missed recordings, a faint other party, backups and sign-in,
 
 ## 📄️Troubleshooting
 
-Fixes for missed recordings, a faint other party, backups that aren't happening, oversized files, sign-in, and an empty web library.
+Fixes for CallVault: calls that were not recorded, a faint other party, backups not happening, oversized files, sign-in trouble and an empty web library.
 
 ## 📄️FAQ
 
@@ -2571,7 +2571,7 @@ Everything you can do with CallVault on the phone and in the web app: recording,
 
 ## 📄️Recording your calls
 
-CallVault records through the phone's microphone path, and it can import recordings your phone's own recorder or a BCR-compatible recorder already made. Every track carries the source CallVault actually found.
+CallVault records through the phone's microphone path and can import recordings from the phone's own recorder or a BCR-compatible one, marked with their source.
 
 ## 📄️Playback & speed
 
@@ -2587,7 +2587,7 @@ Private cloud backup is off until you turn it on. What is stored, who can reach 
 
 ## 📄️The web library
 
-The web library shows only backed-up recordings. Sign in with Google to play them, read your stats and manage your account.
+The CallVault web library plays only backed-up recordings. Sign in with Google to play them, see your stats, switch backup on or off and manage your account.
 
 ## 📄️Profile & preferences
 
