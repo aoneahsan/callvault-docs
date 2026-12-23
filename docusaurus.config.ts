@@ -9,6 +9,9 @@ import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platform
 import ecosystemRoster from './src/data/ecosystem.json';
 import { ABOUT_UPDATED } from './src/data/about-developer';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
+import noGlobalHighlighter from './src/plugins/no-global-highlighter';
+import reactApart from './src/plugins/react-apart';
+import {lightCode} from './src/plugins/light-code';
 
 const structuredData = require('./src/plugins/structured-data.js');
 
@@ -223,7 +226,10 @@ const config: Config = {
   },
 
   // JSON-LD read back out of the rendered pages; plugin data for /sitemap and /feed, plus /feed.xml.
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
   plugins: [
+    reactApart,
+    noGlobalHighlighter,
     structuredData,
     discoveryPlugin,
     // The retired tag and author pages lead to real pages; src/plugins/seo-contract.mts re-checks every one after the build.
@@ -466,7 +472,7 @@ const config: Config = {
       },
     },
     prism: {
-      theme: prismThemes.github,
+      theme: lightCode,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['bash', 'json', 'dart', 'kotlin', 'sql'],
     },
