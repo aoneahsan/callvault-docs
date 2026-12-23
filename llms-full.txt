@@ -339,7 +339,7 @@ Every privileged write lands in an append-only audit log carrying the actor, the
 
 Plans and releases is where the release policy every phone reads, the plan limits the server enforces, individual grants, cloud usage and the audit log all live.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -399,7 +399,7 @@ Nothing to do here. Migrate legacy audio , on the Admin · Cloud usage tab, work
 
 Admin · Audit log is append-only. Every privileged write adds one row with the actor, the action, the target and the before and after values, and nothing there can be edited or removed.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -550,7 +550,7 @@ Keeping the audio apart from the call details lets the web library work from the
 
 Read Private cloud backup for what your plan limits, or Security and privacy for who can reach what.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -600,7 +600,7 @@ Open Settings → Storage & sync → Backup & sync health , which sits beside th
 
 Private cloud backup covers turning the switch on and what your plan allows.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -646,7 +646,7 @@ Two-step sign-in adds an authenticator code after Google, and is required for ad
 
 Private cloud backup covers what the switch turns on, and Deleting recordings and your account covers taking it all back.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2157,7 +2157,7 @@ Read Permissions and onboarding , which covers what each item on Capture setup a
 
 Stuck later on? The CallVault reference section holds the FAQ and troubleshooting.
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2231,7 +2231,7 @@ Some manufacturers stop background services hard enough to lose a recording. All
 
 Wait for Capture is ready , then make one real call and play it back. Recording your calls explains what you're likely to hear when you do.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2364,7 +2364,7 @@ The web library shows only backed-up recordings. Turn the switch on, let an uplo
 
 Still stuck? Write to aoneahsan@gmail.com with your phone model and Android version.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2822,7 +2822,7 @@ Heard what you needed? Playback and export covers the tracks and the combined mi
 
 Not installed yet? Getting started with CallVault covers the APK, its checksum and the permissions recording needs.
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2944,7 +2944,7 @@ Anything that never left the phone. A recording ends up like that for one of thr
 
 Check the switch first. Then check the account. An empty library usually means private cloud backup has never been on, and the next most likely reason is that you signed in with a different Google account from the one on the phone.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
