@@ -27,3 +27,4 @@ yarn-debug.log*
 # Owner standing ignores
 *.ignore.*
 project-record-ignore/
+.env

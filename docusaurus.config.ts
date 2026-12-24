@@ -189,6 +189,14 @@ function discoveryPlugin({ siteDir }: LoadContext): Plugin {
   };
 }
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   headTags: [
     // Publisher entity on every page (callvault-docs#1 AEO 7-8): the owner and Zaions, with the profiles aoneahsan.com lists.
@@ -226,7 +234,7 @@ const config: Config = {
   },
 
   // JSON-LD read back out of the rendered pages; plugin data for /sitemap and /feed, plus /feed.xml.
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
+  clientModules: ['./src/clientModules/pageCount.ts', './src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,
@@ -264,6 +272,8 @@ const config: Config = {
       type: 'text/css',
     },
   ],
+
+  customFields: { pageCount: { id: gaMeasurementId } },
 
   presets: [
     [
