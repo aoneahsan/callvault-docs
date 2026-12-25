@@ -85,7 +85,7 @@ filters, and search survive a refresh or a shared link.</li>
             <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[CallVault 1.1.0, the first public release: record your own calls, play them back with speed controls, search your history, and back recordings up if you choose.]]></description>
             <content:encoded><![CDATA[<p>The first public release of CallVault — a personal Android call recorder that keeps your
-calls offline-first and, if you want, backs them up to storage you control.</p>
+calls offline-first and, if you want, backs them up to your private cloud storage.</p>
 <!-- -->
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="highlights">Highlights<a href="https://callvault-docs.aoneahsan.com/updates/callvault-1-1-0/#highlights" class="hash-link" aria-label="Direct link to Highlights" title="Direct link to Highlights" translate="no">​</a></h2>
 <ul>
@@ -93,10 +93,10 @@ calls offline-first and, if you want, backs them up to storage you control.</p>
 phone can and can't capture.</li>
 <li class=""><strong>Play back</strong> with speed controls, and <strong>search</strong> your history by number, contact, or note.</li>
 <li class=""><strong>Favorites and notes</strong> that sync across your devices when you're signed in.</li>
-<li class=""><strong>Optional backup</strong> to storage you control — offline-first, so nothing is lost if you're
+<li class=""><strong>Optional backup</strong> to your private cloud storage — offline-first, so nothing is lost if you're
 offline.</li>
 </ul>
-<p>CallVault isn't on Google Play (Play bans silent call recorders); install it by
+<p>CallVault isn't on Google Play; install it by
 <a class="" href="https://callvault-docs.aoneahsan.com/getting-started/install/">sideloading the APK</a>.</p>]]></content:encoded>
         </item>
     </channel>

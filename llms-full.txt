@@ -191,7 +191,7 @@ A Family owner needs one page: Plans and Family covers creating the household, c
 
 Administrators start at the admin dashboard . User management covers accounts, Roles and access covers how the administrator grant is given and taken away, and Plans and releases covers plan limits, grants, publishing an Android release and the audit log every privileged write lands in.
 
-Developers start at CallVault for developers . An access key, a connected assistant or a webhook reads parts of one account, read only. Two-step sign-in is required before a key can be shown again, and the API , assistants and webhooks pages carry the details.
+Developers start at CallVault for developers . An access key, a connected assistant or a webhook reads parts of one account, read only. With two-step sign-in on, showing a key again asks for a fresh code. The API , assistants and webhooks pages carry the details.
 
 ## What these docs won't promise
 
@@ -289,7 +289,7 @@ How to run CallVault as an administrator: the web admin dashboard, how roles are
 
 ## 📄️The admin dashboard
 
-The CallVault admin dashboard: platform totals and recent activity, then tabs for users, plans, releases, cloud usage, the audit log and roles, at /admin.
+The CallVault admin dashboard: platform totals and recent activity, then tabs for users, plans, releases, cloud usage and the audit log, at /admin.
 
 ## 📄️Roles & access
 
@@ -319,7 +319,7 @@ On the web it is /admin . On the phone it is Settings → Admin panel . Administ
 
 The dashboard opens on Overview : the number of accounts on the platform, how many were active in the last 14 days, and a chart of recent activity across it.
 
-Six tabs sit beside it, the same six the web rail carries:
+There are six tabs, on the phone and in the web rail:
 
 - Overview , the totals above.
 
@@ -327,7 +327,7 @@ Six tabs sit beside it, the same six the web rail carries:
 
 - Plans , Releases , Cloud usage and the audit log : the administrator tools added in 1.3.0, all covered on Plans and releases .
 
-- Roles : who holds administrator access and how it was granted, on Roles & access .
+Who holds administrator access, and how it was granted, is on Roles & access .
 
 ## What an administrator can actually reach
 
@@ -711,7 +711,7 @@ dashboard polish (accessibility, localization, URL state), SEO and discoverabili
 improvements, and this documentation site. Under-the-hood reliability improvements to the
 recording and sync pipeline.
 
-## v1.1.0 — first public release
+## v1.1.0 — 2026-07-08 — first public release
 
 Record your own calls, play them back with speed controls, search your history, and
 optionally back recordings up to storage you control.
@@ -804,7 +804,7 @@ Stay on Automatic Call Recorder Pro if one of these is you:
 
 Move if these matter more:
 
-- Updated this year. Its listing last changed in November 2022.
+- CallVault was updated this year. Its listing last changed in November 2022.
 
 - Once you turn it on, backup runs by itself. This app’s listing has you share each recording by hand.
 
@@ -1631,7 +1631,7 @@ Keep it on a machine you control, in an environment variable or a secrets store,
 
 ## Checking what a key can do
 
-GET /v1/token answers with the key's own facts and counts as one request:
+GET /token answers with the key's own facts and counts as one request:
 
 ```
 curl "$CALLVAULT_API/token" \
@@ -2797,7 +2797,7 @@ CallVault updates itself from the website release. It checks the release policy,
 
 The update screen names the version, the file and its size, with Download verified APK and View release notes .
 
-When a release becomes required, new recording pauses as soon as the phone learns of it, and the library stays readable until you install. Away from a connection nothing pauses: the phone keeps recording for 14 offline days by default (an administrator can set 1 to 365), counted from its last verified check, and past that it pauses new recording until it connects once. A server outage never uses up those days.
+When a release becomes required, new recording pauses as soon as the phone learns of it, and the library stays readable until you install. Away from a connection nothing pauses: the phone keeps recording for 14 offline days by default (an administrator can set 1 to 30), counted from its last verified check, and past that it pauses new recording until it connects once. A server outage never uses up those days.
 
 Prefer to do it yourself? Download the newer APK from the releases page and check its SHA-256 again. Then open it exactly as you did the first time. Android replaces an app in place only when the new APK's signing certificate matches the installed one, which is the rule the updater's own signer check mirrors.
 
@@ -2972,7 +2972,7 @@ Recording laws vary; you are responsible for getting any consent required where 
 
 Open Capture setup . Each item under Required access reads Allowed or Needs action ; the battery exemption and the optional accessibility assist sit apart from them. The status line beneath them reads Capture is ready or Setup is incomplete . Allow whatever needs action, then make a test call.
 
-Two other causes are ordinary Android behavior:
+Two other causes are normal:
 
 - After a restart or a force-stop, Android won't let an app start microphone capture in the background. CallVault posts a notification asking you to open it, and opening it re-arms capture.
 
@@ -3063,7 +3063,7 @@ July 8, 2026 · One min read
 The CallVault team
 
 The first public release of CallVault — a personal Android call recorder that keeps your
-calls offline-first and, if you want, backs them up to storage you control.
+calls offline-first and, if you want, backs them up to your private cloud storage.
 Read more
 
 ---
@@ -3090,7 +3090,7 @@ July 8, 2026 · One min read
 The CallVault team
 
 The first public release of CallVault — a personal Android call recorder that keeps your
-calls offline-first and, if you want, backs them up to storage you control.
+calls offline-first and, if you want, backs them up to your private cloud storage.
 
 ## Highlights
 
@@ -3101,10 +3101,10 @@ phone can and can't capture.
 
 - Favorites and notes that sync across your devices when you're signed in.
 
-- Optional backup to storage you control — offline-first, so nothing is lost if you're
+- Optional backup to your private cloud storage — offline-first, so nothing is lost if you're
 offline.
 
-CallVault isn't on Google Play (Play bans silent call recorders); install it by
+CallVault isn't on Google Play; install it by
 sideloading the APK .
 
 ---
@@ -3464,7 +3464,7 @@ Where a call has at least two audible tracks whose files are still on the phone,
 
 ## What gets captured for each call
 
-Alongside the audio, CallVault stores the call's details: the number, the direction, when it started, how long it ran, which SIM handled it, the audio format and the file size. Data layer has the full list. Nothing else is kept. A recording then enters the sync pipeline , but only if you signed in and turned private cloud backup on.
+Alongside the audio, CallVault stores the call's details: the number, the direction, when it started, how long it ran, which SIM handled it, the audio format and the file size. Data layer has the full list. A note you write is kept with the call too, and so is a contact name that came with an imported file. A recording then enters the sync pipeline , but only if you signed in and turned private cloud backup on.
 
 ## Complete the next step
 
