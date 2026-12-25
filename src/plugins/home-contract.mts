@@ -89,6 +89,11 @@ export function homeProblems(buildDir: string, config: string): string[] {
     .has(new URL(PRODUCT).host)) {
     problems.push('/ecosystem/ lists CallVault itself');
   }
+  const sitemap = readFileSync(path.join(buildDir, 'sitemap.xml'), 'utf8');
+  const roster = JSON.parse(readFileSync('src/data/ecosystem.json', 'utf8')) as {products: {id: string}[]};
+  for (const {id} of roster.products) {
+    if (!sitemap.includes(`/ecosystem/${id}/</loc>`)) problems.push(`/ecosystem/${id}/ is not in sitemap.xml`);
+  }
   if (!links(footer, '/ecosystem/')) problems.push('footer: no link to /ecosystem/');
 
   const walk = (dir: string): string[] => readdirSync(dir, {withFileTypes: true}).flatMap((entry) => {

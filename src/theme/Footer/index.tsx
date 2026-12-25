@@ -7,12 +7,12 @@ import MoreFromZaions from '@site/src/components/MoreFromZaions';
 
 type Props = WrapperProps<typeof FooterType>;
 
-/** The theme footer with "More from Zaions" above it on every page except `/ecosystem/`, which lists them all. */
+/** The theme footer with "More from Zaions" above it on every page except `/ecosystem/` itself, which lists them all. */
 export default function FooterWrapper(props: Props): ReactNode {
   const {pathname} = useLocation();
   return (
     <>
-      {pathname.startsWith('/ecosystem') ? null : <MoreFromZaions />}
+      {/\/ecosystem\/?$/.test(pathname) ? null : <MoreFromZaions />}
       <Footer {...props} />
     </>
   );

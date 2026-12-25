@@ -7,6 +7,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import { themes as prismThemes } from 'prism-react-renderer';
 import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import ecosystemRoster from './src/data/ecosystem.json';
+import ecosystemPages from './src/plugins/ecosystem-pages';
 import { ABOUT_UPDATED } from './src/data/about-developer';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter';
@@ -240,6 +241,7 @@ const config: Config = {
     noGlobalHighlighter,
     structuredData,
     discoveryPlugin,
+    ecosystemPages,
     // The retired tag and author pages lead to real pages; src/plugins/seo-contract.mts re-checks every one after the build.
     ['@docusaurus/plugin-client-redirects', { redirects: seoRedirects(__dirname) }],
   ],
@@ -339,7 +341,7 @@ const config: Config = {
               // `/apps` lists the released surfaces; it changes when their proof date does.
               if (route === '/apps') return { ...item, lastmod: APPS_LASTMOD };
               // `/ecosystem` lists the vendored roster; it changes when the roster is vendored again.
-              if (route === '/ecosystem') return { ...item, lastmod: ecosystemRoster.vendoredOn };
+              if (/^\/ecosystem(\/|$)/.test(route)) return { ...item, lastmod: ecosystemRoster.vendoredOn };
               // `/about-developer` carries its own visible date; the sitemap uses the same one.
               if (route === '/about-developer') return { ...item, lastmod: ABOUT_UPDATED };
               if (route === '/updates') {
@@ -390,10 +392,11 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'CallVault',
+      // The logo spells the name, so there is no title beside it.
       logo: {
-        alt: 'CallVault logo',
+        alt: 'CallVault docs',
         src: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
         width: 128,
         height: 32,
       },

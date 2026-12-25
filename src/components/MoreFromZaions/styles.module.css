@@ -1,13 +1,23 @@
 /** "More from Zaions": a band in the inverse of the docs surface, in CallVault's own teal. */
-.section { padding: 2.5rem 0; background: var(--ifm-color-primary-darkest); color: #edf9f9; }
-[data-theme='dark'] .section { background: #d4eff0; color: #0d3e4a; }
+.section { padding: 2.5rem 0; background: var(--ifm-color-primary-darkest); color: #edf9f9; --band-line: rgb(255 255 255 / 26%); }
+[data-theme='dark'] .section { background: #d4eff0; color: #0d3e4a; --band-line: rgb(13 62 74 / 30%); }
+.section a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.section :focus-visible { outline: 3px solid currentcolor; outline-offset: 3px; }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; }
 .heading { margin: 0 0 .4rem; color: inherit; font-size: 1.5rem; }
-.intro { max-width: 44rem; margin: 0 0 1.25rem; opacity: .9; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .9rem; margin: 0; padding: 0; list-style: none; }
-.card { padding: 1rem 1.1rem; border: 1px solid rgb(255 255 255 / 22%); border-radius: var(--ifm-card-border-radius); }
-[data-theme='dark'] .card { border-color: rgb(13 62 74 / 25%); }
-.name { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
-.name:hover { color: inherit; }
-.line { margin: .35rem 0 0; font-size: .92rem; opacity: .9; }
-.all { display: inline-block; margin-top: 1.25rem; color: inherit; font-weight: 700; text-decoration: underline; }
-.all:hover { color: inherit; }
+.intro { max-width: 42rem; margin: 0; opacity: .9; }
+.controls { display: flex; align-items: center; gap: .4rem; }
+.controls button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--band-line); border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
+.controls button:hover { background: var(--band-line); }
+.controls svg { width: 20px; height: 20px; fill: none; stroke: currentcolor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+[dir='rtl'] .turn svg { transform: scaleX(-1); }
+.position { min-width: 4.4rem; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.track { position: relative; display: flex; gap: .9rem; margin: 1.25rem 0; padding: .25rem; overflow-x: auto; scroll-snap-type: x mandatory; list-style: none; scrollbar-width: thin; scrollbar-color: var(--band-line) transparent; }
+.card { box-sizing: border-box; display: flex; flex: 0 0 100%; flex-direction: column; scroll-snap-align: start; padding: 1.1rem; border: 1px solid var(--band-line); border-radius: var(--ifm-card-border-radius); }
+.mark { width: 44px; height: 44px; padding: 5px; border-radius: 11px; background: #fff; }
+.name { margin: .7rem 0 0; font-size: 1.05rem; font-weight: 700; }
+.line { margin: .3rem 0 .6rem; font-size: .95rem; opacity: .92; }
+.links { display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; margin: auto 0 0; }
+.links a, .all { display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 640px) { .card { flex-basis: calc((100% - .9rem) / 2); } .position { text-align: end; } }
+@media (min-width: 997px) { .card { flex-basis: calc((100% - 1.8rem) / 3); } }

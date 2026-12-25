@@ -1,0 +1,458 @@
+{
+  "rentparty": {
+    "title": "Rent Party: what to know before the first round",
+    "description": "Setting up a Rent Party game: who can play on one phone, how a distant friend gets in, what the game counts for you, and how to stop and carry on.",
+    "intro": "Read this before you call people to the table. A game of Rent Party takes less setting up than a call recorder does.",
+    "sections": [
+      [
+        "What do you set up first?",
+        "The seats. Hand one phone around, or give some seats to CPU characters. Starting in a browser needs no account."
+      ],
+      [
+        "Who keeps the books?",
+        "The game does. It runs the auctions and works out rent, buildings and mortgages."
+      ],
+      [
+        "What if you run out of evening?",
+        "Pause it. Deeds and money are where you left them when you open the game again, even days later."
+      ]
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell: where to begin and what you can skip",
+    "description": "A short way into LifeWell: start with one person's page, add the family tree when you are ready, leave the health stages off, and export what you keep.",
+    "intro": "LifeWell has more rooms than you need on day one. Open one of them and ignore the rest.",
+    "sections": [
+      [
+        "Which page should you make first?",
+        "One for somebody you spoke to this week. Put down what they said and add a photo if you have one."
+      ],
+      [
+        "Do you have to fill in health data?",
+        "No. The health, mind and life stages stay out of the way until you want them."
+      ],
+      [
+        "Can you leave with your notes?",
+        "Yes. There is an export, and the same account opens on the web and on Android."
+      ]
+    ]
+  },
+  "native-update": {
+    "title": "Native Update: the order to set it up in",
+    "description": "How a first Native Update release goes: pick the SDK for your framework, send to a small percentage, watch it, and know how to roll it back if needed.",
+    "intro": "If you publish a mobile app, treat this as the page to read before your first over-the-air fix.",
+    "sections": [
+      [
+        "Which SDK is yours?",
+        "There are four: Capacitor, React Native, Flutter and Android. On Flutter it updates images and configuration over the air, on Android."
+      ],
+      [
+        "How careful should the first release be?",
+        "Very. Start with a small percentage of people, and look at the result before you raise it."
+      ],
+      [
+        "What is the way back?",
+        "A rollback. Find out where that button is before you need it. It comes with the Free plan, as every feature does."
+      ]
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood: how to hire the author of these docs",
+    "description": "What to bring to a first call with Ahsan Mahmood, the developer who wrote CallVault and this documentation, what he builds, and what you keep after it.",
+    "intro": "The person who wrote this documentation also writes software for others. This is how that starts.",
+    "sections": [
+      [
+        "What should you bring to the first call?",
+        "The problem, and who has it. He scopes the job on that call and quotes after it."
+      ],
+      [
+        "What kind of work does he take?",
+        "Web apps, Android apps and browser extensions, for clients in any country. He is a full-stack developer based in Lahore."
+      ],
+      [
+        "What is yours when he is done?",
+        "The repository, history included. For thirty days after, he fixes bugs without charging."
+      ]
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow: the rules it holds a laboratory to",
+    "description": "The checks LabFlow applies before a result leaves the lab: a second approval, a recorded escalation, kept versions, and shared reports that can expire.",
+    "intro": "Laboratory software is judged by what it refuses to do. LabFlow refuses a few things on purpose.",
+    "sections": [
+      [
+        "What can't one person do alone?",
+        "Release a result. Somebody else has to approve it first."
+      ],
+      [
+        "What stops a critical result?",
+        "A missing escalation. Until it is recorded, the release stays blocked."
+      ],
+      [
+        "How does a correction look later?",
+        "As a second version. The first remains on file as it was released. Reports go out as frozen copies with an end date, and you can withdraw one."
+      ]
+    ]
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus: three controls to learn first",
+    "description": "Start with speed, the two-point loop and volume in Video Controls Plus, then add notes and shortcuts. For web video in Chrome, Firefox and Edge today.",
+    "intro": "The extension has over forty shortcuts. You need three controls to get real use from it.",
+    "sections": [
+      [
+        "Which control comes first?",
+        "Speed. Anything from 0.1 for a hard passage to 16 for a long silence."
+      ],
+      [
+        "How do you study one passage?",
+        "Mark where it starts and ends. The video repeats that part until you let it go on."
+      ],
+      [
+        "What if the speaker is too quiet?",
+        "Raise the sound, up to 400 per cent. When you hear the part you wanted, write a note and it keeps the time for you."
+      ]
+    ]
+  },
+  "ztools": {
+    "title": "ZTools: how to tell what happens to your file",
+    "description": "Before you put a file into an online tool, know where it goes. ZTools says which of its 500 and more small tools use a server and which stay on your PC.",
+    "intro": "A manual should tell you what a tool does with your file. ZTools puts that on the tool itself.",
+    "sections": [
+      [
+        "Where do you look?",
+        "On the tool's own page. If a server is involved it says so there."
+      ],
+      [
+        "What if it says nothing about a server?",
+        "Then the job is one of the many done by the browser you have open."
+      ],
+      [
+        "Which kinds of job are there?",
+        "Formatting, converting, encoding and generating, plus small things such as a random picker. You'll find the same set on Google Play and as a Chrome extension."
+      ]
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep: read the dry run before the real one",
+    "description": "A careful first run of windowsweep on a Windows computer: what the dry run prints, which folders it always refuses, and the two ways you can start it.",
+    "intro": "Cleanup tools deserve suspicion. The right first step with windowsweep is a run that changes nothing.",
+    "sections": [
+      [
+        "What does the dry run tell you?",
+        "Which paths a real run would touch: package, build, browser and app caches, and what Windows updates left behind."
+      ],
+      [
+        "Which folders are out of reach?",
+        "Your documents, your saved credentials and your browser profiles."
+      ],
+      [
+        "How do you start it?",
+        "With npx in a terminal, or from the desktop app if you'd rather click. Large or old files of your own are left for you to choose."
+      ]
+    ]
+  },
+  "achat": {
+    "title": "AchatAI: pick how people can reach you",
+    "description": "The three ways someone can find you on AchatAI, when an anonymous room is the better choice, and what happens to a message sent while you are offline.",
+    "intro": "Setting up a messenger starts with one decision: who gets to write to you, and how they find you.",
+    "sections": [
+      [
+        "Which way in should you share?",
+        "A username for people you'll meet again, an invite link for one person, a QR code when you're face to face."
+      ],
+      [
+        "When is an anonymous room better?",
+        "When nobody wants to register. It opens without an account."
+      ],
+      [
+        "What if you were offline?",
+        "The messages are kept until you're back. Private chats, groups and communities are in the same list."
+      ]
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire: what is public and what is not",
+    "description": "How to use ClearHire without showing more than you mean to: what stays hidden, what an employer confirms, and the files you can take to other websites.",
+    "intro": "The first question with a career site is who can read your page. On ClearHire, at the start, nobody can.",
+    "sections": [
+      [
+        "When does something become public?",
+        "When you publish a profile or a resume link, and not before."
+      ],
+      [
+        "What does an employer's confirmation cover?",
+        "Company, title and dates for one job. It appears next to that job."
+      ],
+      [
+        "Can you use the resume elsewhere?",
+        "Yes. Export it as PDF or DOCX. The free tools, such as the salary calculator, work whether you publish or not."
+      ]
+    ]
+  },
+  "netcage": {
+    "title": "NetCage: set your first rule, and know its limits",
+    "description": "Make a first NetCage rule for one Android app, put it on a timetable with a profile, and learn what the app does not do: no ad blocking, no inspection.",
+    "intro": "NetCage does one job on Android, and its manual can be short because of it.",
+    "sections": [
+      [
+        "What is a good first rule?",
+        "One app you never need online. Choose Wi-Fi, mobile data or both, and check that everything else still loads."
+      ],
+      [
+        "When should you make a profile?",
+        "When the rule has hours. A profile can hold several apps and switch on by day and time."
+      ],
+      [
+        "What won't it do?",
+        "Block adverts or look inside traffic. It knows the address and the port, and that is all."
+      ]
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge: reading the rope it draws for you",
+    "description": "What the rope in HabitForge means: how a check-in changes it, what a gap looks like, and how challenges and the leaderboard fit in if you want company.",
+    "intro": "Most habit apps show a number. HabitForge shows a rope, so it helps to know how to read one.",
+    "sections": [
+      [
+        "What does a thick part mean?",
+        "Check-ins, one after another. Each adds a little."
+      ],
+      [
+        "What does a frayed part mean?",
+        "You stopped there for a while. What you had built before it is still in the rope."
+      ],
+      [
+        "Do other people see it?",
+        "You can invite friends to a challenge, and there is a leaderboard you may leave. The same account works on the web and on Android."
+      ]
+    ]
+  },
+  "empora": {
+    "title": "Empora: which shop modules to switch on first",
+    "description": "A first hour with the Empora plugin for WooCommerce: begin with the free modules, leave the rest off, and see what the web dashboard is really there for.",
+    "intro": "One plugin with many modules can be too much at once. Switch on two and look at your shop.",
+    "sections": [
+      [
+        "Which two?",
+        "Filters and product comparison are a good pair, and free. Wishlists are free as well."
+      ],
+      [
+        "What about the modules you don't use?",
+        "Leave them off. Each one has its own switch."
+      ],
+      [
+        "When do you need the dashboard?",
+        "When you have a licence to manage or a shop to connect. Without a licence, the free modules go on working."
+      ]
+    ]
+  },
+  "trizlink": {
+    "title": "Trizlink: links you can change after printing",
+    "description": "How to use a Trizlink short link on paper: choose the ending, print the QR code, move the destination later, and read its click count with some caution.",
+    "intro": "Print a link and you are stuck with it. With Trizlink you are only stuck with its address.",
+    "sections": [
+      [
+        "What should you decide before printing?",
+        "The words at the end. The address stays, so choose ones you'll still like."
+      ],
+      [
+        "What can change afterwards?",
+        "Where the link leads. The QR code on the poster needs no reprint."
+      ],
+      [
+        "How exact is the click count?",
+        "It is a best effort, so read it as a trend. For several links at once, put them on one bio page. Using it is free."
+      ]
+    ]
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal: preparing for a doctor's visit",
+    "description": "Use PregnancyPal to get ready for an appointment: collect questions as they come, keep visits and medication in one record, choose what a partner sees.",
+    "intro": "An appointment is short. A little writing beforehand makes it longer.",
+    "sections": [
+      [
+        "What do you write down between visits?",
+        "Any question, the moment you have it. There's a list for the doctor."
+      ],
+      [
+        "What else will you want at hand?",
+        "Medication and earlier visits, and kicks once they start. They sit in one record that goes on after the birth."
+      ],
+      [
+        "Can it replace the visit?",
+        "No. It makes suggestions, and the advice comes from your doctor. Your partner sees only what you share."
+      ]
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah: how lessons and live sessions fit together",
+    "description": "How learning on Tilawah is arranged: recorded Tajweed and Tafseer courses to study alone, one-to-one recitation with a teacher, profiles for children.",
+    "intro": "Tilawah has two halves, and it is easier to begin when you know which one you want.",
+    "sections": [
+      [
+        "What can you do on your own?",
+        "Take a recorded course in Tajweed or Tafseer. It remembers how far you got."
+      ],
+      [
+        "When do you need a teacher?",
+        "When you want someone to hear you recite. You book a session for one, and the time you see is your local one."
+      ],
+      [
+        "How does a child join?",
+        "Through a parent, who looks after the profile."
+      ]
+    ]
+  },
+  "macleanup": {
+    "title": "macleanup: choosing one section out of 28",
+    "description": "Run one macleanup section at a time on your Mac: read what it removes, try the dry run, and find out which ones use the Trash and which delete for good.",
+    "intro": "Nobody should run 28 cleanups at once. macleanup numbers them so you can run one.",
+    "sections": [
+      [
+        "How do you choose?",
+        "Read the section's description, then start it as a dry run. Nothing is deleted in that mode."
+      ],
+      [
+        "Can you undo it?",
+        "Sometimes. Certain sections use the Trash, and others remove files for good. The description tells you which."
+      ],
+      [
+        "Will it surprise you?",
+        "It asks before deleting unless you tell it not to. The command line is open under the MIT licence."
+      ]
+    ]
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup: scan first, then read the receipt",
+    "description": "The safe order for linux-cleanup: a scan, a dry run, the real run and then its receipt. With the three ways to install it, and what it keeps private.",
+    "intro": "There are four steps, and only one of them deletes anything.",
+    "sections": [
+      [
+        "Which steps are safe?",
+        "The scan and the dry run. Both list cache paths and leave them alone."
+      ],
+      [
+        "What does the third step leave you?",
+        "A receipt, if you use the desktop app. Keep it until you're sure nothing is missed."
+      ],
+      [
+        "How do you install it?",
+        "Take the AppImage, the .deb or the npx command. Whichever you use, the names of your files stay on the computer."
+      ]
+    ]
+  },
+  "waylock": {
+    "title": "Waylock: what works today and what is planned",
+    "description": "The state of Waylock, an Android stop planner in internal testing: what it can do now, what is only planned, and the guides you can already read online.",
+    "intro": "A manual for an unfinished app has to be careful with tenses. This one uses two.",
+    "sections": [
+      [
+        "What works now?",
+        "Putting a day's stops in order and opening the result as a route in Google Maps."
+      ],
+      [
+        "What is planned?",
+        "A way to hold a stop in its place, and help after a wrong turn: go back to your route or take a new one."
+      ],
+      [
+        "Who can use it?",
+        "People in the internal test. Everyone else can read the guides."
+      ]
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager: check these before installing",
+    "description": "Three things to check before you add Capacitor Auth Manager to an app: the platforms you ship to, the provider you need and whether you use Firebase.",
+    "intro": "Five minutes of reading can save you from installing the wrong sign-in package. Check three things.",
+    "sections": [
+      [
+        "Where does your app run?",
+        "The same call covers web, Android and iOS."
+      ],
+      [
+        "Which provider do you need?",
+        "If it's Google, go on. Version 4 has no other one switched on."
+      ],
+      [
+        "Do you use Firebase?",
+        "You may, but the package doesn't ask you to add it."
+      ]
+    ]
+  },
+  "eatthis": {
+    "title": "Eat This: three ways to look for food",
+    "description": "The three searches in Eat This, by nutrient, by feeling and by time of day, with how to read a serving and when the app sends you to a doctor instead.",
+    "intro": "You can ask Eat This the same question three ways. Which one works depends on what you know.",
+    "sections": [
+      [
+        "You know the nutrient?",
+        "Search by its name. Each food shows what one serving gives you."
+      ],
+      [
+        "You only know how you feel?",
+        "Search by that, or by the time of day. Look for the cheap pick if money is tight."
+      ],
+      [
+        "The question is medical?",
+        "The app says so and points you to a doctor."
+      ]
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault: what it needs and where the copy goes",
+    "description": "What to have ready before setting up SlackVault: a Firebase project your team owns, read-only Slack access and a browser that stays open for the syncs.",
+    "intro": "SlackVault copies a workspace you have to a place you own. Prepare the place first.",
+    "sections": [
+      [
+        "What do you need?",
+        "A Firebase project that belongs to the team. The archive is written there."
+      ],
+      [
+        "What does it ask of Slack?",
+        "Permission to read. It asks for nothing that could change a message."
+      ],
+      [
+        "How does it stay current?",
+        "It syncs at 15-minute intervals while a browser has it open. An official Slack export can be imported too, and you can export the archive in four formats."
+      ]
+    ]
+  },
+  "smsapp": {
+    "title": "SMS App: build a job, check it, then release it",
+    "description": "How a bulk text goes out with SMS App: add numbers from contacts, a CSV file or by hand, check the job, release it, and pause the phone if you have to.",
+    "intro": "A text to hundreds of people can't be taken back. The steps before sending are the ones that matter.",
+    "sections": [
+      [
+        "What goes into a job?",
+        "One message and a list of Pakistani mobile numbers. Take them from contacts, load a CSV file or type them."
+      ],
+      [
+        "When does it start?",
+        "When you release it. Until then you can look it over."
+      ],
+      [
+        "And while it runs?",
+        "Your phone sends with pauses in between. You can hold it, go on or cancel, and there's a web dashboard."
+      ]
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage: which layer should hold what",
+    "description": "Choosing a layer in Strata Storage: browser storage for settings, the Keychain or Keystore for secrets, and one interface over all of them in your code.",
+    "intro": "These docs use browser storage, as most sites do. An app usually needs more than one kind, and that is when a package helps.",
+    "sections": [
+      [
+        "Where do settings go?",
+        "In localStorage, IndexedDB or a cookie. You call the same interface for each."
+      ],
+      [
+        "Where do secrets go?",
+        "Into the Keychain on iOS. On Android they are encrypted with a key from the Keystore."
+      ],
+      [
+        "What comes along with it?",
+        "No other packages. It runs on the web, iOS and Android."
+      ]
+    ]
+  }
+}

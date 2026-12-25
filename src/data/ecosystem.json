@@ -1,177 +1,275 @@
 {
   "source": "projects-finalization-record/ecosystem/products.json, rows with showcase: true, minus CallVault",
-  "sourceCommit": "18807c9f5a7b28f8b6c7b84b58fdb7d8580b6363",
-  "vendoredOn": "2026-12-19",
+  "sourceCommit": "61dd55661c2896b8102856f9e1c295bd9be8ef93",
+  "vendoredOn": "2026-12-25",
   "angle": "The problem each product starts from. Every line is built from the roster's own sourced facts; nothing is added.",
   "products": [
     {
       "id": "rentparty",
       "name": "Rent Party",
       "url": "https://playrentparty.com",
+      "docs": "https://docs.playrentparty.com",
       "home": true,
-      "line": "When game night has to stop halfway, the property game pauses and keeps every deed in place."
+      "line": "When game night has to stop halfway, the property game pauses and keeps every deed in place.",
+      "runsOn": "Web and Android",
+      "category": "GameApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "lifewell",
       "name": "LifeWell",
       "url": "https://lifewellapp.com",
+      "docs": "https://docs.lifewellapp.com",
       "home": true,
-      "line": "When you want to remember what the people in your life told you and what they like, each one gets a page."
+      "line": "When you want to remember what the people in your life told you and what they like, each one gets a page.",
+      "runsOn": "Web and Android",
+      "category": "LifestyleApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "native-update",
       "name": "Native Update",
       "url": "https://nativeupdate.aoneahsan.com",
+      "docs": "https://nativeupdate-docs.aoneahsan.com",
       "home": true,
-      "line": "When a Capacitor app fix can't wait for store review, it ships the new bundle over the air."
+      "line": "When a Capacitor app fix can't wait for store review, it ships the new bundle over the air.",
+      "runsOn": "npm, pub.dev and the web",
+      "category": "DeveloperApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "aoneahsan-portfolio",
       "name": "Ahsan Mahmood",
       "url": "https://aoneahsan.com",
+      "docs": "https://docs.aoneahsan.com",
       "home": true,
       "line": "When an idea needs a builder, he turns one React codebase into a web app, an Android app and a browser extension.",
-      "visitName": "aoneahsan.com"
+      "runsOn": "aoneahsan.com",
+      "category": "",
+      "visitName": "aoneahsan.com",
+      "kind": "developer",
+      "checked": "2026-12-22"
     },
     {
       "id": "labflow",
       "name": "LabFlow",
       "url": "https://labflow.aoneahsan.com",
+      "docs": "https://labflow-docs.aoneahsan.com",
       "home": true,
-      "line": "When a diagnostic lab runs on paper and spreadsheets, it tracks orders, samples and results through to release."
+      "line": "When a diagnostic lab runs on paper and spreadsheets, it tracks orders, samples and results through to release.",
+      "runsOn": "Web and Android",
+      "category": "HealthApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "video-controls-plus",
       "name": "Video Controls Plus",
       "url": "https://vcpeai.aoneahsan.com",
+      "docs": "https://vcpeai-docs.aoneahsan.com",
       "home": true,
-      "line": "When a web video needs slowing down, looping or a timestamped note, without leaving the page."
+      "line": "When a web video needs slowing down, looping or a timestamped note, without leaving the page.",
+      "runsOn": "Browser extension",
+      "category": "BrowserApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "ztools",
       "name": "ZTools",
       "url": "https://ztools.zaions.com",
+      "docs": "https://ztools-docs.zaions.com",
       "home": true,
-      "line": "When you need to format, convert or encode something quickly, and want to know whether it leaves your browser."
+      "line": "When you need to format, convert or encode something quickly, and want to know whether it leaves your browser.",
+      "runsOn": "Web, Android and Chrome",
+      "category": "UtilitiesApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "windowsweep",
       "name": "windowsweep",
       "url": "https://windowsweep.aoneahsan.com",
+      "docs": "https://windowsweep-docs.aoneahsan.com",
       "home": true,
-      "line": "When a Windows disk fills with caches and update leftovers, it names every path before removing one."
+      "line": "When a Windows disk fills with caches and update leftovers, it names every path before removing one.",
+      "runsOn": "Windows",
+      "category": "UtilitiesApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "achat",
       "name": "AchatAI",
       "url": "https://achat.aoneahsan.com",
+      "docs": "https://achat-docs.aoneahsan.com",
       "home": true,
-      "line": "When you want to talk to chosen people without handing out a phone number, or open a room with no account."
+      "line": "When you want to talk to chosen people without handing out a phone number, or open a room with no account.",
+      "runsOn": "Web and Android",
+      "category": "CommunicationApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "clearhire",
       "name": "ClearHire",
       "url": "https://clearhire.aoneahsan.com",
+      "docs": "https://clearhire-docs.aoneahsan.com",
       "home": true,
-      "line": "When a resume has to hold up, a past employer can confirm the company, title and dates beside the line."
+      "line": "When a resume has to hold up, a past employer can confirm the company, title and dates beside the line.",
+      "runsOn": "Web and Android",
+      "category": "BusinessApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "netcage",
       "name": "NetCage",
       "url": "https://netcage.aoneahsan.com",
+      "docs": "https://netcage-docs.aoneahsan.com",
       "home": true,
-      "line": "When one Android app should stay offline, NetCage refuses its Wi-Fi, mobile data or both, on a schedule if you like."
+      "line": "When one Android app should stay offline, NetCage refuses its Wi-Fi, mobile data or both, on a schedule if you like.",
+      "runsOn": "Android",
+      "category": "UtilitiesApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "habitforge",
       "name": "HabitForge",
       "url": "https://habitforge.aoneahsan.com",
+      "docs": "https://habitforge-docs.aoneahsan.com",
       "home": true,
-      "line": "When a streak counter isn't enough, your check-ins become a rope that frays where you stopped."
+      "line": "When a streak counter isn't enough, your check-ins become a rope that frays where you stopped.",
+      "runsOn": "Web and Android",
+      "category": "LifestyleApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "empora",
       "name": "Empora",
       "url": "https://empora.aoneahsan.com",
+      "docs": "https://empora-docs.aoneahsan.com",
       "home": true,
-      "line": "When a WooCommerce store needs several add-ons, one WordPress plugin holds them and you switch on what you use."
+      "line": "When a WooCommerce store needs several add-ons, one WordPress plugin holds them and you switch on what you use.",
+      "runsOn": "WordPress",
+      "category": "BusinessApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "trizlink",
       "name": "Trizlink",
       "url": "https://trizlink.com",
+      "docs": "https://docs.trizlink.com",
       "home": true,
-      "line": "When a link has to change where it goes without changing itself, with a QR code and a bio page beside it."
+      "line": "When a link has to change where it goes without changing itself, with a QR code and a bio page beside it.",
+      "runsOn": "Web and Android",
+      "category": "BusinessApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "pregnancypal",
       "name": "PregnancyPal",
       "url": "https://pregnancypal.aoneahsan.com",
+      "docs": "https://pregnancypal-docs.aoneahsan.com",
       "home": true,
-      "line": "When the weeks of a pregnancy need a record, it logs blood pressure, symptoms, kicks and visits."
+      "line": "When the weeks of a pregnancy need a record, it logs blood pressure, symptoms, kicks and visits.",
+      "runsOn": "Web and Android",
+      "category": "HealthApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "tilawah",
       "name": "Tilawah",
       "url": "https://tilawah.aoneahsan.com",
+      "docs": null,
       "home": true,
-      "line": "When learning Quran recitation, recorded Tajweed and Tafseer lessons sit beside live one-on-one sessions."
+      "line": "When learning Quran recitation, recorded Tajweed and Tafseer lessons sit beside live one-on-one sessions.",
+      "runsOn": "Web",
+      "category": "EducationalApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "macleanup",
       "name": "macleanup",
       "url": "https://macleanup.aoneahsan.com",
+      "docs": "https://macleanup-docs.aoneahsan.com",
       "home": true,
-      "line": "When a Mac needs cleaning, 28 numbered sections let you look before you run one."
+      "line": "When a Mac needs cleaning, 28 numbered sections let you look before you run one.",
+      "runsOn": "Mac",
+      "category": "UtilitiesApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "linux-cleanup",
       "name": "linux-cleanup",
-      "url": "https://linux-cleanup.aoneahsan.com",
+      "url": "https://linux-cleanup.aoneahsan.com/",
+      "docs": "https://linux-cleanup-docs.aoneahsan.com/",
       "home": true,
-      "line": "When a Linux disk fills with caches, it previews each path and runs a dry run before anything goes."
+      "line": "When a Linux disk fills with caches, it previews each path and runs a dry run before anything goes.",
+      "runsOn": "Linux",
+      "category": "UtilitiesApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "waylock",
       "name": "Waylock",
       "url": "https://waylock.aoneahsan.com",
+      "docs": "https://waylock-docs.aoneahsan.com",
       "home": true,
-      "line": "When a day has many stops, it puts them in order and opens the route in Google Maps. In internal testing, no public install yet."
+      "line": "When a day has many stops, it puts them in order and opens the route in Google Maps. In internal testing, no public install yet.",
+      "runsOn": "Android, in testing",
+      "category": "TravelApplication",
+      "checked": "2026-12-22"
     },
     {
       "id": "capacitor-auth-manager",
       "name": "Capacitor Auth Manager",
-      "url": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docs": "https://capacitor-auth-manager-docs.aoneahsan.com",
       "home": false,
-      "line": "When a Capacitor app needs Google sign-in on web, Android and iOS from one call, with no Firebase."
+      "line": "When a Capacitor app needs Google sign-in on web, Android and iOS from one call, with no Firebase.",
+      "runsOn": "npm",
+      "category": "DeveloperApplication",
+      "checked": "2026-12-02"
     },
     {
       "id": "eatthis",
       "name": "Eat This",
-      "url": "https://eatthis.aoneahsan.com",
+      "url": "https://eatthis.aoneahsan.com/",
+      "docs": "https://eatthis-docs.aoneahsan.com/",
       "home": false,
-      "line": "When you know the nutrient you need but not the food, it searches by nutrient, feeling or time of day."
+      "line": "When you know the nutrient you need but not the food, it searches by nutrient, feeling or time of day.",
+      "runsOn": "Android",
+      "category": "LifestyleApplication",
+      "checked": "2026-11-25"
     },
     {
       "id": "slackvault",
       "name": "SlackVault",
       "url": "https://slackvault.aoneahsan.com",
+      "docs": "https://slackvault-docs.aoneahsan.com",
       "home": false,
-      "line": "When a Slack message has to outlive the plan it was sent on, a copy waits in Firebase your team owns."
+      "line": "When a Slack message has to outlive the plan it was sent on, a copy waits in Firebase your team owns.",
+      "runsOn": "Web and browser",
+      "category": "BusinessApplication",
+      "kind": "browser-extension",
+      "checked": "2026-12-19"
     },
     {
       "id": "smsapp",
       "name": "SMS App",
       "url": "https://smsapp.aoneahsan.com",
+      "docs": "https://smsapp-docs.aoneahsan.com",
       "home": false,
-      "line": "When one message has to reach many Pakistani numbers, it sends from your own Android phone and SIM, and nothing goes until you release the job."
+      "line": "When one message has to reach many Pakistani numbers, it sends from your own Android phone and SIM, and nothing goes until you release the job.",
+      "runsOn": "Android and web",
+      "category": "CommunicationApplication",
+      "checked": "2026-12-16"
     },
     {
       "id": "strata-storage",
       "name": "Strata Storage",
-      "url": "https://stratastorage-docs.aoneahsan.com",
+      "url": "https://stratastorage.aoneahsan.com",
+      "docs": "https://stratastorage-docs.aoneahsan.com",
       "home": false,
-      "line": "When an app stores data in several places, one API covers localStorage, IndexedDB, cookies and native storage."
+      "line": "When an app stores data in several places, one API covers localStorage, IndexedDB, cookies and native storage.",
+      "runsOn": "npm",
+      "category": "DeveloperApplication",
+      "checked": "2026-12-24"
     }
   ]
 }
