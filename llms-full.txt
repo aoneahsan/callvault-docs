@@ -1206,7 +1206,7 @@ Audio exists outside the phone only for recordings that finished uploading to pr
 
 ## The addresses
 
-What Address REST API https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1 OpenAPI 3.1 document /v1/openapi.json , or as Markdown at /v1/openapi.md MCP server for assistants https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp Consent page https://callvault.aoneahsan.com/oauth/consent (an assistant opens it for you)
+What Address REST API Copy API address from Other apps → Access keys OpenAPI 3.1 document The API address followed by /openapi.json , or /openapi.md for Markdown MCP server for assistants Copy it from Other apps → Assistants Consent page https://callvault.aoneahsan.com/oauth/consent (an assistant opens it for you)
 
 Both OpenAPI addresses answer without a key, so a code generator or an agent can read them directly.
 
@@ -1236,13 +1236,13 @@ Source: https://callvault-docs.aoneahsan.com/developers/api/
 
 The CallVault API is a read-only REST API over HTTPS. You send an access key and get JSON back: your recordings' details, the notes on them, a 10-minute audio link, your plan and your household. There are no write or delete routes.
 
-Every address below starts with:
+Every route below follows the API address , which you copy from Other apps → Access keys . The examples in these pages keep that address in CALLVAULT_API :
 
 ```
-https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1
+export CALLVAULT_API="paste the API address here"
 ```
 
-The machine-readable description is the OpenAPI 3.1 document , also served as Markdown . Both answer without a key, and both are built from the same definition the routes are, so they can't drift apart.
+The machine-readable description is the OpenAPI 3.1 document at $CALLVAULT_API/openapi.json , also served as Markdown at $CALLVAULT_API/openapi.md . Both answer without a key, and both are built from the same definition the routes are, so they can't drift apart.
 
 ## Routes
 
@@ -1285,7 +1285,7 @@ The message is written for a person and safe to show. A record that belongs to s
 Lists return 20 at a time. Ask for up to 50 with limit . When meta.next_cursor is not null , send it back as cursor with the same filters and sort to get the next page:
 
 ```
-curl "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings?limit=50&cursor=$NEXT" \
+curl "$CALLVAULT_API/recordings?limit=50&cursor=$NEXT" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1299,7 +1299,7 @@ Every answer carries ratelimit-limit , ratelimit-remaining and ratelimit-reset (
 ## Recordings
 
 ```
-curl "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings?started_at.gte=2026-11-01T00:00:00Z&limit=2" \
+curl "$CALLVAULT_API/recordings?started_at.gte=2026-11-01T00:00:00Z&limit=2" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1369,7 +1369,7 @@ GET /recordings/{id} answers with one of these records.
 ## Notes
 
 ```
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/notes/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91 \
+curl "$CALLVAULT_API/notes/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1383,7 +1383,7 @@ The note is the text you typed, or kept after speaking it. A recording with no n
 ## Audio links
 
 ```
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/audio_link/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91 \
+curl "$CALLVAULT_API/audio_link/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1405,7 +1405,7 @@ curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/audio_link/3f6
 
 "uploaded_at": "2026-11-21T14:02:11+00:00",
 
-"download_url": "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/recording-asset-download?link=cvdl_…",
+"download_url": "https://…/recording-asset-download?link=cvdl_…",
 
 "expires_at": "2026-11-21T14:22:40+00:00"
 
@@ -1427,7 +1427,7 @@ asset_kind says which file you get: original for a single-track recording, or th
 ## Plan and use
 
 ```
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/plan_and_use \
+curl "$CALLVAULT_API/plan_and_use" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1437,7 +1437,7 @@ A list with one record, yours: plan_id and plan_name , via (how you have the pla
 ## Household
 
 ```
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/household \
+curl "$CALLVAULT_API/household" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1468,13 +1468,7 @@ Source: https://callvault-docs.aoneahsan.com/developers/assistants/
 
 Connect Claude, ChatGPT, Claude Code or Cursor to CallVault, then ask about your recordings in plain words, like "How many calls did I record last week?" The assistant can read only what you tick on CallVault's consent page, and it can't change or delete anything.
 
-Every assistant uses the same address:
-
-```
-https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp
-```
-
-Copy it from Other apps → Assistants in the app or the web library , which also show these steps.
+Every assistant uses the same address. Copy it from Other apps → Assistants in the app or the web library , which also show these steps with the address filled in.
 
 ## Connecting one
 
@@ -1482,7 +1476,7 @@ Copy it from Other apps → Assistants in the app or the web library , which als
 
 - In Claude, open Settings , then Connectors , and choose Add custom connector .
 
-- Name it CallVault and paste the address above.
+- Name it CallVault and paste the address you copied.
 
 - Choose Connect . CallVault opens so you can sign in and pick what Claude may read.
 
@@ -1490,17 +1484,17 @@ Copy it from Other apps → Assistants in the app or the web library , which als
 
 - In ChatGPT, open Settings , then Apps & Connectors , then Advanced settings , and turn on Developer mode .
 
-- Choose Create , name it CallVault and paste the address above.
+- Choose Create , name it CallVault and paste the address you copied.
 
 - Choose Connect , sign in to CallVault and pick what ChatGPT may read.
 
 ### Claude Code
 
 -
-In a terminal, run:
+In a terminal, run this with the address you copied:
 
 ```
-claude mcp add --transport http callvault https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp
+claude mcp add --transport http callvault "PASTE-THE-ADDRESS"
 ```
 
 -
@@ -1524,7 +1518,7 @@ Paste this into mcp.json :
 
 "callvault": {
 
-"url": "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp"
+"url": "PASTE-THE-ADDRESS"
 
 }
 
@@ -1574,9 +1568,9 @@ Connected assistants are listed under Other apps → Assistants with the day eac
 
 - Transport: Streamable HTTP, stateless, one endpoint. JSON-RPC batches are refused.
 
-- Discovery: an unauthenticated request gets 401 with WWW-Authenticate pointing at the protected-resource metadata, https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp/.well-known/oauth-protected-resource .
+- Discovery: an unauthenticated request gets 401 with WWW-Authenticate pointing at the protected-resource metadata, at the same address followed by /.well-known/oauth-protected-resource .
 
-- Authorization: OAuth 2.1 with PKCE ( S256 ) and dynamic client registration, through CallVault's Supabase Auth server, https://bnlxrjjwawyampjbfqnu.supabase.co/auth/v1 . The person picks permissions on CallVault's own consent page; CallVault checks its own record of that choice on every call, so a disconnect ends a live token at once rather than when it expires.
+- Authorization: OAuth 2.1 with PKCE ( S256 ) and dynamic client registration, through CallVault's Supabase Auth server, which that metadata names. The person picks permissions on CallVault's own consent page; CallVault checks its own record of that choice on every call, so a disconnect ends a live token at once rather than when it expires.
 
 - Origins: browser requests are accepted from claude.ai , chatgpt.com and openai.com and their subdomains, and from localhost . A request with no Origin header, like a desktop client's, is accepted.
 
@@ -1619,10 +1613,16 @@ cv_pat_ and the next four characters are what your list shows, so you can tell k
 
 ## Sending it
 
+Copy the API address from Other apps → Access keys , where you make the key. The examples in these pages keep that address in CALLVAULT_API :
+
+```
+export CALLVAULT_API="paste the API address here"
+```
+
 Put the key in the Authorization header as a Bearer token:
 
 ```
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings \
+curl "$CALLVAULT_API/recordings" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1634,7 +1634,7 @@ Keep it on a machine you control, in an environment variable or a secrets store,
 GET /v1/token answers with the key's own facts and counts as one request:
 
 ```
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/token \
+curl "$CALLVAULT_API/token" \
 
 -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
@@ -1772,7 +1772,7 @@ A recovery-code sign-in lasts 12 hours and does less than a normal one: it can't
 
 ## If you lose your phone and your recovery codes
 
-Write to aoneahsan@gmail.com from the address on your CallVault account. After we've checked it's really you, a CallVault admin resets your two-step sign-in: it turns two-step off, deletes your recovery codes and forgets your remembered phones and browsers. You get an email when it's done, and you can set it up again with your new phone.
+Write to us from the address on your CallVault account. After we've checked it's really you, a CallVault admin resets your two-step sign-in: it turns two-step off, deletes your recovery codes and forgets your remembered phones and browsers. You get an email when it's done, and you can set it up again with your new phone.
 
 An admin's own two-step is never reset this way; only the owner can reset it, on the server.
 
@@ -2143,7 +2143,7 @@ Wait for Capture is ready before you trust CallVault with anything important. Th
 
 ## How do I update CallVault?
 
-CallVault updates itself from the website release. It checks the release policy, downloads the APK, checks the file's size, SHA-256, version code and version name against that policy, and confirms that its package name and signing certificate match the app already installed. Only then does it open Android's installer. Nothing installs behind your back. If a check fails, the download is discarded and nothing is installed; the manual path below still works, and if neither installs, write to aoneahsan@gmail.com . Android asks once to allow CallVault to install apps, and that one permission is what the updater needs.
+CallVault updates itself from the website release. It checks the release policy, downloads the APK, checks the file's size, SHA-256, version code and version name against that policy, and confirms that its package name and signing certificate match the app already installed. Only then does it open Android's installer. Nothing installs behind your back. If a check fails, the download is discarded and nothing is installed; the manual path below still works, and if neither installs, write to us . Android asks once to allow CallVault to install apps, and that one permission is what the updater needs.
 
 The update screen names the version, the file and its size, with Download verified APK and View release notes .
 
@@ -2275,7 +2275,7 @@ No. CallVault is visible on your phone, with a banner in the app and a persisten
 
 ## What leaves my device?
 
-Nothing, unless you sign in and turn on private cloud backup . Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. There are no third-party analytics or advertising SDKs.
+None of your recordings, unless you sign in and turn on private cloud backup . Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. CallVault does count how it is used: Google Analytics and Amplitude learn which screens were opened and which features were used, and Microsoft Clarity runs only on the public pages, never once you're signed in. None of them receives your recordings, notes, phone numbers or contact names, and there are no third-party ads. The Privacy Policy has the full list.
 
 ## Is there an iOS version?
 
@@ -2299,7 +2299,7 @@ One person owns the household, invites up to 4 others by email, and every member
 
 ## How do I delete my data?
 
-Delete a recording from its detail screen, or start account deletion from Profile . CallVault removes known backed-up files in batches and keeps an upload with an unclear outcome open for administrator review, so a retry message does not mean that the cloud copy has already gone. If recording deletion says "Still processing on the server" , retry from that recording's detail screen. If account deletion shows that message, reopen Delete account from Profile. For a different error or one that persists, email aoneahsan@gmail.com from your account address.
+Delete a recording from its detail screen, or start account deletion from Profile . CallVault removes known backed-up files in batches and keeps an upload with an unclear outcome open for administrator review, so a retry message does not mean that the cloud copy has already gone. If recording deletion says "Still processing on the server" , retry from that recording's detail screen. If account deletion shows that message, reopen Delete account from Profile. For a different error or one that persists, write to us from your account address.
 
 ## How do I update CallVault?
 
@@ -2362,7 +2362,7 @@ Google is the only sign-in method and it needs a working connection. Recording, 
 
 The web library shows only backed-up recordings. Turn the switch on, let an upload finish, or sign in with the phone's account; until then the list stays empty while the phone is full.
 
-Still stuck? Write to aoneahsan@gmail.com with your phone model and Android version.
+Still stuck? Write to us with your phone model and Android version.
 Edit this page
 Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -2613,9 +2613,9 @@ Delete a recording from its detail screen, or start account deletion from Profil
 
 From a recording's detail screen you choose the scope:
 
-- Delete on this phone only : removes the local file and its row from this phone, and leaves the backed-up copy where it is.
+- Remove call audio from this device : removes the local file and its row from this phone, and leaves the backed-up copy where it is.
 
-- Delete everywhere : asks the server to remove known cloud files and the call's details. For a signed-in recording, the app keeps any local copy and deletion state while the server checks related objects and unfinished uploads; the app removes any local copy only after the server confirms removal. If it says "Still processing on the server" , retry from that recording's detail screen. For another error that persists, email aoneahsan@gmail.com .
+- Delete everywhere : asks the server to remove known cloud files and the call's details. For a signed-in recording, the app keeps any local copy and deletion state while the server checks related objects and unfinished uploads; the app removes any local copy only after the server confirms removal. If it says "Still processing on the server" , retry from that recording's detail screen. For another error that persists, write to us .
 
 The web library can request Delete everywhere from a recording's detail view too. If CallVault shows more available cloud space while deletion is still running, that number does not confirm that every related file is gone. Retry until the server confirms removal.
 
@@ -2627,7 +2627,7 @@ Account deletion starts removing known cloud recordings and their details. The s
 
 ## When it's actually finished
 
-Profile shows a processing state while the app asks the server to remove backed-up files. It then shows success or an error message. If it says "Still processing on the server" , reopen Delete account from Profile to resume the saved request. For a different error, or if retries still cannot finish, email aoneahsan@gmail.com from your account address with the subject "Delete my CallVault data" so an administrator can check what happened. An empty file listing is not a completion signal when an upload is unresolved.
+Profile shows a processing state while the app asks the server to remove backed-up files. It then shows success or an error message. If it says "Still processing on the server" , reopen Delete account from Profile to resume the saved request. For a different error, or if retries still cannot finish, write to us from your account address with the subject "Delete my CallVault data" so an administrator can check what happened. An empty file listing is not a completion signal when an upload is unresolved.
 
 Local files already on a phone are removed by the app on that phone. A copy you exported or saved to Downloads lives outside CallVault and is untouched by account deletion, so remove those yourself if you want them gone as well.
 
