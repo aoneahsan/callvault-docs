@@ -13,7 +13,7 @@ CallVault's platform group is the mobile app. A licence for it covers these part
 ## The Android app
 
 - A signed APK with your app name, icon, colours and package name.
-- English and Urdu, as CallVault ships them. Another language is [custom work](https://callvault.aoneahsan.com/white-label/custom-work).
+- The ten languages CallVault comes in. Another language is [custom work](https://callvault.aoneahsan.com/white-label/custom-work).
 - Recording, import, playback, search, notes and export, working without a connection, the same as [in CallVault](../user-guide/recording.md).
 
 ## Download and updates

@@ -33,7 +33,7 @@ It is off until you turn it on. Turn it on and audio uploads as private files on
 
 The palette icon in every header opens one panel: theme, colour, text size, corners, spacing, font, background and motion. Your choice is kept on this device and, when you're signed in, on your account, so a second device opens looking the same.
 
-CallVault ships in **English** and **Urdu (اردو)**. Urdu renders right-to-left and the whole interface mirrors with it, web library included. The app follows your phone or browser locale, and you can set it explicitly here.
+CallVault comes in ten languages: English, Simplified Chinese, Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. The web library has them all; the Android app has them from version 1.8, and English and Urdu before it. Arabic and Urdu read right to left, and the whole screen turns with them. CallVault follows your phone or browser language. To change it, use the globe at the top of a screen or the Language row here.
 
 ## Complete the next step
 
