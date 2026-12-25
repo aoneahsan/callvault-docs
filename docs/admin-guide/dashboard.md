@@ -1,6 +1,6 @@
 ---
 title: "The admin dashboard"
-description: "The CallVault admin dashboard: platform totals and recent activity, then tabs for users, plans, releases, cloud usage, the audit log and roles, at /admin."
+description: "The CallVault admin dashboard: platform totals and recent activity, then tabs for users, plans, releases, cloud usage and the audit log, at /admin."
 sidebar_position: 1
 topics: [admin, dashboard, stats]
 keywords: [callvault admin, admin dashboard, platform totals, user activity]
