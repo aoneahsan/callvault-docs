@@ -12,7 +12,7 @@ Call recordings are among the most sensitive things a phone holds. CallVault is 
 
 ## What CallVault doesn't collect {#what-callvault-doesnt-collect}
 
-There's no advertising SDK. Analytics counts screens and features only; see the Privacy Policy; while private cloud backup is off, which is its state until you turn it on, nothing about a call leaves the phone at all. Stay signed out and the phone keeps working exactly the same.
+There's no advertising SDK. Analytics counts screens and features only; see the Privacy Policy; while private cloud backup is off, which is its state until you turn it on, nothing about a call leaves the phone at all. Stay signed out and the phone still records, plays, searches and exports, with room for 100 recordings.
 
 ## On the phone {#on-the-phone}
 

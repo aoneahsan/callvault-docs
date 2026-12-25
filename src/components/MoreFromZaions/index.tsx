@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import Translate, {translate} from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Heading from '@theme/Heading';
-import {MAIN, Visit, type Sibling} from './roster';
+import {lineOf, MAIN, Visit, type Sibling} from './roster';
 import styles from './styles.module.css';
 
 const SLIDE_MS = 10_000;
@@ -14,7 +14,7 @@ function Card({product}: {product: Sibling}): ReactNode {
     <li className={styles.card}>
       <img className={styles.mark} src={useBaseUrl(`/img/ecosystem/${product.id}.svg`)} alt="" width={44} height={44} loading="lazy" />
       <p className={styles.name}>{product.name}</p>
-      <p className={styles.line}>{product.line}</p>
+      <p className={styles.line}>{lineOf(product)}</p>
       <p className={styles.links}>
         <Visit product={product} />
         <Link to={`/ecosystem/${product.id}/`}>

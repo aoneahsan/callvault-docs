@@ -1,0 +1,28 @@
+/* The five scripts Inter doesn't draw. Each file holds only the letters its pages use; Latin text stays in Inter. */
+@font-face { font-family: 'CallVault zh-Hans'; font-weight: 400 800; font-display: swap; src: url(./type/zh-Hans.woff2) format('woff2'); }
+@font-face { font-family: 'CallVault ja'; font-weight: 400 800; font-display: swap; src: url(./type/ja.woff2) format('woff2'); }
+@font-face { font-family: 'CallVault hi'; font-weight: 400 800; font-display: swap; src: url(./type/hi.woff2) format('woff2'); }
+@font-face { font-family: 'CallVault ar'; font-weight: 400 800; font-display: swap; src: url(./type/ar.woff2) format('woff2'); }
+@font-face { font-family: 'CallVault ur'; font-weight: 400 700; font-display: swap; src: url(./type/ur.woff2) format('woff2'); }
+:root:lang(zh-Hans) { --ifm-font-family-base: 'CallVault zh-Hans', 'Inter', system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+:root:lang(ja) { --ifm-font-family-base: 'CallVault ja', 'Inter', system-ui, 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+:root:lang(hi) { --ifm-font-family-base: 'CallVault hi', 'Inter', system-ui, sans-serif; }
+:root:lang(ar) { --ifm-font-family-base: 'CallVault ar', 'Inter', system-ui, sans-serif; }
+:root:lang(ur) { --ifm-font-family-base: 'CallVault ur', 'Inter', system-ui, sans-serif; }
+
+/* Joined and stacked letters break when they are spaced out, and none of these scripts has capitals or italics. */
+:root:is(:lang(zh-Hans), :lang(ja), :lang(hi), :lang(ar), :lang(ur)) body * { letter-spacing: normal; text-transform: none; font-style: normal; }
+
+/* Marks sit above and below the line. */
+:root:lang(hi) :is(h1, h2, h3, h4) { line-height: 1.35; }
+:root:lang(ar) :is(h1, h2, h3, h4) { line-height: 1.4; }
+:root:is(:lang(zh-Hans), :lang(ja)) :is(h1, h2, h3, h4) { line-height: 1.3; }
+:root:is(:lang(zh-Hans), :lang(ja)) body { line-break: strict; overflow-wrap: anywhere; }
+
+/* Nastaliq is written on a slope and needs twice the room. */
+:root:lang(ur) { --ifm-line-height-base: 2.1; --ifm-heading-line-height: 1.9; }
+:root:lang(ur) body :is(p, li, td, th, dd, dt, label, a, button, summary, span, figcaption):not(pre *, code *) { line-height: 2.1; }
+.dropdown__link:lang(ur) { line-height: 2; }
+
+/* Commands and code read left to right in every language. */
+[dir='rtl'] :is(pre, code, kbd) { direction: ltr; unicode-bidi: isolate; text-align: left; }

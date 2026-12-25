@@ -157,7 +157,7 @@ From a recording's detail screen you can share the audio to another app or save 
 | Needs attention | The list in **Backup & sync health** for anything that stopped, each with a reason. |
 | Synced | The last pipeline state: the audio is uploaded and the call's details are mirrored. |
 | Web library | The signed-in browser view of your backed-up recordings. |
-| Household | A Family group with one owner and up to 5 members. |
+| Household | A Family group of up to 5 members, its owner included. |
 | Seat | One paid place in a household. Family starts at 3 seats. |
 | Required update | A release the phone must install before it records again. |
 | Offline days | How long a phone keeps recording without a verified update check; 14 by default. |

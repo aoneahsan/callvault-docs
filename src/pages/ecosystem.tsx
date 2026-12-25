@@ -8,7 +8,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useIsBrowser from '@docusaurus/useIsBrowser';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
-import {SIBLINGS, Visit, type Sibling} from '@site/src/components/MoreFromZaions/roster';
+import {lineOf, runsOnOf, SIBLINGS, Visit, type Sibling} from '@site/src/components/MoreFromZaions/roster';
 import roster from '@site/src/data/ecosystem.json';
 import styles from './ecosystem.module.css';
 
@@ -35,8 +35,8 @@ function Item({product}: {product: Sibling}): ReactNode {
     <li className={styles.item}>
       <img className={styles.mark} src={useBaseUrl(`/img/ecosystem/${product.id}.svg`)} alt="" width={48} height={48} loading="lazy" />
       <Heading as="h2" id={product.id}>{product.name}</Heading>
-      <p>{product.line}</p>
-      <p className={styles.runs}>{product.runsOn}</p>
+      <p>{lineOf(product)}</p>
+      <p className={styles.runs}>{runsOnOf(product)}</p>
       <div className={styles.links}><Visit product={product} /><Details product={product} /></div>
     </li>
   );
@@ -58,8 +58,8 @@ function Table(): ReactNode {
           {SIBLINGS.map((product) => (
             <tr key={product.id}>
               <th scope="row">{product.name}</th>
-              <td>{product.line}</td>
-              <td>{product.runsOn}</td>
+              <td>{lineOf(product)}</td>
+              <td>{runsOnOf(product)}</td>
               <td><Visit product={product} /><Details product={product} /></td>
             </tr>
           ))}
@@ -87,7 +87,7 @@ export default function Ecosystem(): ReactNode {
     url: page,
     numberOfItems: others,
     itemListElement: SIBLINGS.map((product, index) => ({
-      '@type': 'ListItem', position: index + 1, name: product.name, url: `${page}${product.id}/`, description: product.line,
+      '@type': 'ListItem', position: index + 1, name: product.name, url: `${page}${product.id}/`, description: lineOf(product),
     })),
   };
   return (

@@ -6,7 +6,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
-import {SIBLINGS, Visit} from '@site/src/components/MoreFromZaions/roster';
+import {runsOnOf, SIBLINGS, Visit} from '@site/src/components/MoreFromZaions/roster';
 import styles from '@site/src/pages/ecosystem.module.css';
 import type {ProductCopy} from '@site/src/plugins/ecosystem-pages';
 
@@ -76,7 +76,7 @@ export default function EcosystemProduct({id, copy}: {id: string; copy: ProductC
           </section>
         ))}
         <p className={styles.runs}>
-          <Translate id="ecosystem.checked" values={{runsOn: product.runsOn, date: checked}}>
+          <Translate id="ecosystem.checked" values={{runsOn: runsOnOf(product), date: checked}}>
             {'Runs on: {runsOn}. Checked against its own pages on {date}.'}
           </Translate>
         </p>

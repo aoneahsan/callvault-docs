@@ -4,14 +4,14 @@ import Link from '@docusaurus/Link';
 import Translate, { translate } from '@docusaurus/Translate';
 import { useHistory, useLocation } from '@docusaurus/router';
 import { usePluginData } from '@docusaurus/useGlobalData';
-import { SIBLINGS } from '@site/src/components/MoreFromZaions/roster';
+import { lineOf, SIBLINGS } from '@site/src/components/MoreFromZaions/roster';
 import styles from './sitemap.module.css';
 
 type Entry = { title: string; description: string; permalink: string; tags: string[] };
 type Group = { label: string; permalink?: string; entries: Entry[] };
 type Discovery = { docGroups: Group[]; updates: (Entry & { date: string })[] };
 
-const PRODUCTS: Entry[] = SIBLINGS.map(({ id, name, line }) => ({ title: name, description: line, permalink: `/ecosystem/${id}/`, tags: [] }));
+const products = (): Entry[] => SIBLINGS.map((product) => ({ title: product.name, description: lineOf(product), permalink: `/ecosystem/${product.id}/`, tags: [] }));
 const APP_URL = 'https://callvault.aoneahsan.com';
 
 /** True when every word of the query appears in the entry's title, description or tags. */
@@ -50,7 +50,7 @@ export default function Sitemap(): React.JSX.Element {
   const query = new URLSearchParams(location.search).get('q') ?? '';
 
   const groups = useMemo(() => {
-    const all: Group[] = [...docGroups, { label: translate({ id: 'sitemap.updates', message: 'Updates' }), permalink: '/updates', entries: updates }, { label: translate({ id: 'ecosystem.title', message: 'More from Zaions' }), permalink: '/ecosystem/', entries: PRODUCTS }];
+    const all: Group[] = [...docGroups, { label: translate({ id: 'sitemap.updates', message: 'Updates' }), permalink: '/updates', entries: updates }, { label: translate({ id: 'ecosystem.title', message: 'More from Zaions' }), permalink: '/ecosystem/', entries: products() }];
     return all
       .map((group) => ({ ...group, entries: group.entries.filter((e) => matches(e, query)) }))
       .filter((group) => group.entries.length > 0);

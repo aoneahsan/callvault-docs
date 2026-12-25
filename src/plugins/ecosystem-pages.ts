@@ -18,13 +18,16 @@ export interface ProductCopy {
  * @param context - the site and the language being built
  * @returns the plugin
  */
-export default function ecosystemPages({siteDir, baseUrl, i18n}: LoadContext): Plugin<Record<string, ProductCopy>> {
+export default function ecosystemPages({siteDir, baseUrl, i18n, codeTranslations}: LoadContext): Plugin<Record<string, ProductCopy>> {
   const file = path.join(siteDir, 'src/content/ecosystem', `${i18n.currentLocale}.json`);
   return {
     name: 'callvault-ecosystem-pages',
     getPathsToWatch: () => [file],
     loadContent() {
       if (!existsSync(file)) throw new Error(`No product pages in ${i18n.currentLocale}: src/content/ecosystem/${i18n.currentLocale}.json`);
+      const own = i18n.currentLocale === i18n.defaultLocale ? [] : roster.products.filter((product) => product.id !== 'callvault');
+      const missing = own.flatMap(({id, runsOn}) => [`ecosystem.line.${id}`, `ecosystem.runsOn.${runsOn}`]).filter((key) => !codeTranslations[key]);
+      if (missing.length > 0) throw new Error(`${i18n.currentLocale}/code.json lacks ${missing.join(', ')}`);
       return JSON.parse(readFileSync(file, 'utf8')) as Record<string, ProductCopy>;
     },
     contentLoaded({content, actions}) {

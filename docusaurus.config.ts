@@ -130,7 +130,7 @@ function assertNoLocalPaths(outDir: string, siteDir: string): void {
   }
 }
 
-function discoveryPlugin({ siteDir }: LoadContext): Plugin {
+function discoveryPlugin({ siteDir, i18n }: LoadContext): Plugin {
   return {
     name: 'callvault-discovery',
     async allContentLoaded({ allContent, actions }) {
@@ -185,6 +185,11 @@ function discoveryPlugin({ siteDir }: LoadContext): Plugin {
     },
     async postBuild({ outDir }) {
       assertNoLocalPaths(outDir, siteDir);
+      // Every language writes its own sitemap; the one robots.txt at the site root names them all.
+      if (i18n.currentLocale === i18n.defaultLocale) {
+        const others = LIVE_LOCALES.filter((locale) => locale !== i18n.defaultLocale);
+        await fs.appendFile(path.join(outDir, 'robots.txt'), others.map((locale) => `Sitemap: ${SITE_URL}/${locale}/sitemap.xml\n`).join(''));
+      }
       // Root `/feed.xml` is the updates RSS. Its XSL and CSS travel with it so the relative
       // `rss.xsl` / `rss.css` references still resolve from the site root.
       const source = path.join(outDir, 'updates');
@@ -336,12 +341,12 @@ const config: Config = {
           lastmod: 'date',
           changefreq: null,
           priority: null,
-          ignorePatterns: [
-            // Slashed forms too: under `trailingSlash: true` routes end in `/`.
+          // Slashed forms too: under `trailingSlash: true` routes end in `/`. Every language carries its own prefix.
+          ignorePatterns: LIVE_LOCALES.flatMap((locale) => [
             '/search', '/search/', '/tags', '/tags/', '/tags/**',
             '/updates/archive', '/updates/archive/', '/updates/authors', '/updates/authors/',
             '/updates/tags', '/updates/tags/', '/updates/tags/**',
-          ],
+          ].map((route) => (locale === 'en' ? route : `/${locale}${route}`))),
           filename: 'sitemap.xml',
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) => {
             const items = await defaultCreateSitemapItems(params);
@@ -397,7 +402,7 @@ const config: Config = {
           },
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/scripts.css'],
         },
       } satisfies Preset.Options,
     ],

@@ -20,6 +20,12 @@ export interface Sibling {
 /** Every sibling, the owner's main ones first; CallVault filtered out again in case the vendored copy ever carries it. */
 export const SIBLINGS: readonly Sibling[] = (roster.products as Sibling[]).filter((product) => product.id !== 'callvault');
 
+/** What a sibling is for, in the language being read; `ecosystem-pages.ts` fails the build when a language lacks it. */
+export const lineOf = ({id, line}: Sibling): string => translate({id: `ecosystem.line.${id}`, message: line});
+
+/** Where a sibling runs, in the language being read. */
+export const runsOnOf = ({runsOn}: Sibling): string => translate({id: `ecosystem.runsOn.${runsOn}`, message: runsOn});
+
 /** The owner's main products, in his order: the carousel on every page. */
 export const MAIN: readonly Sibling[] = SIBLINGS.filter((product) => product.home);
 
