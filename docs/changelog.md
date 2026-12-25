@@ -28,7 +28,7 @@ dashboard polish (accessibility, localization, URL state), SEO and discoverabili
 improvements, and this documentation site. Under-the-hood reliability improvements to the
 recording and sync pipeline.
 
-## v1.1.0 — first public release {#v110--first-public-release}
+## v1.1.0 — 2026-07-08 — first public release {#v110--first-public-release}
 
 Record your own calls, play them back with speed controls, search your history, and
 optionally back recordings up to storage you control.
