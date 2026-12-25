@@ -98,7 +98,7 @@ function assertNoLocalPaths(outDir: string, siteDir: string): void {
   }
 }
 
-function discoveryPlugin({ siteDir, i18n }: LoadContext): Plugin {
+function discoveryPlugin({ siteDir }: LoadContext): Plugin {
   return {
     name: 'callvault-discovery',
     async allContentLoaded({ allContent, actions }) {
