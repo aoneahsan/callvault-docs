@@ -8,7 +8,7 @@ keywords: [call recorder cloud backup, where are recordings stored, wifi only ba
 
 # Private cloud backup
 
-Private cloud backup is off until you turn it on. Until then, every recording stays on this phone and nothing about a call leaves it. Turn it on and a copy reaches the web library.
+Private cloud backup is off until you turn it on. Until then, every recording stays on this phone and nothing about a call leaves it. Turn it on and a copy reaches the web library. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
 
 :::note
 Recording laws vary; you are responsible for getting any consent required where you are. This is general information, not legal advice.
@@ -24,7 +24,7 @@ Uploads run on Wi-Fi by default. A setting in the same place allows mobile data 
 
 ## What leaves my device? {#what-leaves-my-device}
 
-Nothing, unless you sign in and turn on private cloud backup. Then the audio uploads as private files: you can reach them in the app and in the web library, and a CallVault administrator can reach them as well. There are no public links to a recording. The web library shows only backed-up recordings, so anything you never backed up isn't there.
+Nothing, unless you sign in and turn on private cloud backup. Then the audio uploads as private files: you can reach them in the app and in the web library, and a CallVault administrator can reach them as well. There are no public links to a recording. The web library shows only backed-up recordings, so anything you never backed up isn't there. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
 
 ## The 100 MB per-file cap {#the-100-mb-per-file-cap}
 

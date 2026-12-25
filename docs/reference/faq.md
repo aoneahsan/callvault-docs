@@ -29,7 +29,7 @@ No. CallVault is visible on your phone, with a banner in the app and a persisten
 
 ## What leaves my device? {#what-leaves-my-device}
 
-None of your recordings, unless you sign in and turn on [private cloud backup](/user-guide/sync-backup#what-leaves-my-device). Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. CallVault does count how it is used: Google Analytics and Amplitude learn which screens were opened and which features were used, and Microsoft Clarity runs only on the public pages, never once you're signed in. None of them receives your recordings, notes, phone numbers or contact names, and there are no third-party ads. The [Privacy Policy](https://callvault.aoneahsan.com/privacy-policy) has the full list.
+None of your recordings, unless you sign in and turn on [private cloud backup](/user-guide/sync-backup#what-leaves-my-device). Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. CallVault does count how it is used: Google Analytics and Amplitude learn which screens were opened and which features were used, and Microsoft Clarity runs only on the public pages, never once you're signed in. None of them receives your recordings, notes, phone numbers or contact names, and there are no third-party ads. The [Privacy Policy](https://callvault.aoneahsan.com/privacy-policy) has the full list. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
 
 ## Is there an iOS version? {#is-there-an-ios-version}
 
