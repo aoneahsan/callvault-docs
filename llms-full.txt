@@ -227,7 +227,7 @@ Every version is in the changelog , and CallVault updates carries the longer rel
 
 Last updated: 21 December 2026. Built by Ahsan Mahmood and published by Zaions . No third-party ads in CallVault. It counts usage with analytics services, and they never receive recordings, notes, numbers or names.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -339,7 +339,7 @@ Every privileged write lands in an append-only audit log carrying the actor, the
 
 Plans and releases is where the release policy every phone reads, the plan limits the server enforces, individual grants, cloud usage and the audit log all live.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -399,7 +399,7 @@ Nothing to do here. Migrate legacy audio , on the Admin · Cloud usage tab, work
 
 Admin · Audit log is append-only. Every privileged write adds one row with the actor, the action, the target and the before and after values, and nothing there can be edited or removed.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -440,7 +440,7 @@ rules.
 A disabled account matches no data rules at all, so it sees zero rows — and the web app
 routes it to a clear "account disabled" screen rather than an empty app.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -471,7 +471,7 @@ rather than a generic "confirm") so there's no ambiguity about what you're about
 Deletion of a user is permanent — the same shape as a user
 deleting their own account .
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -550,7 +550,7 @@ Keeping the audio apart from the call details lets the web library work from the
 
 Read Private cloud backup for what your plan limits, or Security and privacy for who can reach what.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -600,7 +600,7 @@ Open Settings → Storage & sync → Backup & sync health , which sits beside th
 
 Private cloud backup covers turning the switch on and what your plan allows.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -646,7 +646,7 @@ Two-step sign-in adds an authenticator code after Google, and is required for ad
 
 Private cloud backup covers what the switch turns on, and Deleting recordings and your account covers taking it all back.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -685,7 +685,7 @@ The web build is the gate: it's compiled after any change that the web side coul
 the boundary can't drift silently. This is why the same app can be both a real recorder and
 a browser dashboard without shipping device internals to the web.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -716,7 +716,7 @@ recording and sync pipeline.
 Record your own calls, play them back with speed controls, search your history, and
 optionally back recordings up to storage you control.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -786,7 +786,7 @@ Move if these matter more:
 What it does CallVault ACR Phone Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -821,7 +821,7 @@ Move if these matter more:
 What it does CallVault Automatic Call Recorder Pro Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -862,7 +862,7 @@ Move if these matter more:
 What it does CallVault BCR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes No ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Yes ( source )
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -899,7 +899,7 @@ Move if these matter more:
 What it does CallVault Boldbeast Call Recorder Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Partly ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Yes ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -934,7 +934,7 @@ Move if these matter more:
 What it does CallVault Call Recorder Automatic Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -971,7 +971,7 @@ Move if these matter more:
 What it does CallVault CallApp Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Not stated on their site Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1010,7 +1010,7 @@ Move if these matter more:
 What it does CallVault Cube ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Partly ( source ) Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1047,7 +1047,7 @@ Move if these matter more:
 What it does CallVault Phone by Google Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Yes ( source ) Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes No ( source ) Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1082,7 +1082,7 @@ Move if these matter more:
 What it does CallVault Talker ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1119,7 +1119,7 @@ Move if these matter more:
 What it does CallVault TapeACall Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1156,7 +1156,7 @@ Move if these matter more:
 What it does CallVault Truecaller Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Not stated on their site Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1226,7 +1226,7 @@ CallVault emails you when a key is made, when an assistant connects, when two-st
 
 How the data these keys and assistants read is stored, synced and protected is in the CallVault architecture section .
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1458,7 +1458,7 @@ curl "$CALLVAULT_API/household" \
 
 An empty list means you're not in a Family household . The API never says who the other members are, and never reaches their recordings.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1577,7 +1577,7 @@ Connected assistants are listed under Other apps → Assistants with the day eac
 - Access keys: an access key sent as a Bearer token also works here, for a script that wants MCP rather than REST.
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1681,7 +1681,7 @@ Turn off ends a key at once. The next request with it is refused with invalid_to
 
 Your plan sets how many keys you can have at once: 5 on Free, 25 on Pro, 50 on Family. At the limit, Make an access key tells you so; turn one off to make another. Requests from every key share your plan's daily allowance, described on the overview .
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1706,7 +1706,7 @@ The first release.
 - Security and Other apps in the web library as well as the Android app.
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1786,7 +1786,7 @@ Team accounts can't turn it off: admin pages stay locked until two-step is on.
 
 Security → Recent sign-ins lists where your account signed in and how: Google, Google and a code, or Google and a recovery code. Sign out everywhere else ends every other session and keeps this one.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2066,7 +2066,7 @@ Replace secret makes a new one. For the next 24 hours every message carries two 
 
 Pause stops sending: events that happen while it's paused aren't sent to that address later. Resume sends again from that moment. Remove address ends it for good.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2074,7 +2074,657 @@ Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
 
 Source: https://callvault-docs.aoneahsan.com/ecosystem/
 
-This documentation covers CallVault, one of 25 products Ahsan Mahmood builds and publishes under Zaions. Below are the other 24, each described by the problem it starts from. They are separate apps with their own accounts; none of them can read your CallVault recordings. Built by Ahsan Mahmood and published by Zaions . Last updated 18 December 2026.
+This documentation covers CallVault, one of 25 products Ahsan Mahmood builds and publishes under Zaions. Below are the other 24, each described by the problem it starts from. They are separate apps with their own accounts; none of them can read your CallVault recordings.
+
+-
+
+## Rent Party
+
+When game night has to stop halfway, the property game pauses and keeps every deed in place. Web and Android Visit Rent Party (opens in a new tab) Details about Rent Party
+
+-
+
+## LifeWell
+
+When you want to remember what the people in your life told you and what they like, each one gets a page. Web and Android Visit LifeWell (opens in a new tab) Details about LifeWell
+
+-
+
+## Native Update
+
+When a Capacitor app fix can't wait for store review, it ships the new bundle over the air. npm, pub.dev and the web Visit Native Update (opens in a new tab) Details about Native Update
+
+-
+
+## Ahsan Mahmood
+
+When an idea needs a builder, he turns one React codebase into a web app, an Android app and a browser extension. aoneahsan.com Visit aoneahsan.com (opens in a new tab) Details about Ahsan Mahmood
+
+-
+
+## LabFlow
+
+When a diagnostic lab runs on paper and spreadsheets, it tracks orders, samples and results through to release. Web and Android Visit LabFlow (opens in a new tab) Details about LabFlow
+
+-
+
+## Video Controls Plus
+
+When a web video needs slowing down, looping or a timestamped note, without leaving the page. Browser extension Visit Video Controls Plus (opens in a new tab) Details about Video Controls Plus
+
+-
+
+## ZTools
+
+When you need to format, convert or encode something quickly, and want to know whether it leaves your browser. Web, Android and Chrome Visit ZTools (opens in a new tab) Details about ZTools
+
+-
+
+## windowsweep
+
+When a Windows disk fills with caches and update leftovers, it names every path before removing one. Windows Visit windowsweep (opens in a new tab) Details about windowsweep
+
+-
+
+## AchatAI
+
+When you want to talk to chosen people without handing out a phone number, or open a room with no account. Web and Android Visit AchatAI (opens in a new tab) Details about AchatAI
+
+-
+
+## ClearHire
+
+When a resume has to hold up, a past employer can confirm the company, title and dates beside the line. Web and Android Visit ClearHire (opens in a new tab) Details about ClearHire
+
+-
+
+## NetCage
+
+When one Android app should stay offline, NetCage refuses its Wi-Fi, mobile data or both, on a schedule if you like. Android Visit NetCage (opens in a new tab) Details about NetCage
+
+-
+
+## HabitForge
+
+When a streak counter isn't enough, your check-ins become a rope that frays where you stopped. Web and Android Visit HabitForge (opens in a new tab) Details about HabitForge
+
+-
+
+## Empora
+
+When a WooCommerce store needs several add-ons, one WordPress plugin holds them and you switch on what you use. WordPress Visit Empora (opens in a new tab) Details about Empora
+
+-
+
+## Trizlink
+
+When a link has to change where it goes without changing itself, with a QR code and a bio page beside it. Web and Android Visit Trizlink (opens in a new tab) Details about Trizlink
+
+-
+
+## PregnancyPal
+
+When the weeks of a pregnancy need a record, it logs blood pressure, symptoms, kicks and visits. Web and Android Visit PregnancyPal (opens in a new tab) Details about PregnancyPal
+
+-
+
+## Tilawah
+
+When learning Quran recitation, recorded Tajweed and Tafseer lessons sit beside live one-on-one sessions. Web Visit Tilawah (opens in a new tab) Details about Tilawah
+
+-
+
+## macleanup
+
+When a Mac needs cleaning, 28 numbered sections let you look before you run one. Mac Visit macleanup (opens in a new tab) Details about macleanup
+
+-
+
+## linux-cleanup
+
+When a Linux disk fills with caches, it previews each path and runs a dry run before anything goes. Linux Visit linux-cleanup (opens in a new tab) Details about linux-cleanup
+
+-
+
+## Waylock
+
+When a day has many stops, it puts them in order and opens the route in Google Maps. In internal testing, no public install yet. Android, in testing Visit Waylock (opens in a new tab) Details about Waylock
+
+-
+
+## Capacitor Auth Manager
+
+When a Capacitor app needs Google sign-in on web, Android and iOS from one call, with no Firebase. npm Visit Capacitor Auth Manager (opens in a new tab) Details about Capacitor Auth Manager
+
+-
+
+## Eat This
+
+When you know the nutrient you need but not the food, it searches by nutrient, feeling or time of day. Android Visit Eat This (opens in a new tab) Details about Eat This
+
+-
+
+## SlackVault
+
+When a Slack message has to outlive the plan it was sent on, a copy waits in Firebase your team owns. Web and browser Visit SlackVault (opens in a new tab) Details about SlackVault
+
+-
+
+## SMS App
+
+When one message has to reach many Pakistani numbers, it sends from your own Android phone and SIM, and nothing goes until you release the job. Android and web Visit SMS App (opens in a new tab) Details about SMS App
+
+-
+
+## Strata Storage
+
+When an app stores data in several places, one API covers localStorage, IndexedDB, cookies and native storage. npm Visit Strata Storage (opens in a new tab) Details about Strata Storage
+
+Built by Ahsan Mahmood and published by Zaions . Last updated 25 December 2026.
+
+---
+
+# AchatAI: pick how people can reach you
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/achat/
+
+Setting up a messenger starts with one decision: who gets to write to you, and how they find you. Visit AchatAI (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Which way in should you share?
+
+A username for people you'll meet again, an invite link for one person, a QR code when you're face to face.
+
+## When is an anonymous room better?
+
+When nobody wants to register. It opens without an account.
+
+## What if you were offline?
+
+The messages are kept until you're back. Private chats, groups and communities are in the same list.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: ClearHire
+
+---
+
+# Ahsan Mahmood: how to hire the author of these docs
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
+
+The person who wrote this documentation also writes software for others. This is how that starts. Visit aoneahsan.com (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What should you bring to the first call?
+
+The problem, and who has it. He scopes the job on that call and quotes after it.
+
+## What kind of work does he take?
+
+Web apps, Android apps and browser extensions, for clients in any country. He is a full-stack developer based in Lahore.
+
+## What is yours when he is done?
+
+The repository, history included. For thirty days after, he fixes bugs without charging.
+Runs on: aoneahsan.com. Checked against its own pages on 22 December 2026. All products from Zaions Next: LabFlow
+
+---
+
+# Capacitor Auth Manager: check these before installing
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+
+Five minutes of reading can save you from installing the wrong sign-in package. Check three things. Visit Capacitor Auth Manager (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Where does your app run?
+
+The same call covers web, Android and iOS.
+
+## Which provider do you need?
+
+If it's Google, go on. Version 4 has no other one switched on.
+
+## Do you use Firebase?
+
+You may, but the package doesn't ask you to add it.
+Runs on: npm. Checked against its own pages on 2 December 2026. All products from Zaions Next: Eat This
+
+---
+
+# ClearHire: what is public and what is not
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/clearhire/
+
+The first question with a career site is who can read your page. On ClearHire, at the start, nobody can. Visit ClearHire (opens in a new tab) Read its documentation (opens in a new tab)
+
+## When does something become public?
+
+When you publish a profile or a resume link, and not before.
+
+## What does an employer's confirmation cover?
+
+Company, title and dates for one job. It appears next to that job.
+
+## Can you use the resume elsewhere?
+
+Yes. Export it as PDF or DOCX. The free tools, such as the salary calculator, work whether you publish or not.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: NetCage
+
+---
+
+# Eat This: three ways to look for food
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/eatthis/
+
+You can ask Eat This the same question three ways. Which one works depends on what you know. Visit Eat This (opens in a new tab) Read its documentation (opens in a new tab)
+
+## You know the nutrient?
+
+Search by its name. Each food shows what one serving gives you.
+
+## You only know how you feel?
+
+Search by that, or by the time of day. Look for the cheap pick if money is tight.
+
+## The question is medical?
+
+The app says so and points you to a doctor.
+Runs on: Android. Checked against its own pages on 25 November 2026. All products from Zaions Next: SlackVault
+
+---
+
+# Empora: which shop modules to switch on first
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/empora/
+
+One plugin with many modules can be too much at once. Switch on two and look at your shop. Visit Empora (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Which two?
+
+Filters and product comparison are a good pair, and free. Wishlists are free as well.
+
+## What about the modules you don't use?
+
+Leave them off. Each one has its own switch.
+
+## When do you need the dashboard?
+
+When you have a licence to manage or a shop to connect. Without a licence, the free modules go on working.
+Runs on: WordPress. Checked against its own pages on 22 December 2026. All products from Zaions Next: Trizlink
+
+---
+
+# HabitForge: reading the rope it draws for you
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/habitforge/
+
+Most habit apps show a number. HabitForge shows a rope, so it helps to know how to read one. Visit HabitForge (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What does a thick part mean?
+
+Check-ins, one after another. Each adds a little.
+
+## What does a frayed part mean?
+
+You stopped there for a while. What you had built before it is still in the rope.
+
+## Do other people see it?
+
+You can invite friends to a challenge, and there is a leaderboard you may leave. The same account works on the web and on Android.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: Empora
+
+---
+
+# LabFlow: the rules it holds a laboratory to
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/labflow/
+
+Laboratory software is judged by what it refuses to do. LabFlow refuses a few things on purpose. Visit LabFlow (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What can't one person do alone?
+
+Release a result. Somebody else has to approve it first.
+
+## What stops a critical result?
+
+A missing escalation. Until it is recorded, the release stays blocked.
+
+## How does a correction look later?
+
+As a second version. The first remains on file as it was released. Reports go out as frozen copies with an end date, and you can withdraw one.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: Video Controls Plus
+
+---
+
+# LifeWell: where to begin and what you can skip
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/lifewell/
+
+LifeWell has more rooms than you need on day one. Open one of them and ignore the rest. Visit LifeWell (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Which page should you make first?
+
+One for somebody you spoke to this week. Put down what they said and add a photo if you have one.
+
+## Do you have to fill in health data?
+
+No. The health, mind and life stages stay out of the way until you want them.
+
+## Can you leave with your notes?
+
+Yes. There is an export, and the same account opens on the web and on Android.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: Native Update
+
+---
+
+# linux-cleanup: scan first, then read the receipt
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/linux-cleanup/
+
+There are four steps, and only one of them deletes anything. Visit linux-cleanup (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Which steps are safe?
+
+The scan and the dry run. Both list cache paths and leave them alone.
+
+## What does the third step leave you?
+
+A receipt, if you use the desktop app. Keep it until you're sure nothing is missed.
+
+## How do you install it?
+
+Take the AppImage, the .deb or the npx command. Whichever you use, the names of your files stay on the computer.
+Runs on: Linux. Checked against its own pages on 22 December 2026. All products from Zaions Next: Waylock
+
+---
+
+# macleanup: choosing one section out of 28
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/macleanup/
+
+Nobody should run 28 cleanups at once. macleanup numbers them so you can run one. Visit macleanup (opens in a new tab) Read its documentation (opens in a new tab)
+
+## How do you choose?
+
+Read the section's description, then start it as a dry run. Nothing is deleted in that mode.
+
+## Can you undo it?
+
+Sometimes. Certain sections use the Trash, and others remove files for good. The description tells you which.
+
+## Will it surprise you?
+
+It asks before deleting unless you tell it not to. The command line is open under the MIT licence.
+Runs on: Mac. Checked against its own pages on 22 December 2026. All products from Zaions Next: linux-cleanup
+
+---
+
+# Native Update: the order to set it up in
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/native-update/
+
+If you publish a mobile app, treat this as the page to read before your first over-the-air fix. Visit Native Update (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Which SDK is yours?
+
+There are four: Capacitor, React Native, Flutter and Android. On Flutter it updates images and configuration over the air, on Android.
+
+## How careful should the first release be?
+
+Very. Start with a small percentage of people, and look at the result before you raise it.
+
+## What is the way back?
+
+A rollback. Find out where that button is before you need it. It comes with the Free plan, as every feature does.
+Runs on: npm, pub.dev and the web. Checked against its own pages on 22 December 2026. All products from Zaions Next: Ahsan Mahmood
+
+---
+
+# NetCage: set your first rule, and know its limits
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/netcage/
+
+NetCage does one job on Android, and its manual can be short because of it. Visit NetCage (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What is a good first rule?
+
+One app you never need online. Choose Wi-Fi, mobile data or both, and check that everything else still loads.
+
+## When should you make a profile?
+
+When the rule has hours. A profile can hold several apps and switch on by day and time.
+
+## What won't it do?
+
+Block adverts or look inside traffic. It knows the address and the port, and that is all.
+Runs on: Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: HabitForge
+
+---
+
+# PregnancyPal: preparing for a doctor's visit
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/pregnancypal/
+
+An appointment is short. A little writing beforehand makes it longer. Visit PregnancyPal (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What do you write down between visits?
+
+Any question, the moment you have it. There's a list for the doctor.
+
+## What else will you want at hand?
+
+Medication and earlier visits, and kicks once they start. They sit in one record that goes on after the birth.
+
+## Can it replace the visit?
+
+No. It makes suggestions, and the advice comes from your doctor. Your partner sees only what you share.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: Tilawah
+
+---
+
+# Rent Party: what to know before the first round
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/rentparty/
+
+Read this before you call people to the table. A game of Rent Party takes less setting up than a call recorder does. Visit Rent Party (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What do you set up first?
+
+The seats. Hand one phone around, or give some seats to CPU characters. Starting in a browser needs no account.
+
+## Who keeps the books?
+
+The game does. It runs the auctions and works out rent, buildings and mortgages.
+
+## What if you run out of evening?
+
+Pause it. Deeds and money are where you left them when you open the game again, even days later.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: LifeWell
+
+---
+
+# SlackVault: what it needs and where the copy goes
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/slackvault/
+
+SlackVault copies a workspace you have to a place you own. Prepare the place first. Visit SlackVault (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What do you need?
+
+A Firebase project that belongs to the team. The archive is written there.
+
+## What does it ask of Slack?
+
+Permission to read. It asks for nothing that could change a message.
+
+## How does it stay current?
+
+It syncs at 15-minute intervals while a browser has it open. An official Slack export can be imported too, and you can export the archive in four formats.
+Runs on: Web and browser. Checked against its own pages on 19 December 2026. All products from Zaions Next: SMS App
+
+---
+
+# SMS App: build a job, check it, then release it
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/smsapp/
+
+A text to hundreds of people can't be taken back. The steps before sending are the ones that matter. Visit SMS App (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What goes into a job?
+
+One message and a list of Pakistani mobile numbers. Take them from contacts, load a CSV file or type them.
+
+## When does it start?
+
+When you release it. Until then you can look it over.
+
+## And while it runs?
+
+Your phone sends with pauses in between. You can hold it, go on or cancel, and there's a web dashboard.
+Runs on: Android and web. Checked against its own pages on 16 December 2026. All products from Zaions Next: Strata Storage
+
+---
+
+# Strata Storage: which layer should hold what
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/strata-storage/
+
+These docs use browser storage, as most sites do. An app usually needs more than one kind, and that is when a package helps. Visit Strata Storage (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Where do settings go?
+
+In localStorage, IndexedDB or a cookie. You call the same interface for each.
+
+## Where do secrets go?
+
+Into the Keychain on iOS. On Android they are encrypted with a key from the Keystore.
+
+## What comes along with it?
+
+No other packages. It runs on the web, iOS and Android.
+Runs on: npm. Checked against its own pages on 24 December 2026. All products from Zaions Next: Rent Party
+
+---
+
+# Tilawah: how lessons and live sessions fit together
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/tilawah/
+
+Tilawah has two halves, and it is easier to begin when you know which one you want. Visit Tilawah (opens in a new tab)
+
+## What can you do on your own?
+
+Take a recorded course in Tajweed or Tafseer. It remembers how far you got.
+
+## When do you need a teacher?
+
+When you want someone to hear you recite. You book a session for one, and the time you see is your local one.
+
+## How does a child join?
+
+Through a parent, who looks after the profile.
+Runs on: Web. Checked against its own pages on 22 December 2026. All products from Zaions Next: macleanup
+
+---
+
+# Trizlink: links you can change after printing
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/trizlink/
+
+Print a link and you are stuck with it. With Trizlink you are only stuck with its address. Visit Trizlink (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What should you decide before printing?
+
+The words at the end. The address stays, so choose ones you'll still like.
+
+## What can change afterwards?
+
+Where the link leads. The QR code on the poster needs no reprint.
+
+## How exact is the click count?
+
+It is a best effort, so read it as a trend. For several links at once, put them on one bio page. Using it is free.
+Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: PregnancyPal
+
+---
+
+# Video Controls Plus: three controls to learn first
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/video-controls-plus/
+
+The extension has over forty shortcuts. You need three controls to get real use from it. Visit Video Controls Plus (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Which control comes first?
+
+Speed. Anything from 0.1 for a hard passage to 16 for a long silence.
+
+## How do you study one passage?
+
+Mark where it starts and ends. The video repeats that part until you let it go on.
+
+## What if the speaker is too quiet?
+
+Raise the sound, up to 400 per cent. When you hear the part you wanted, write a note and it keeps the time for you.
+Runs on: Browser extension. Checked against its own pages on 22 December 2026. All products from Zaions Next: ZTools
+
+---
+
+# Waylock: what works today and what is planned
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/waylock/
+
+A manual for an unfinished app has to be careful with tenses. This one uses two. Visit Waylock (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What works now?
+
+Putting a day's stops in order and opening the result as a route in Google Maps.
+
+## What is planned?
+
+A way to hold a stop in its place, and help after a wrong turn: go back to your route or take a new one.
+
+## Who can use it?
+
+People in the internal test. Everyone else can read the guides.
+Runs on: Android, in testing. Checked against its own pages on 22 December 2026. All products from Zaions Next: Capacitor Auth Manager
+
+---
+
+# windowsweep: read the dry run before the real one
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/windowsweep/
+
+Cleanup tools deserve suspicion. The right first step with windowsweep is a run that changes nothing. Visit windowsweep (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What does the dry run tell you?
+
+Which paths a real run would touch: package, build, browser and app caches, and what Windows updates left behind.
+
+## Which folders are out of reach?
+
+Your documents, your saved credentials and your browser profiles.
+
+## How do you start it?
+
+With npx in a terminal, or from the desktop app if you'd rather click. Large or old files of your own are left for you to choose.
+Runs on: Windows. Checked against its own pages on 22 December 2026. All products from Zaions Next: AchatAI
+
+---
+
+# ZTools: how to tell what happens to your file
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/ztools/
+
+A manual should tell you what a tool does with your file. ZTools puts that on the tool itself. Visit ZTools (opens in a new tab) Read its documentation (opens in a new tab)
+
+## Where do you look?
+
+On the tool's own page. If a server is involved it says so there.
+
+## What if it says nothing about a server?
+
+Then the job is one of the many done by the browser you have open.
+
+## Which kinds of job are there?
+
+Formatting, converting, encoding and generating, plus small things such as a random picker. You'll find the same set on Google Play and as a Chrome extension.
+Runs on: Web, Android and Chrome. Checked against its own pages on 22 December 2026. All products from Zaions Next: windowsweep
 
 ---
 
@@ -2157,7 +2807,7 @@ Read Permissions and onboarding , which covers what each item on Capture setup a
 
 Stuck later on? The CallVault reference section holds the FAQ and troubleshooting.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2197,7 +2847,7 @@ requires it is yours.
 
 The developer is not a lawyer and this is not legal advice.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2231,7 +2881,7 @@ Some manufacturers stop background services hard enough to lose a recording. All
 
 Wait for Capture is ready , then make one real call and play it back. Recording your calls explains what you're likely to hear when you do.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2305,7 +2955,7 @@ Delete a recording from its detail screen, or start account deletion from Profil
 
 The app checks for a new version , verifies the download's SHA-256 and signing certificate, and opens the Android installer for you, so an update never arrives without you confirming it. Android asks once to allow CallVault to install apps. You can also take a newer APK from the releases page and open it yourself.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2364,7 +3014,7 @@ The web library shows only backed-up recordings. Turn the switch on, let an uplo
 
 Still stuck? Write to us with your phone model and Android version.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2639,7 +3289,7 @@ Account deletion can't be undone. If you only want to stop backing up, turn Priv
 
 If you only wanted to store less, Private cloud backup covers the switch and what your plan allows.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2685,7 +3335,7 @@ The owner can't leave. The owner can delete the household instead, which removes
 
 Your plan and its end date are in Profile . What each limit means day to day is in private cloud backup .
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2729,7 +3379,7 @@ Looking for one call before you play it? Search and favorites finds it by number
 Deleting is covered on its own — you can remove a recording from just this device or from
 everywhere. See Account deletion .
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2763,13 +3413,13 @@ It is off until you turn it on. Turn it on and audio uploads as private files on
 
 The palette icon in every header opens one panel: theme, colour, text size, corners, spacing, font, background and motion. Your choice is kept on this device and, when you're signed in, on your account, so a second device opens looking the same.
 
-CallVault ships in English and Urdu (اردو) . Urdu renders right-to-left and the whole interface mirrors with it, web library included. The app follows your phone or browser locale, and you can set it explicitly here.
+CallVault comes in ten languages: English, Simplified Chinese, Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. The web library has them all; the Android app has them from version 1.8, and English and Urdu before it. Arabic and Urdu read right to left, and the whole screen turns with them. CallVault follows your phone or browser language. To change it, use the globe at the top of a screen or the Language row here.
 
 ## Complete the next step
 
 Deleting recordings and your account is the other thing Profile does, and it's the one worth reading before you press it.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2822,7 +3472,7 @@ Heard what you needed? Playback and export covers the tracks and the combined mi
 
 Not installed yet? Getting started with CallVault covers the APK, its checksum and the permissions recording needs.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2855,7 +3505,7 @@ about or a follow-up.
 Both the favorite flag and the note sync across your devices when you're signed in,
 using last-write-wins: the most recent change on any device is the one that sticks.
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2898,7 +3548,7 @@ New backups pause. Nothing already stored is deleted, and the recordings on your
 
 Open Settings → Storage & sync → Backup & sync health . It sits beside the Private cloud backup switch. The screen shows the queue, the retries, a row for each phone you use, and a Needs attention list for anything that stopped, each entry carrying the reason. Read that reason before you retry.
 Edit this page
-Last updated on Nov 27, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2944,7 +3594,7 @@ Anything that never left the phone. A recording ends up like that for one of thr
 
 Check the switch first. Then check the account. An empty library usually means private cloud backup has never been on, and the next most likely reason is that you signed in with a different Google account from the one on the phone.
 Edit this page
-Last updated on Dec 22, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2980,7 +3630,7 @@ A white-label build records the way CallVault does: through the microphone path 
 
 Why the licence exists, and what it means for people who already use CallVault, is in the post announcing CallVault white-label licences .
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -2994,7 +3644,7 @@ CallVault's platform group is the mobile app. A licence for it covers these part
 
 - A signed APK with your app name, icon, colours and package name.
 
-- English and Urdu, as CallVault ships them. Another language is custom work .
+- The ten languages CallVault comes in. Another language is custom work .
 
 - Recording, import, playback, search, notes and export, working without a connection, the same as in CallVault .
 
@@ -3031,7 +3681,7 @@ CallVault's platform group is the mobile app. A licence for it covers these part
 - White-label and licensing overview .
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -3069,7 +3719,7 @@ Yes, as custom work , quoted and paid separately from the licence. Another langu
 
 By Wise bank transfer. On the payment page you send the transfer to our Wise account and give us its reference; once we confirm it, your licence key and certificate arrive by email. Until online payment opens for CallVault, send the form on the pricing page and we reply by email with the quote. Payment terms are in the Terms of Service .
 Edit this page
-Last updated on Dec 18, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -3098,7 +3748,7 @@ Each deployment serves its licence at /.well-known/callvault-white-label-license
 - Questions businesses ask before licensing CallVault , from source code to payment.
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -3129,7 +3779,7 @@ Your app keeps running on the last version it received. Nothing is switched off,
 - The post announcing CallVault white-label licences .
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -3162,4 +3812,4 @@ A white-label build checks its own licence once when it starts and again when it
 - White-label and licensing overview .
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
