@@ -13,7 +13,7 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | Package | Range | Kind | Purpose |
 |---|---|---|---|
 | `@docusaurus/core`, `faster`, `plugin-content-docs`, `preset-classic`, `theme-common`, `theme-mermaid` | 3.10.2 | runtime | The site generator, Rspack build, docs/blog, theme and Mermaid diagrams |
-| `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Offline search, no third-party service |
+| `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Offline search, no third-party service. 0.55.3 sets its language rules once per process, so `src/plugins/search-language.ts` reloads it for each language. On an update, build without that reload, search in Russian and Arabic, and delete it once both find pages |
 | `@mdx-js/react` | ^3.1.1 | runtime | MDX rendering |
 | `clsx` | ^2.1.1 | runtime | Class names in the custom pages |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting themes |
