@@ -1,14 +1,12 @@
 import fs from 'node:fs/promises';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
 import type { Config, LoadContext, Plugin } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { themes as prismThemes } from 'prism-react-renderer';
-import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platforms';
-import ecosystemRoster from './src/data/ecosystem.json';
+import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import ecosystemPages from './src/plugins/ecosystem-pages';
-import { ABOUT_UPDATED } from './src/data/about-developer';
+import { sitemapItems } from './src/plugins/sitemap-items';
 import {searchLanguage} from './src/plugins/search-language';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter';
@@ -27,37 +25,6 @@ const LANGUAGES: Record<string, string> = {
   fr: 'Français', 'pt-BR': 'Português (Brasil)', ru: 'Русский', ja: '日本語', ur: 'اردو',
 };
 const LIVE_LOCALES = Object.keys(LANGUAGES).filter((locale) => locale === 'en' || existsSync(path.join(__dirname, 'i18n', locale)));
-
-/** A source's last committed edit, not the build day or a post's publication day. */
-function sourceDay(file: string): string {
-  const day = execFileSync('git', ['log', '-1', '--format=%cs', '--', file], {
-    cwd: process.cwd(), encoding: 'utf8',
-  }).trim();
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) {
-    throw new Error(`Sitemap source has no committed change date: ${file}`);
-  }
-  return day;
-}
-
-/** Blog slugs come from the same front matter that creates their routes. */
-async function blogSourceDays(): Promise<Map<string, string>> {
-  const days = new Map<string, string>();
-  for (const file of await fs.readdir('blog')) {
-    if (!/\.mdx?$/.test(file)) continue;
-    const source = await fs.readFile(path.join('blog', file), 'utf8');
-    const frontMatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(source)?.[1];
-    if (!frontMatter) throw new Error(`Blog post has no front matter: ${file}`);
-    if (/^(?:draft|unlisted):\s*true\s*$/m.test(frontMatter)) continue;
-    const slug = /^slug:\s*['"]?([^'"\r\n]+)['"]?\s*$/m.exec(frontMatter)?.[1]
-      ?? file.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.mdx?$/, '');
-    const route = `/updates/${slug.trim().replace(/^\/+|\/+$/g, '')}`;
-    if (days.has(route)) throw new Error(`Duplicate blog sitemap route: ${route}`);
-    days.set(route, sourceDay(path.join('blog', file)));
-  }
-  return days;
-}
-
-const newestDay = (days: Iterable<string>): string => [...days].sort().at(-1) ?? '';
 
 /** Shape published to `/sitemap` and `/feed` through `usePluginData('callvault-discovery')`. */
 type DiscoveryEntry = { title: string; description: string; permalink: string; tags: string[] };
@@ -186,11 +153,6 @@ function discoveryPlugin({ siteDir, i18n }: LoadContext): Plugin {
     },
     async postBuild({ outDir }) {
       assertNoLocalPaths(outDir, siteDir);
-      // Every language writes its own sitemap; the one robots.txt at the site root names them all.
-      if (i18n.currentLocale === i18n.defaultLocale) {
-        const others = LIVE_LOCALES.filter((locale) => locale !== i18n.defaultLocale);
-        await fs.appendFile(path.join(outDir, 'robots.txt'), others.map((locale) => `Sitemap: ${SITE_URL}/${locale}/sitemap.xml\n`).join(''));
-      }
       // Root `/feed.xml` is the updates RSS. Its XSL and CSS travel with it so the relative
       // `rss.xsl` / `rss.css` references still resolve from the site root.
       const source = path.join(outDir, 'updates');
@@ -350,58 +312,7 @@ const config: Config = {
             '/updates/tags', '/updates/tags/', '/updates/tags/**',
           ].map((route) => (locale === 'en' ? route : `/${locale}${route}`))),
           filename: 'sitemap.xml',
-          createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) => {
-            const items = await defaultCreateSitemapItems(params);
-            const blogDays = await blogSourceDays();
-            const newestPostDay = newestDay(blogDays.values());
-            // Slashless, whatever `trailingSlash` puts on the URL, so every date lookup compares one form.
-            // The language prefix goes too: a translated page keeps its English page's dates.
-            const { baseUrl } = params.siteConfig;
-            const routeOf = (url: string): string =>
-              `/${new URL(url).pathname.slice(baseUrl.length)}`.replace(/(.)\/+$/, '$1');
-            const withDates = items.map((item) => {
-              const route = routeOf(item.url);
-              const blogDay = blogDays.get(route);
-              if (blogDay) return { ...item, lastmod: blogDay };
-              // `/apps` lists the released surfaces; it changes when their proof date does.
-              if (route === '/apps') return { ...item, lastmod: APPS_LASTMOD };
-              // `/ecosystem` lists the vendored roster; it changes when the roster is vendored again.
-              if (/^\/ecosystem(\/|$)/.test(route)) return { ...item, lastmod: ecosystemRoster.vendoredOn };
-              // `/about-developer` carries its own visible date; the sitemap uses the same one.
-              if (route === '/about-developer') return { ...item, lastmod: ABOUT_UPDATED };
-              if (route === '/updates') {
-                if (!newestPostDay) throw new Error('Blog index has no dated posts');
-                return { ...item, lastmod: newestPostDay };
-              }
-              if (route === '/feed') {
-                return { ...item, lastmod: newestDay([sourceDay('src/pages/feed.tsx'), newestPostDay]) };
-              }
-              return item;
-            });
-
-            // Generated category indexes change as their listed docs change.
-            const categoriesDated = withDates.map((item) => {
-              if (item.lastmod || routeOf(item.url) === '/sitemap') return item;
-              const route = routeOf(item.url);
-              const children = withDates.filter((child) =>
-                routeOf(child.url).startsWith(`${route}/`) && child.lastmod);
-              if (!children.length) throw new Error(`Sitemap route has no truthful date: ${route}`);
-              return { ...item, lastmod: newestDay(children.map((child) => String(child.lastmod))) };
-            });
-            const sitemapDay = newestDay([
-              sourceDay('src/pages/sitemap.tsx'),
-              ...categoriesDated.filter((item) => routeOf(item.url) !== '/sitemap')
-                .map((item) => String(item.lastmod)),
-            ]);
-            return categoriesDated.map((item) => {
-              const dated = routeOf(item.url) === '/sitemap'
-                ? { ...item, lastmod: sitemapDay } : item;
-              if (!/^\d{4}-\d{2}-\d{2}$/.test(String(dated.lastmod ?? ''))) {
-                throw new Error(`Sitemap route has no truthful date: ${dated.url}`);
-              }
-              return dated;
-            });
-          },
+          createSitemapItems: sitemapItems(LIVE_LOCALES),
         },
         theme: {
           customCss: ['./src/css/custom.css', './src/css/scripts.css'],
