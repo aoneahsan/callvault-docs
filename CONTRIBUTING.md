@@ -45,5 +45,5 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) — e.g.
 
 ## Code of conduct
 
-Be respectful and constructive. Report unacceptable behaviour to
-[aoneahsan@gmail.com](mailto:aoneahsan@gmail.com).
+Be respectful and constructive. Report unacceptable behaviour through
+[the contact section](https://callvault.aoneahsan.com/about-developer#contact).

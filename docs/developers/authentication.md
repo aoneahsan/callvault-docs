@@ -32,10 +32,16 @@ cv_pat_7Hq2…_3a9f0c1e
 
 ## Sending it
 
+Copy the **API address** from [Other apps → Access keys](https://callvault.aoneahsan.com/app/other-apps?tab=keys), where you make the key. The examples in these pages keep that address in `CALLVAULT_API`:
+
+```bash
+export CALLVAULT_API="paste the API address here"
+```
+
 Put the key in the `Authorization` header as a Bearer token:
 
 ```bash
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings \
+curl "$CALLVAULT_API/recordings" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 
@@ -46,7 +52,7 @@ Keep it on a machine you control, in an environment variable or a secrets store,
 `GET /v1/token` answers with the key's own facts and counts as one request:
 
 ```bash
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/token \
+curl "$CALLVAULT_API/token" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 

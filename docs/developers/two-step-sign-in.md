@@ -58,7 +58,7 @@ A recovery-code sign-in lasts 12 hours and does less than a normal one: it can't
 
 ## If you lose your phone and your recovery codes
 
-Write to aoneahsan@gmail.com from the address on your CallVault account. After we've checked it's really you, a CallVault admin resets your two-step sign-in: it turns two-step off, deletes your recovery codes and forgets your remembered phones and browsers. You get an email when it's done, and you can set it up again with your new phone.
+[Write to us](https://callvault.aoneahsan.com/about-developer#contact) from the address on your CallVault account. After we've checked it's really you, a CallVault admin resets your two-step sign-in: it turns two-step off, deletes your recovery codes and forgets your remembered phones and browsers. You get an email when it's done, and you can set it up again with your new phone.
 
 An admin's own two-step is never reset this way; only the owner can reset it, on the server.
 

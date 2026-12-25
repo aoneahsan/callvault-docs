@@ -29,7 +29,7 @@ No. CallVault is visible on your phone, with a banner in the app and a persisten
 
 ## What leaves my device?
 
-Nothing, unless you sign in and turn on [private cloud backup](/user-guide/sync-backup#what-leaves-my-device). Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. There are no third-party analytics or advertising SDKs.
+None of your recordings, unless you sign in and turn on [private cloud backup](/user-guide/sync-backup#what-leaves-my-device). Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. CallVault does count how it is used: Google Analytics and Amplitude learn which screens were opened and which features were used, and Microsoft Clarity runs only on the public pages, never once you're signed in. None of them receives your recordings, notes, phone numbers or contact names, and there are no third-party ads. The [Privacy Policy](https://callvault.aoneahsan.com/privacy-policy) has the full list.
 
 ## Is there an iOS version?
 
@@ -53,7 +53,7 @@ One person owns the household, invites up to 4 others by email, and every member
 
 ## How do I delete my data?
 
-Delete a recording from its detail screen, or start [account deletion](/user-guide/account-deletion) from **Profile**. CallVault removes known backed-up files in batches and keeps an upload with an unclear outcome open for administrator review, so a retry message does not mean that the cloud copy has already gone. If recording deletion says **"Still processing on the server"**, retry from that recording's detail screen. If account deletion shows that message, reopen **Delete account** from Profile. For a different error or one that persists, email **aoneahsan@gmail.com** from your account address.
+Delete a recording from its detail screen, or start [account deletion](/user-guide/account-deletion) from **Profile**. CallVault removes known backed-up files in batches and keeps an upload with an unclear outcome open for administrator review, so a retry message does not mean that the cloud copy has already gone. If recording deletion says **"Still processing on the server"**, retry from that recording's detail screen. If account deletion shows that message, reopen **Delete account** from Profile. For a different error or one that persists, [write to us](https://callvault.aoneahsan.com/about-developer#contact) from your account address.
 
 ## How do I update CallVault?
 

@@ -11,34 +11,28 @@ keywords: [callvault mcp server, claude call recordings, chatgpt connector callv
 
 **Connect Claude, ChatGPT, Claude Code or Cursor to CallVault, then ask about your recordings in plain words, like "How many calls did I record last week?" The assistant can read only what you tick on CallVault's consent page, and it can't change or delete anything.**
 
-Every assistant uses the same address:
-
-```text
-https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp
-```
-
-Copy it from **Other apps → Assistants** in the app or the [web library](https://callvault.aoneahsan.com/app/other-apps?tab=assistants), which also show these steps.
+Every assistant uses the same address. Copy it from **Other apps → Assistants** in the app or the [web library](https://callvault.aoneahsan.com/app/other-apps?tab=assistants), which also show these steps with the address filled in.
 
 ## Connecting one
 
 ### Claude
 
 1. In Claude, open **Settings**, then **Connectors**, and choose **Add custom connector**.
-2. Name it CallVault and paste the address above.
+2. Name it CallVault and paste the address you copied.
 3. Choose **Connect**. CallVault opens so you can sign in and pick what Claude may read.
 
 ### ChatGPT
 
 1. In ChatGPT, open **Settings**, then **Apps & Connectors**, then **Advanced settings**, and turn on **Developer mode**.
-2. Choose **Create**, name it CallVault and paste the address above.
+2. Choose **Create**, name it CallVault and paste the address you copied.
 3. Choose **Connect**, sign in to CallVault and pick what ChatGPT may read.
 
 ### Claude Code
 
-1. In a terminal, run:
+1. In a terminal, run this with the address you copied:
 
    ```bash
-   claude mcp add --transport http callvault https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp
+   claude mcp add --transport http callvault "PASTE-THE-ADDRESS"
    ```
 
 2. Start Claude Code, type `/mcp`, pick **callvault** and choose **Authenticate**.
@@ -53,7 +47,7 @@ Copy it from **Other apps → Assistants** in the app or the [web library](https
    {
      "mcpServers": {
        "callvault": {
-         "url": "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp"
+         "url": "PASTE-THE-ADDRESS"
        }
      }
    }
@@ -102,7 +96,7 @@ Connected assistants are listed under **Other apps → Assistants** with the day
 ## For people building an MCP client
 
 - **Transport:** Streamable HTTP, stateless, one endpoint. JSON-RPC batches are refused.
-- **Discovery:** an unauthenticated request gets `401` with `WWW-Authenticate` pointing at the protected-resource metadata, `https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp/.well-known/oauth-protected-resource`.
-- **Authorization:** OAuth 2.1 with PKCE (`S256`) and dynamic client registration, through CallVault's Supabase Auth server, `https://bnlxrjjwawyampjbfqnu.supabase.co/auth/v1`. The person picks permissions on CallVault's own consent page; CallVault checks its own record of that choice on every call, so a disconnect ends a live token at once rather than when it expires.
+- **Discovery:** an unauthenticated request gets `401` with `WWW-Authenticate` pointing at the protected-resource metadata, at the same address followed by `/.well-known/oauth-protected-resource`.
+- **Authorization:** OAuth 2.1 with PKCE (`S256`) and dynamic client registration, through CallVault's Supabase Auth server, which that metadata names. The person picks permissions on CallVault's own consent page; CallVault checks its own record of that choice on every call, so a disconnect ends a live token at once rather than when it expires.
 - **Origins:** browser requests are accepted from `claude.ai`, `chatgpt.com` and `openai.com` and their subdomains, and from `localhost`. A request with no `Origin` header, like a desktop client's, is accepted.
 - **Access keys:** an [access key](/developers/authentication) sent as a Bearer token also works here, for a script that wants MCP rather than REST.

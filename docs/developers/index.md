@@ -59,9 +59,9 @@ Audio exists outside the phone only for recordings that finished uploading to [p
 
 | What | Address |
 |---|---|
-| REST API | `https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1` |
-| OpenAPI 3.1 document | [`/v1/openapi.json`](https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/openapi.json), or as Markdown at [`/v1/openapi.md`](https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/openapi.md) |
-| MCP server for assistants | `https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/mcp` |
+| REST API | Copy **API address** from [Other apps → Access keys](https://callvault.aoneahsan.com/app/other-apps?tab=keys) |
+| OpenAPI 3.1 document | The API address followed by `/openapi.json`, or `/openapi.md` for Markdown |
+| MCP server for assistants | Copy it from [Other apps → Assistants](https://callvault.aoneahsan.com/app/other-apps?tab=assistants) |
 | Consent page | `https://callvault.aoneahsan.com/oauth/consent` (an assistant opens it for you) |
 
 Both OpenAPI addresses answer without a key, so a code generator or an agent can read them directly.

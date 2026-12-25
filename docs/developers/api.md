@@ -11,13 +11,13 @@ keywords: [callvault rest api, call recordings api, download call recording api,
 
 **The CallVault API is a read-only REST API over HTTPS. You send an [access key](/developers/authentication) and get JSON back: your recordings' details, the notes on them, a 10-minute audio link, your plan and your household.** There are no write or delete routes.
 
-Every address below starts with:
+Every route below follows the **API address**, which you copy from [Other apps → Access keys](https://callvault.aoneahsan.com/app/other-apps?tab=keys). The examples in these pages keep that address in `CALLVAULT_API`:
 
-```text
-https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1
+```bash
+export CALLVAULT_API="paste the API address here"
 ```
 
-The machine-readable description is the [OpenAPI 3.1 document](https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/openapi.json), also served as [Markdown](https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/openapi.md). Both answer without a key, and both are built from the same definition the routes are, so they can't drift apart.
+The machine-readable description is the OpenAPI 3.1 document at `$CALLVAULT_API/openapi.json`, also served as Markdown at `$CALLVAULT_API/openapi.md`. Both answer without a key, and both are built from the same definition the routes are, so they can't drift apart.
 
 ## Routes
 
@@ -70,7 +70,7 @@ The `message` is written for a person and safe to show. A record that belongs to
 Lists return 20 at a time. Ask for up to 50 with `limit`. When `meta.next_cursor` is not `null`, send it back as `cursor` with the same filters and sort to get the next page:
 
 ```bash
-curl "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings?limit=50&cursor=$NEXT" \
+curl "$CALLVAULT_API/recordings?limit=50&cursor=$NEXT" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 
@@ -83,7 +83,7 @@ Every answer carries `ratelimit-limit`, `ratelimit-remaining` and `ratelimit-res
 ## Recordings
 
 ```bash
-curl "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings?started_at.gte=2026-11-01T00:00:00Z&limit=2" \
+curl "$CALLVAULT_API/recordings?started_at.gte=2026-11-01T00:00:00Z&limit=2" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 
@@ -132,7 +132,7 @@ curl "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/recordings?st
 ## Notes
 
 ```bash
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/notes/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91 \
+curl "$CALLVAULT_API/notes/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 
@@ -145,7 +145,7 @@ The note is the text you typed, or kept after speaking it. A recording with no n
 ## Audio links
 
 ```bash
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/audio_link/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91 \
+curl "$CALLVAULT_API/audio_link/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 
@@ -158,7 +158,7 @@ curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/audio_link/3f6
     "size_bytes": 5873664,
     "duration_seconds": 734,
     "uploaded_at": "2026-11-21T14:02:11+00:00",
-    "download_url": "https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/recording-asset-download?link=cvdl_…",
+    "download_url": "https://…/recording-asset-download?link=cvdl_…",
     "expires_at": "2026-11-21T14:22:40+00:00"
   }
 }
@@ -177,7 +177,7 @@ The link stops working at `expires_at`, 10 minutes after it was made, or as soon
 ## Plan and use
 
 ```bash
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/plan_and_use \
+curl "$CALLVAULT_API/plan_and_use" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 
@@ -186,7 +186,7 @@ A list with one record, yours: `plan_id` and `plan_name`, `via` (how you have th
 ## Household
 
 ```bash
-curl https://bnlxrjjwawyampjbfqnu.supabase.co/functions/v1/api/v1/household \
+curl "$CALLVAULT_API/household" \
   -H "Authorization: Bearer $CALLVAULT_KEY"
 ```
 

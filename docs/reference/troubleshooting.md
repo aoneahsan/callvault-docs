@@ -51,4 +51,4 @@ Google is the only sign-in method and it needs a working connection. Recording, 
 
 [The web library](/user-guide/web-app#if-the-list-is-empty) shows only backed-up recordings. Turn the switch on, let an upload finish, or sign in with the phone's account; until then the list stays empty while the phone is full.
 
-Still stuck? Write to aoneahsan@gmail.com with your phone model and Android version.
+Still stuck? [Write to us](https://callvault.aoneahsan.com/about-developer#contact) with your phone model and Android version.

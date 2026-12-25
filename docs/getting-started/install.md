@@ -46,7 +46,7 @@ Wait for **Capture is ready** before you trust CallVault with anything important
 
 ## How do I update CallVault?
 
-CallVault updates itself from the website release. It checks the release policy, downloads the APK, checks the file's size, SHA-256, version code and version name against that policy, and confirms that its package name and signing certificate match the app already installed. Only then does it open Android's installer. Nothing installs behind your back. If a check fails, the download is discarded and nothing is installed; the manual path below still works, and if neither installs, write to aoneahsan@gmail.com. Android asks once to allow CallVault to install apps, and that one permission is what the updater needs.
+CallVault updates itself from the website release. It checks the release policy, downloads the APK, checks the file's size, SHA-256, version code and version name against that policy, and confirms that its package name and signing certificate match the app already installed. Only then does it open Android's installer. Nothing installs behind your back. If a check fails, the download is discarded and nothing is installed; the manual path below still works, and if neither installs, [write to us](https://callvault.aoneahsan.com/about-developer#contact). Android asks once to allow CallVault to install apps, and that one permission is what the updater needs.
 
 The update screen names the version, the file and its size, with **Download verified APK** and **View release notes**.
 

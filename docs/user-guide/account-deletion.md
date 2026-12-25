@@ -14,8 +14,8 @@ Delete a recording from its detail screen, or start account deletion from **Prof
 
 From a recording's detail screen you choose the scope:
 
-- **Delete on this phone only**: removes the local file and its row from this phone, and leaves the backed-up copy where it is.
-- **Delete everywhere**: asks the server to remove known cloud files and the call's details. For a signed-in recording, the app keeps any local copy and deletion state while the server checks related objects and unfinished uploads; the app removes any local copy only after the server confirms removal. If it says **"Still processing on the server"**, retry from that recording's detail screen. For another error that persists, email **aoneahsan@gmail.com**.
+- **Remove call audio from this device**: removes the local file and its row from this phone, and leaves the backed-up copy where it is.
+- **Delete everywhere**: asks the server to remove known cloud files and the call's details. For a signed-in recording, the app keeps any local copy and deletion state while the server checks related objects and unfinished uploads; the app removes any local copy only after the server confirms removal. If it says **"Still processing on the server"**, retry from that recording's detail screen. For another error that persists, [write to us](https://callvault.aoneahsan.com/about-developer#contact).
 
 The web library can request **Delete everywhere** from a recording's detail view too. If CallVault shows more available cloud space while deletion is still running, that number does not confirm that every related file is gone. Retry until the server confirms removal.
 
@@ -27,7 +27,7 @@ Account deletion starts removing known cloud recordings and their details. The s
 
 ## When it's actually finished
 
-Profile shows a processing state while the app asks the server to remove backed-up files. It then shows success or an error message. If it says **"Still processing on the server"**, reopen **Delete account** from Profile to resume the saved request. For a different error, or if retries still cannot finish, email **aoneahsan@gmail.com** from your account address with the subject **"Delete my CallVault data"** so an administrator can check what happened. An empty file listing is not a completion signal when an upload is unresolved.
+Profile shows a processing state while the app asks the server to remove backed-up files. It then shows success or an error message. If it says **"Still processing on the server"**, reopen **Delete account** from Profile to resume the saved request. For a different error, or if retries still cannot finish, [write to us](https://callvault.aoneahsan.com/about-developer#contact) from your account address with the subject **"Delete my CallVault data"** so an administrator can check what happened. An empty file listing is not a completion signal when an upload is unresolved.
 
 Local files already on a phone are removed by the app on that phone. A copy you exported or saved to Downloads lives outside CallVault and is untouched by account deletion, so remove those yourself if you want them gone as well.
 

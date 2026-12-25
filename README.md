@@ -91,4 +91,4 @@ the configured branch build.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Built by Ahsan Mahmood · aoneahsan@gmail.com
+Built by Ahsan Mahmood · [contact](https://callvault.aoneahsan.com/about-developer#contact)
