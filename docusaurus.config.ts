@@ -9,6 +9,7 @@ import { APPS_LASTMOD, OTHER_PLATFORMS, platformHref } from './src/data/platform
 import ecosystemRoster from './src/data/ecosystem.json';
 import ecosystemPages from './src/plugins/ecosystem-pages';
 import { ABOUT_UPDATED } from './src/data/about-developer';
+import {searchLanguage} from './src/plugins/search-language';
 import { seoRedirects } from './src/plugins/seo-redirects.mts';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter';
 import reactApart from './src/plugins/react-apart';
@@ -266,6 +267,7 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
+        language: searchLanguage(process.env.DOCUSAURUS_CURRENT_LOCALE),
         indexBlog: true,
         indexPages: true,
         docsRouteBasePath: '/',
