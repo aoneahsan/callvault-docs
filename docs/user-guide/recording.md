@@ -46,7 +46,7 @@ Where a call has at least two audible tracks whose files are still on the phone,
 
 ## What gets captured for each call {#what-gets-captured-for-each-call}
 
-Alongside the audio, CallVault stores the call's details: the number, the direction, when it started, how long it ran, which SIM handled it, the audio format and the file size. [Data layer](/architecture/data-layer) has the full list. Nothing else is kept. A recording then enters the [sync pipeline](/architecture/pipeline), but only if you signed in and turned private cloud backup on.
+Alongside the audio, CallVault stores the call's details: the number, the direction, when it started, how long it ran, which SIM handled it, the audio format and the file size. [Data layer](/architecture/data-layer) has the full list. A note you write is kept with the call too, and so is a contact name that came with an imported file. A recording then enters the [sync pipeline](/architecture/pipeline), but only if you signed in and turned private cloud backup on.
 
 ## Complete the next step {#complete-the-next-step}
 

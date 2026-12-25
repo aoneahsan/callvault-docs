@@ -49,7 +49,7 @@ Keep it on a machine you control, in an environment variable or a secrets store,
 
 ## Checking what a key can do {#checking-what-a-key-can-do}
 
-`GET /v1/token` answers with the key's own facts and counts as one request:
+`GET /token` answers with the key's own facts and counts as one request:
 
 ```bash
 curl "$CALLVAULT_API/token" \

@@ -210,7 +210,7 @@ A Family owner needs one page: [Plans and Family](./user-guide/plans-and-family.
 
 Administrators start at [the admin dashboard](./admin-guide/dashboard.md). [User management](./admin-guide/user-management.md) covers accounts, [Roles and access](./admin-guide/roles.md) covers how the administrator grant is given and taken away, and [Plans and releases](./admin-guide/plans-and-releases.md) covers plan limits, grants, publishing an Android release and the audit log every privileged write lands in.
 
-Developers start at [CallVault for developers](./developers/index.md). An access key, a connected assistant or a webhook reads parts of one account, read only. [Two-step sign-in](./developers/two-step-sign-in.md) is required before a key can be shown again, and [the API](./developers/api.md), [assistants](./developers/assistants.md) and [webhooks](./developers/webhooks.md) pages carry the details.
+Developers start at [CallVault for developers](./developers/index.md). An access key, a connected assistant or a webhook reads parts of one account, read only. With [two-step sign-in](./developers/two-step-sign-in.md) on, showing a key again asks for a fresh code. [The API](./developers/api.md), [assistants](./developers/assistants.md) and [webhooks](./developers/webhooks.md) pages carry the details.
 
 ## What these docs won't promise {#what-these-docs-wont-promise}
 

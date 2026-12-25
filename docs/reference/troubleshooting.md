@@ -18,7 +18,7 @@ Recording laws vary; you are responsible for getting any consent required where 
 
 Open **[Capture setup](/getting-started/permissions)**. Each item under **Required access** reads **Allowed** or **Needs action**; the battery exemption and the optional accessibility assist sit apart from them. The status line beneath them reads **Capture is ready** or **Setup is incomplete**. Allow whatever needs action, then make a test call.
 
-Two other causes are ordinary Android behavior:
+Two other causes are normal:
 
 - After a restart or a force-stop, Android won't let an app start microphone capture in the background. CallVault posts a notification asking you to open it, and opening it re-arms capture.
 - A required update pauses new recording until you install it; so does being away from a connection past the offline grace, until the phone connects once. The library stays readable either way.

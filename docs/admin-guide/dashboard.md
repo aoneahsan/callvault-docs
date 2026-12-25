@@ -18,12 +18,13 @@ On the web it is `/admin`. On the phone it is **Settings → Admin panel**. Admi
 
 The dashboard opens on **Overview**: the number of accounts on the platform, how many were active in the last 14 days, and a chart of recent activity across it.
 
-Six tabs sit beside it, the same six the web rail carries:
+There are six tabs, on the phone and in the web rail:
 
 - **Overview**, the totals above.
 - **Users**: the list of accounts, each one opening its [user detail](/admin-guide/user-management).
 - **Plans**, **Releases**, **Cloud usage** and **the audit log**: the administrator tools added in 1.3.0, all covered on [Plans and releases](/admin-guide/plans-and-releases).
-- **Roles**: who holds administrator access and how it was granted, on [Roles & access](/admin-guide/roles).
+
+Who holds administrator access, and how it was granted, is on [Roles & access](/admin-guide/roles).
 
 ## What an administrator can actually reach {#what-an-administrator-can-actually-reach}
 
