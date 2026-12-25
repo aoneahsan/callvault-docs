@@ -1,10 +1,10 @@
 ---
-title: "Updates and renewals"
+title: "Updates and renewals for a white-label CallVault"
 description: "What counts as an update for a white-label CallVault, the months of updates included with a licence or buyout, the renewal plans, and what happens without one."
 sidebar_position: 4
 topics: [white-label, licensing, updates]
 keywords: [white label app updates, licence renewal call recorder]
-sidebar_label: "Updates and renewals for a white-label CallVault"
+sidebar_label: "Updates and renewals"
 ---
 
 # Updates and renewals
