@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcallvault_docs=self.webpackChunkcallvault_docs||[]).push([["3220"],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/ur/updates","blogTitle":"CallVault \u06A9\u06D2 \u0627\u067E \u0688\u06CC\u0679\u0633","authorsListPath":"/ur/updates/authors"}')}}]);

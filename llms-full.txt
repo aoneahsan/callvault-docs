@@ -157,7 +157,7 @@ From a recording's detail screen you can share the audio to another app or save 
 
 ## Glossary
 
-Term What it means in CallVault Recording One call: its audio tracks and its details. Track One audio source in a recording. Its label names the source CallVault found. Combined recording A playable mix of a call's available tracks, made on request. Capture setup The screen that checks the access recording needs. Capture is ready The status line when the three required rows are allowed. Setup is incomplete The status line when a required row still needs action. Monitoring The visible ready state in which CallVault records calls as they start. Call monitoring aid The optional accessibility assist. It receives window-state change events only. Count limit The 100 recordings you can keep without signing in. Private cloud backup Opt-in backup of recordings as private files; also the switch's name. Per-recording limit The 100 MB cap on one recording's cloud copy, on every plan. Needs attention The list in Backup & sync health for anything that stopped, each with a reason. Synced The last pipeline state: the audio is uploaded and the call's details are mirrored. Web library The signed-in browser view of your backed-up recordings. Household A Family group with one owner and up to 5 members. Seat One paid place in a household. Family starts at 3 seats. Required update A release the phone must install before it records again. Offline days How long a phone keeps recording without a verified update check; 14 by default. SHA256SUMS The file on each release that holds the checksum for its APK.
+Term What it means in CallVault Recording One call: its audio tracks and its details. Track One audio source in a recording. Its label names the source CallVault found. Combined recording A playable mix of a call's available tracks, made on request. Capture setup The screen that checks the access recording needs. Capture is ready The status line when the three required rows are allowed. Setup is incomplete The status line when a required row still needs action. Monitoring The visible ready state in which CallVault records calls as they start. Call monitoring aid The optional accessibility assist. It receives window-state change events only. Count limit The 100 recordings you can keep without signing in. Private cloud backup Opt-in backup of recordings as private files; also the switch's name. Per-recording limit The 100 MB cap on one recording's cloud copy, on every plan. Needs attention The list in Backup & sync health for anything that stopped, each with a reason. Synced The last pipeline state: the audio is uploaded and the call's details are mirrored. Web library The signed-in browser view of your backed-up recordings. Household A Family group of up to 5 members, its owner included. Seat One paid place in a household. Family starts at 3 seats. Required update A release the phone must install before it records again. Offline days How long a phone keeps recording without a verified update check; 14 by default. SHA256SUMS The file on each release that holds the checksum for its APK.
 
 ## Where each setting lives
 
@@ -612,7 +612,7 @@ Call recordings are among the most sensitive things a phone holds. CallVault is 
 
 ## What CallVault doesn't collect
 
-There's no advertising SDK. Analytics counts screens and features only; see the Privacy Policy; while private cloud backup is off, which is its state until you turn it on, nothing about a call leaves the phone at all. Stay signed out and the phone keeps working exactly the same.
+There's no advertising SDK. Analytics counts screens and features only; see the Privacy Policy; while private cloud backup is off, which is its state until you turn it on, nothing about a call leaves the phone. The one exception is Speak: when you dictate a note, that clip is sent to be turned into text, and only after you agree. Stay signed out and the phone still records, plays, searches and exports, with room for 100 recordings.
 
 ## On the phone
 
@@ -804,7 +804,7 @@ Stay on Automatic Call Recorder Pro if one of these is you:
 
 Move if these matter more:
 
-- CallVault was updated this year. Its listing last changed in November 2022.
+- CallVault was updated this year. Automatic Call Recorder Pro's listing last changed in November 2022.
 
 - Once you turn it on, backup runs by itself. This app’s listing has you share each recording by hand.
 
@@ -2925,7 +2925,7 @@ No. CallVault is visible on your phone, with a banner in the app and a persisten
 
 ## What leaves my device?
 
-None of your recordings, unless you sign in and turn on private cloud backup . Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. CallVault does count how it is used: Google Analytics and Amplitude learn which screens were opened and which features were used, and Microsoft Clarity runs only on the public pages, never once you're signed in. None of them receives your recordings, notes, phone numbers or contact names, and there are no third-party ads. The Privacy Policy has the full list.
+None of your recordings, unless you sign in and turn on private cloud backup . Then audio uploads as private files that only you and a CallVault administrator can reach, with no public links; the web library shows that recording to you on any browser you sign into. CallVault does count how it is used: Google Analytics and Amplitude learn which screens were opened and which features were used, and Microsoft Clarity runs only on the public pages, never once you're signed in. None of them receives your recordings, notes, phone numbers or contact names, and there are no third-party ads. The Privacy Policy has the full list. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
 
 ## Is there an iOS version?
 
@@ -3513,7 +3513,7 @@ Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 Source: https://callvault-docs.aoneahsan.com/user-guide/sync-backup/
 
-Private cloud backup is off until you turn it on. Until then, every recording stays on this phone and nothing about a call leaves it. Turn it on and a copy reaches the web library.
+Private cloud backup is off until you turn it on. Until then, every recording stays on this phone and nothing about a call leaves it. Turn it on and a copy reaches the web library. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
 
 note
 Recording laws vary; you are responsible for getting any consent required where you are. This is general information, not legal advice.
@@ -3530,7 +3530,7 @@ Uploads run on Wi-Fi by default. A setting in the same place allows mobile data 
 
 ## What leaves my device?
 
-Nothing, unless you sign in and turn on private cloud backup. Then the audio uploads as private files: you can reach them in the app and in the web library, and a CallVault administrator can reach them as well. There are no public links to a recording. The web library shows only backed-up recordings, so anything you never backed up isn't there.
+Nothing, unless you sign in and turn on private cloud backup. Then the audio uploads as private files: you can reach them in the app and in the web library, and a CallVault administrator can reach them as well. There are no public links to a recording. The web library shows only backed-up recordings, so anything you never backed up isn't there. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
 
 ## The 100 MB per-file cap
 

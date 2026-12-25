@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>CallVault updates</title>
+        <link>https://callvault-docs.aoneahsan.com/hi/updates/</link>
+        <description>Release notes and announcements for CallVault.</description>
+        <lastBuildDate>Sun, 22 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>hi</language>
+        <copyright>Copyright © 2026 CallVault.</copyright>
+        <item>
+            <title><![CDATA[CallVault अब आपकी अपनी स्क्रिप्ट और असिस्टेंट के लिए खुला है, सिर्फ़ पढ़ने के लिए]]></title>
+            <link>https://callvault-docs.aoneahsan.com/hi/updates/callvault-other-apps/</link>
+            <guid>https://callvault-docs.aoneahsan.com/hi/updates/callvault-other-apps/</guid>
+            <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[एक्सेस कुंजियां, Claude, ChatGPT, Claude Code और Cursor के लिए MCP सर्वर, हस्ताक्षर वाले वेबहुक और दो-चरण साइन इन। बाहरी ऐप्स सिर्फ़ पढ़ते हैं, कभी कुछ बदलते या मिटाते नहीं।]]></description>
+            <content:encoded><![CDATA[<p>अब अपने टूल को अपने CallVault खाते से जोड़ा जा सकता है। बैकअप स्क्रिप्ट एक्सेस कुंजी से आपकी रिकॉर्डिंग पढ़ सकती है, Claude या ChatGPT “पिछले हफ़्ते कितनी कॉल रिकॉर्ड हुईं?” का जवाब दे सकता है, और रिकॉर्डिंग का ऑडियो पूरा अपलोड होते ही आपके सर्वर को खबर मिल सकती है।</p>
+<!-- -->
+<p>यह सब सिर्फ़ पढ़ने के लिए है। CallVault के बाहर की कोई चीज़ रिकॉर्डिंग, नोट या सेटिंग को बदल या मिटा नहीं सकती। संपर्क के नाम और फ़ोन नंबर कभी बाहर नहीं जाते: बाहरी ऐप तक रिकॉर्डिंग अपनी दिशा और समय वाले शीर्षक के साथ पहुंचती है, जैसे “Incoming call, 20 Nov, 16:42”।</p>
+<p>ऑडियो के मामले में हमने खास सावधानी रखी, क्योंकि कॉल में दूसरे व्यक्ति की आवाज़ भी होती है। किसी ऐप या असिस्टेंट को ऑडियो तभी मिलता है, जब आप उसके लिए <strong>ऑडियो डाउनलोड</strong> चुनें, और तब भी सिर्फ़ आपकी बैकअप की गई किसी एक रिकॉर्डिंग के लिंक के रूप में, जो 10 मिनट बाद काम करना बंद कर देता है।</p>
+<p>इसके साथ दो-चरण साइन इन भी आया, फ़ोन पर और वेब लाइब्रेरी में। उसके चालू होने पर सिर्फ़ आपका Google खाता हाथ लगने से कोई कुंजी नहीं बना सकता।</p>
+<p>सब कुछ <strong>अन्य ऐप्स</strong> और <strong>सुरक्षा</strong> में है, Android ऐप में और अब वेब लाइब्रेरी में भी। API, हर क्लाइंट के लिए असिस्टेंट का सेटअप, Node और Python में वेबहुक के हस्ताक्षर की जांच, और दो-चरण साइन इन, सब <a class="" href="https://callvault-docs.aoneahsan.com/hi/developers/">डेवलपर दस्तावेज़</a> में हैं।</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault अब आपके नाम से चल सकता है]]></title>
+            <link>https://callvault-docs.aoneahsan.com/hi/updates/callvault-white-label/</link>
+            <guid>https://callvault-docs.aoneahsan.com/hi/updates/callvault-white-label/</guid>
+            <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[कारोबार CallVault का लाइसेंस अपने Android कॉल रिकॉर्डर के रूप में ले सकते हैं, या सोर्स पूरा खरीद सकते हैं। लाइसेंस में क्या-क्या है, और कीमत कहां मिलेगी।]]></description>
+            <content:encoded><![CDATA[<p>अब कोई कारोबार CallVault को अपने यूज़र के लिए अपने नाम से दे सकता है। हम उस कारोबार के नाम, आइकन और रंगों के साथ Android ऐप बनाते हैं, डाउनलोड पेज उसके डोमेन पर रखते हैं, और उसके पीछे बैकअप, एडमिन डैशबोर्ड और अपडेट चलाते रहते हैं।</p>
+<!-- -->
+<p>ऐप वैसे ही दिया जाता है जैसे आज CallVault मिलता है: खरीदार की अपनी साइट से साइन किया हुआ APK, और वही अपने-आप अपडेट। वह रिकॉर्ड भी उसी तरह करता है, उसी माइक्रोफ़ोन से जिसे साधारण Android ऐप इस्तेमाल कर सकता है, इसलिए भरोसा करने से पहले खरीदार के यूज़र को एक असली कॉल से जांच लेना चाहिए।</p>
+<p>लाइसेंस में सोर्स कोड हमारे पास रहता है। पूरी खरीद में रिपॉज़िटरी सौंप दी जाती है और हम CallVault किसी और को बेचना बंद कर देते हैं, जिसके बदले उसके सकल राजस्व पर 7% रॉयल्टी होती है, जब तक उससे कमाई होती रहे; उससे पहले बेचे गए लाइसेंस की शर्तें बनी रहती हैं। दोनों के साथ छह महीने के अपडेट आते हैं, और रिन्यूअल उन्हें आगे बढ़ाते हैं।</p>
+<p>कीमत <a href="https://callvault.aoneahsan.com/white-label/pricing" target="_blank" rel="noopener noreferrer" class="">व्हाइट-लेबल की कीमत वाले पेज</a> पर है, जो सीधे हमारी लाइसेंस सेवा से ली जाती है। क्या-क्या दिया जाता है, सेटअप और लाइसेंस की जांच, यह सब <a class="" href="https://callvault-docs.aoneahsan.com/hi/white-label/">व्हाइट-लेबल दस्तावेज़</a> में है।</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.3.0]]></title>
+            <link>https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-3-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-3-0/</guid>
+            <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[सार्वजनिक फ़ाइल लिंक की जगह निजी क्लाउड बैकअप। हर ट्रैक को अलग चलाना और एक्सपोर्ट करना, कैप्चर सेटअप, और जांचे हुए अपडेट। डिवाइस पर टेस्ट के लिए प्री-रिलीज़।]]></description>
+            <content:encoded><![CDATA[<p>डिवाइस पर टेस्ट के लिए बनी प्री-रिलीज़ 1.3.0 में तीन बातें खास हैं। क्लाउड कॉपी अब एक निजी फ़ाइल है, कॉल खोलने पर वे अलग-अलग ट्रैक दिखते हैं जो CallVault को मिले, और ज़रूरी कॉल से पहले एक स्क्रीन बता देती है कि फ़ोन रिकॉर्ड करने के लिए तैयार है या नहीं।</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-120-left-you">1.2.0 में क्या कमी थी<a href="https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-3-0/#where-120-left-you" class="hash-link" aria-label="“1.2.0 में क्या कमी थी” का सीधा लिंक" title="“1.2.0 में क्या कमी थी” का सीधा लिंक" translate="no">​</a></h2>
+<p>चलाना, खोजना, नोट और एक्सपोर्ट, सब काम करते थे। पर बैकअप की गई रिकॉर्डिंग एक सार्वजनिक लिंक के पीछे रखी एक फ़ाइल थी, और किसी एक ट्रैक तक अलग से पहुंचा नहीं जा सकता था। कॉल से पहले कुछ भी यह नहीं बताता था कि फ़ोन रिकॉर्ड करने के लिए तैयार है या नहीं।</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-130-changes">1.3.0 क्या बदलता है<a href="https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-3-0/#what-130-changes" class="hash-link" aria-label="“1.3.0 क्या बदलता है” का सीधा लिंक" title="“1.3.0 क्या बदलता है” का सीधा लिंक" translate="no">​</a></h2>
+<p>क्लाउड कॉपी अब एक निजी फ़ाइल है। उसे ऐप और वेब लाइब्रेरी में खोला जा सकता है, और CallVault का एडमिन भी उसे खोल सकता है। किसी रिकॉर्डिंग का सार्वजनिक लिंक नहीं होता, और निजी क्लाउड बैकअप अब भी आपके चालू करने तक बंद रहता है। 1.2.0 के बैकअप पहले ही नई जगह ले जाए जा चुके हैं; आपको कुछ नहीं करना है।</p>
+<p>कॉल अब उन ट्रैक के रूप में खुलती है जो CallVault को मिले, और हर एक पर उसका असली स्रोत लिखा होता है। एक ट्रैक चलाएं। एक एक्सपोर्ट करें, या जो मौजूद है उसे मिलाकर मिली-जुली रिकॉर्डिंग बनवाएं।</p>
+<p>कैप्चर सेटअप में माइक्रोफ़ोन, फ़ोन की स्थिति और सूचनाओं पर “अनुमति है” या “कुछ करना बाकी है” लिखा होता है, और उनके नीचे बैटरी की छूट और सुलभता से वैकल्पिक मदद है। वह बताता है कि फ़ोन रिकॉर्ड करने के लिए तैयार है या नहीं।</p>
+<p>खाते के बिना फ़ोन पर 100 रिकॉर्डिंग रखी जा सकती हैं। सीमा पूरी होने पर नई रिकॉर्डिंग रुक जाती है। कुछ भी नहीं मिटता, और चलाना, खोजना और एक्सपोर्ट काम करते रहते हैं; Google से साइन इन करने पर गिनती की सीमा हट जाती है।</p>
+<p>Free, Pro और Family प्लान निजी क्लाउड बैकअप की सीमाएं तय करते हैं, और कुछ नहीं। रिकॉर्डिंग, इंपोर्ट, चलाना, खोजना, नोट और एक्सपोर्ट हर प्लान में मुफ़्त हैं।</p>
+<p>अपडेट वेबसाइट की रिलीज़ से आते हैं। ऐप डाउनलोड के साइज़, SHA-256 और वर्शन कोड को रिलीज़ नीति से, और पैकेज के नाम और साइनिंग सर्टिफ़िकेट को इंस्टॉल किए हुए ऐप से मिलाता है, फिर Android का इंस्टॉलर खोलता है।</p>
+<p>हर नई स्क्रीन अंग्रेज़ी और उर्दू में है, ब्रांड के नए रंग के साथ।</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-to-do-with-this-build">इस बिल्ड का क्या करें<a href="https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-3-0/#what-to-do-with-this-build" class="hash-link" aria-label="“इस बिल्ड का क्या करें” का सीधा लिंक" title="“इस बिल्ड का क्या करें” का सीधा लिंक" translate="no">​</a></h2>
+<p>यह बिल्ड डिवाइस पर टेस्ट के लिए बनी प्री-रिलीज़ है। यह अपने APK और <code>SHA256SUMS</code> फ़ाइल के साथ सार्वजनिक रिलीज़ पेज पर है; डाउनलोड बटन तब दिखेगा, जब कोई रिलीज़ स्थिर हो जाएगी।</p>
+<p>APK को SHA256SUMS से मिलाकर जांचें, इंस्टॉल करें, फिर कैप्चर सेटअप खोलें और उसमें “रिकॉर्ड करने के लिए तैयार” दिखने तक आगे बढ़ें। उसके बाद एक टेस्ट कॉल करें। साधारण ऐप ऑडियो के कौन-से स्रोत सुन सकता है, यह आपका फ़ोन तय करता है, और कई फ़ोन पर दूसरे व्यक्ति की आवाज़ सिर्फ़ स्पीकर पर साफ़ आती है। किसी ज़रूरी कॉल के लिए इस बिल्ड पर भरोसा करने से पहले सुनकर देख लें।</p>
+<p>रिकॉर्डिंग के कानून अलग-अलग हैं; आपके यहां ज़रूरी सहमति लेना आपकी ज़िम्मेदारी है। यह सामान्य जानकारी है, कानूनी सलाह नहीं।</p>
+<p>इंस्टॉल के चरणों और SHA-256 की जांच के लिए <a class="" href="https://callvault-docs.aoneahsan.com/hi/getting-started/install/">सेटअप पढ़ें</a>, या छोटे रूप के लिए <a class="" href="https://callvault-docs.aoneahsan.com/hi/changelog/">बदलावों की सूची</a>।</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.2.0]]></title>
+            <link>https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-2-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-2-0/</guid>
+            <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[CallVault 1.2.0 में पैकेज और प्लैटफ़ॉर्म ताज़ा हुए, वेब डैशबोर्ड निखरा, SEO बेहतर हुआ और एक नई दस्तावेज़ साइट आई। जारी होने की तारीख 22 जुलाई 2026।]]></description>
+            <content:encoded><![CDATA[<p>CallVault 1.2.0 ऐप के पैकेज और प्लैटफ़ॉर्म को नवीनतम करता है, वेब डैशबोर्ड को
+निखारता है, और यह दस्तावेज़ साइट जोड़ता है।</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-new">नया क्या है<a href="https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-2-0/#whats-new" class="hash-link" aria-label="“नया क्या है” का सीधा लिंक" title="“नया क्या है” का सीधा लिंक" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>प्लैटफ़ॉर्म ताज़ा हुआ</strong>: Riverpod, राउटिंग, चार्ट और दूसरे पैकेज नवीनतम वर्शन पर लाए गए।</li>
+<li class=""><strong>वेब डैशबोर्ड निखरा</strong>: सुलभता के सुधार, स्थानीय भाषाएं, और URL में स्थिति, ताकि टैब,
+फ़िल्टर और खोज पेज रीफ़्रेश करने या लिंक शेयर करने पर बने रहें।</li>
+<li class="">वेब के सभी हिस्सों में <strong>SEO और आसानी से मिलने</strong> से जुड़े सुधार।</li>
+<li class=""><strong>यह दस्तावेज़ साइट।</strong></li>
+<li class=""><strong>भरोसेमंदी</strong>: रिकॉर्डिंग और सिंक पाइपलाइन में अंदरूनी सुधार।</li>
+</ul>
+<p>पूरी <a class="" href="https://callvault-docs.aoneahsan.com/hi/changelog/">बदलावों की सूची</a> देखें, या <a class="" href="https://callvault-docs.aoneahsan.com/hi/getting-started/install/">इंस्टॉल गाइड</a> से शुरू करें।</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.1.0 — पहली सार्वजनिक रिलीज़]]></title>
+            <link>https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-1-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-1-0/</guid>
+            <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[CallVault 1.1.0, पहली सार्वजनिक रिलीज़: अपनी कॉल रिकॉर्ड करें, रफ़्तार बदलकर चलाएं, अपने इतिहास में खोजें, और चाहें तो रिकॉर्डिंग का बैकअप लें।]]></description>
+            <content:encoded><![CDATA[<p>CallVault की पहली सार्वजनिक रिलीज़: Android के लिए एक निजी कॉल रिकॉर्डर, जो आपकी कॉल पहले
+फ़ोन पर, ऑफ़लाइन रखता है और, आप चाहें तो, आपके निजी क्लाउड स्टोरेज में उनका बैकअप लेता है।</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="highlights">खास बातें<a href="https://callvault-docs.aoneahsan.com/hi/updates/callvault-1-1-0/#highlights" class="hash-link" aria-label="“खास बातें” का सीधा लिंक" title="“खास बातें” का सीधा लिंक" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>अपनी कॉल अपने-आप रिकॉर्ड करें</strong>, इस ईमानदार जानकारी के साथ कि सामान्य Android
+फ़ोन क्या रिकॉर्ड कर सकता है और क्या नहीं।</li>
+<li class="">रफ़्तार बदलकर <strong>चलाएं</strong>, और अपने इतिहास में नंबर, संपर्क या नोट से <strong>खोजें</strong>।</li>
+<li class=""><strong>पसंदीदा और नोट</strong>, जो साइन इन होने पर आपके सभी डिवाइस पर सिंक होते हैं।</li>
+<li class="">आपके निजी क्लाउड स्टोरेज में <strong>वैकल्पिक बैकअप</strong>। सब कुछ पहले फ़ोन पर रहता है, इसलिए ऑफ़लाइन
+होने पर भी कुछ नहीं खोता।</li>
+</ul>
+<p>CallVault Google Play पर नहीं है; इसे
+<a class="" href="https://callvault-docs.aoneahsan.com/hi/getting-started/install/">APK से सीधे इंस्टॉल करें</a>।</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

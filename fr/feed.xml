@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>CallVault updates</title>
+        <link>https://callvault-docs.aoneahsan.com/fr/updates/</link>
+        <description>Release notes and announcements for CallVault.</description>
+        <lastBuildDate>Sun, 22 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>fr</language>
+        <copyright>Copyright © 2026 CallVault.</copyright>
+        <item>
+            <title><![CDATA[CallVault s’ouvre à vos propres scripts et assistants, en lecture seule]]></title>
+            <link>https://callvault-docs.aoneahsan.com/fr/updates/callvault-other-apps/</link>
+            <guid>https://callvault-docs.aoneahsan.com/fr/updates/callvault-other-apps/</guid>
+            <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Clés d’accès, serveur MCP pour Claude, ChatGPT, Claude Code et Cursor, webhooks signés et connexion en deux étapes. Les applis extérieures ne font que lire.]]></description>
+            <content:encoded><![CDATA[<p>Vous pouvez désormais brancher vos propres outils sur votre compte CallVault. Un script de sauvegarde peut lire vos enregistrements avec une clé d’accès, Claude ou ChatGPT peut répondre à « Combien d’appels ai-je enregistrés la semaine dernière ? », et votre serveur peut être prévenu dès que l’envoi de l’audio d’un enregistrement se termine.</p>
+<!-- -->
+<p>Tout est en lecture seule. Rien, en dehors de CallVault, ne peut modifier ni supprimer un enregistrement, une note ou un réglage. Les noms de contact et les numéros de téléphone ne sortent jamais : un enregistrement parvient à une appli extérieure avec un titre formé de son sens et de son heure, comme « Incoming call, 20 Nov, 16:42 ».</p>
+<p>L’audio est le point sur lequel nous avons été particulièrement prudents, parce qu’un appel contient la voix de votre correspondant. Une appli ou un assistant n’obtient l’audio que si vous cochez <strong>Téléchargement de l’audio</strong> pour lui, et seulement sous la forme d’un lien vers l’un de vos propres enregistrements sauvegardés, qui cesse de fonctionner après 10 minutes.</p>
+<p>La connexion en deux étapes est arrivée en même temps, sur le téléphone et dans la bibliothèque web. Une fois activée, personne ne peut créer de clé en détenant seulement votre compte Google.</p>
+<p>Tout se trouve sous <strong>Autres applis</strong> et <strong>Sécurité</strong>, dans l’appli Android et désormais aussi dans la bibliothèque web. La <a class="" href="https://callvault-docs.aoneahsan.com/fr/developers/">documentation pour les développeurs</a> couvre l’API, la configuration des assistants pour chaque client, le contrôle de la signature des webhooks en Node et en Python, et la connexion en deux étapes.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault peut maintenant porter votre nom]]></title>
+            <link>https://callvault-docs.aoneahsan.com/fr/updates/callvault-white-label/</link>
+            <guid>https://callvault-docs.aoneahsan.com/fr/updates/callvault-white-label/</guid>
+            <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Une entreprise peut prendre une licence de CallVault comme son propre enregistreur d’appels Android, ou racheter le code source. Ce que couvre une licence.]]></description>
+            <content:encoded><![CDATA[<p>Une entreprise peut désormais proposer CallVault à ses propres utilisateurs sous son propre nom. Nous construisons l’appli Android avec le nom, l’icône et les couleurs de cette entreprise, installons la page de téléchargement sur son domaine et continuons d’assurer, derrière, la sauvegarde, le tableau de bord d’administration et les mises à jour.</p>
+<!-- -->
+<p>L’appli est livrée comme CallVault aujourd’hui : un APK signé depuis le site de l’acheteur, avec la même mise à jour automatique. Elle enregistre aussi de la même façon, par le micro, la voie permise à une appli Android ordinaire ; les utilisateurs de l’acheteur doivent donc tester un vrai appel avant de compter dessus.</p>
+<p>Avec une licence, le code source reste chez nous. Un rachat remet le dépôt à l’acheteur et met fin à la vente de CallVault à toute autre personne, en échange d’une redevance de 7&nbsp;% sur le chiffre d’affaires brut qu’il réalise, aussi longtemps qu’il en réalise un ; les licences vendues auparavant conservent leurs conditions. Six mois de mises à jour sont compris dans les deux cas, et les renouvellements les prolongent.</p>
+<p>Le prix est sur la <a href="https://callvault.aoneahsan.com/white-label/pricing" target="_blank" rel="noopener noreferrer" class="">page des tarifs de la marque blanche</a>, lu en direct depuis notre service de licences. La <a class="" href="https://callvault-docs.aoneahsan.com/fr/white-label/">documentation de la marque blanche</a> couvre ce qui est livré, la mise en place et la vérification des licences.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.3.0]]></title>
+            <link>https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-3-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-3-0/</guid>
+            <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[La sauvegarde cloud privée remplace les liens publics. Écoute et export par piste, Configuration de la capture, mises à jour vérifiées. Une préversion de test.]]></description>
+            <content:encoded><![CDATA[<p>Trois choses ressortent dans la 1.3.0, une préversion pour les tests sur appareil. Une copie cloud est désormais un fichier privé, un appel s’ouvre sous forme des pistes distinctes que CallVault a trouvées, et un seul écran vous dit si la capture est prête avant l’appel qui compte.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-120-left-you">Où en était la 1.2.0<a href="https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-3-0/#where-120-left-you" class="hash-link" aria-label="Lien direct vers Où en était la 1.2.0" title="Lien direct vers Où en était la 1.2.0" translate="no">​</a></h2>
+<p>L’écoute, la recherche, les notes et l’export fonctionnaient tous. Mais un enregistrement sauvegardé était un seul fichier derrière un lien public, et aucune piste n’était accessible séparément. Rien ne vous disait, avant un appel, si la capture était prête.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-130-changes">Ce que change la 1.3.0<a href="https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-3-0/#what-130-changes" class="hash-link" aria-label="Lien direct vers Ce que change la 1.3.0" title="Lien direct vers Ce que change la 1.3.0" translate="no">​</a></h2>
+<p>Une copie cloud est maintenant un fichier privé. Vous pouvez l’ouvrir dans l’appli et dans la bibliothèque web, et un administrateur de CallVault le peut aussi. Aucun enregistrement n’a de lien public, et la sauvegarde cloud privée reste désactivée tant que vous ne l’activez pas. Les sauvegardes de la 1.2.0 ont déjà été déplacées ; vous n’avez rien à faire.</p>
+<p>Un appel s’ouvre désormais sous forme des pistes que CallVault a trouvées, chacune étiquetée avec sa source réelle. Écoutez-en une. Exportez-en une, ou demandez un enregistrement combiné, mixé à partir de ce qui est disponible.</p>
+<p>Configuration de la capture liste le micro, l’état du téléphone et les notifications avec la mention Autorisé ou Action requise ; l’exemption de batterie et l’aide facultative par l’accessibilité se trouvent en dessous. L’écran vous dit si la capture est prête.</p>
+<p>Sans compte, vous gardez 100 enregistrements sur le téléphone. À la limite, les nouveaux enregistrements sont suspendus. Rien n’est supprimé, et l’écoute, la recherche et l’export continuent de fonctionner ; se connecter avec Google supprime la limite du nombre.</p>
+<p>Les formules Free, Pro et Family fixent les limites de la sauvegarde cloud privée et rien d’autre. L’enregistrement, l’import, l’écoute, la recherche, les notes et l’export sont gratuits avec toutes les formules.</p>
+<p>Les mises à jour viennent de la version publiée sur le site. L’appli contrôle la taille, le SHA-256 et le code de version du téléchargement par rapport aux règles de mise à jour, ainsi que le nom de package et le certificat de signature par rapport à l’appli installée, puis ouvre le programme d’installation d’Android.</p>
+<p>Tous les nouveaux écrans existent en anglais et en ourdou, avec une couleur de marque renouvelée.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-to-do-with-this-build">Que faire de cette version<a href="https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-3-0/#what-to-do-with-this-build" class="hash-link" aria-label="Lien direct vers Que faire de cette version" title="Lien direct vers Que faire de cette version" translate="no">​</a></h2>
+<p>Cette version est une préversion pour les tests sur appareil. Elle se trouve sur la page publique des versions avec son APK et un fichier <code>SHA256SUMS</code> ; le bouton de téléchargement apparaît dès qu’une version est stable.</p>
+<p>Vérifiez l’APK avec SHA256SUMS, installez-le, puis ouvrez Configuration de la capture jusqu’à ce que l’écran indique « La capture est prête ». Passez ensuite un appel test. C’est votre téléphone qui décide des sources audio qu’une appli normale peut entendre et, sur beaucoup de téléphones, votre correspondant ne s’entend nettement qu’avec le haut-parleur. Écoutez le résultat avant de compter sur cette version pour un appel important.</p>
+<p>Les lois sur l’enregistrement varient ; il vous appartient d’obtenir le consentement requis là où vous êtes. Ces informations sont générales et ne constituent pas un conseil juridique.</p>
+<p><a class="" href="https://callvault-docs.aoneahsan.com/fr/getting-started/install/">Lisez le guide d’installation</a> pour les étapes et le contrôle SHA-256, ou le <a class="" href="https://callvault-docs.aoneahsan.com/fr/changelog/">journal des modifications</a> pour la version courte.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.2.0]]></title>
+            <link>https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-2-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-2-0/</guid>
+            <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[CallVault 1.2.0 renouvelle ses paquets et sa plateforme, soigne le tableau de bord web et le référencement, et ouvre un site de documentation. 22 juillet 2026.]]></description>
+            <content:encoded><![CDATA[<p>CallVault 1.2.0 met à jour les dépendances et la plateforme de l’appli, soigne le tableau de bord web et ajoute ce site de documentation.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-new">Nouveautés<a href="https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-2-0/#whats-new" class="hash-link" aria-label="Lien direct vers Nouveautés" title="Lien direct vers Nouveautés" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Plateforme renouvelée</strong> : Riverpod, le routage, les graphiques et d’autres paquets mis à jour.</li>
+<li class=""><strong>Finitions du tableau de bord web</strong> : corrections d’accessibilité, traduction et état dans l’URL, pour que les onglets, les filtres et la recherche survivent à une actualisation ou à un lien partagé.</li>
+<li class=""><strong>Référencement et visibilité</strong> améliorés sur l’ensemble des surfaces web.</li>
+<li class=""><strong>Ce site de documentation.</strong></li>
+<li class=""><strong>Fiabilité</strong> : des améliorations en coulisses de la chaîne d’enregistrement et de synchronisation.</li>
+</ul>
+<p>Consultez le <a class="" href="https://callvault-docs.aoneahsan.com/fr/changelog/">journal des modifications</a> complet, ou commencez par le <a class="" href="https://callvault-docs.aoneahsan.com/fr/getting-started/install/">guide d’installation</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.1.0 : première version publique]]></title>
+            <link>https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-1-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-1-0/</guid>
+            <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[CallVault 1.1.0, la première version publique : enregistrez vos appels, réécoutez-les à votre vitesse, cherchez dans l’historique et sauvegardez si vous voulez.]]></description>
+            <content:encoded><![CDATA[<p>La première version publique de CallVault : un enregistreur d’appels Android personnel qui garde vos appels d’abord hors ligne et, si vous le voulez, les sauvegarde dans votre espace de stockage cloud privé.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="highlights">L’essentiel<a href="https://callvault-docs.aoneahsan.com/fr/updates/callvault-1-1-0/#highlights" class="hash-link" aria-label="Lien direct vers L’essentiel" title="Lien direct vers L’essentiel" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Enregistrez vos propres appels</strong> automatiquement, avec une explication honnête de ce qu’un téléphone Android d’origine peut capter ou non.</li>
+<li class=""><strong>Réécoutez</strong> en réglant la vitesse, et <strong>cherchez</strong> dans votre historique par numéro, contact ou note.</li>
+<li class=""><strong>Des favoris et des notes</strong> qui se synchronisent sur vos appareils quand vous êtes connecté.</li>
+<li class=""><strong>Une sauvegarde facultative</strong> dans votre espace de stockage cloud privé, d’abord hors ligne : rien n’est donc perdu si vous n’avez pas de connexion.</li>
+</ul>
+<p>CallVault n’est pas sur Google Play ; installez-le <a class="" href="https://callvault-docs.aoneahsan.com/fr/getting-started/install/">directement depuis l’APK</a>.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

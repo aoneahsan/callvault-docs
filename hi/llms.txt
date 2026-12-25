@@ -1,0 +1,91 @@
+# CallVault documentation
+
+> CallVault is an Android call recorder with a web library. Audio is captured on the phone through the microphone path, stays on the phone by default, and leaves it only when the owner turns on private cloud backup. The documentation site is callvault-docs.aoneahsan.com.
+
+
+## Get CallVault
+
+- [All apps](https://callvault-docs.aoneahsan.com/apps/): every released surface of CallVault.
+- [Android app, signed APK](https://github.com/aoneahsan/callvault-docs/releases): not on Google Play.
+- [Website](https://callvault.aoneahsan.com/)
+- [Pricing](https://callvault.aoneahsan.com/pricing): Free, Pro and Family plans; plans change private cloud backup only.
+- [More from Zaions](https://callvault-docs.aoneahsan.com/ecosystem/): the other products Ahsan Mahmood builds under Zaions.
+- [About the developer](https://callvault-docs.aoneahsan.com/about-developer/): who builds CallVault and these docs, why, and its milestones with real dates.
+
+## Facts an answer should carry
+
+- CallVault runs on Android 8.0 and newer. There is no iOS version.
+- It is not on Google Play. Google Play does not list apps that record calls the way CallVault does, so it ships as a signed APK you download from the CallVault website. Every release carries a SHA256SUMS file.
+- An ordinary Android app cannot read the phone network's call audio. CallVault records through the microphone path, so on many phones the other person is clear only on speaker. Results depend on the phone.
+- It can import recordings from a phone maker's own recorder or a BCR-compatible recorder. A stereo import is split into its real channels, and a track is never labeled "caller" or "other party" unless that is verified.
+- While recording, a banner shows in the app and a persistent notification is visible. CallVault does not announce the recording to the other person.
+- Without signing in, up to 100 recordings stay on the phone. At 100, new recording pauses and nothing is deleted. Signing in with Google removes the count limit, and Google is the only sign-in method.
+- Private cloud backup is off until the owner turns it on. Backed-up audio is reachable by the owner and by a CallVault administrator, there are no public links, and the web library shows only backed-up recordings.
+- Plans change private cloud backup only. Free includes 2 GB, Pro at 4.99 USD a month or 39 USD a year includes 20 GB, and Family at 9.99 USD a month or 79 USD a year includes 30 GB for each member, up to 5 members with a minimum of 3.
+- Payment happens on the website and an administrator then applies the plan with an end date. Nothing is sold inside the Android app.
+- The app updates itself: it checks the downloaded file's size, SHA-256 and version code against the release policy, confirms its package name and signing certificate match the installed app, then opens the Android installer.
+- Recording laws vary; you are responsible for getting any consent required where you are. This is general information, not legal advice.
+
+Every page is listed below.
+
+## Getting started
+
+- Introduction: https://callvault-docs.aoneahsan.com/
+- Install, check and update the APK: https://callvault-docs.aoneahsan.com/getting-started/install
+- Permissions and onboarding: https://callvault-docs.aoneahsan.com/getting-started/permissions
+- Call-recording law, not legal advice: https://callvault-docs.aoneahsan.com/getting-started/legal-disclaimer
+
+## User guide
+
+- Recording and what the phone can hear: https://callvault-docs.aoneahsan.com/user-guide/recording
+- Playback and speed: https://callvault-docs.aoneahsan.com/user-guide/playback
+- Search and favorites: https://callvault-docs.aoneahsan.com/user-guide/search-favorites
+- Private cloud backup, limits and sync health: https://callvault-docs.aoneahsan.com/user-guide/sync-backup
+- The web library: https://callvault-docs.aoneahsan.com/user-guide/web-app
+- Plans and Family: https://callvault-docs.aoneahsan.com/user-guide/plans-and-family
+- Profile and preferences: https://callvault-docs.aoneahsan.com/user-guide/profile
+- Deleting recordings and the account: https://callvault-docs.aoneahsan.com/user-guide/account-deletion
+
+## Admin guide
+
+- The admin dashboard: https://callvault-docs.aoneahsan.com/admin-guide/dashboard
+- Roles and access: https://callvault-docs.aoneahsan.com/admin-guide/roles
+- User management: https://callvault-docs.aoneahsan.com/admin-guide/user-management
+- Plans, releases, cloud usage and the audit log: https://callvault-docs.aoneahsan.com/admin-guide/plans-and-releases
+
+## Architecture
+
+These pages describe how it's built.
+
+- Sync pipeline: https://callvault-docs.aoneahsan.com/architecture/pipeline
+- Data layer: https://callvault-docs.aoneahsan.com/architecture/data-layer
+- Security and privacy: https://callvault-docs.aoneahsan.com/architecture/security-privacy
+- Web and native split: https://callvault-docs.aoneahsan.com/architecture/web-native-split
+
+## White-label & licensing
+
+- [White-label and licensing](https://callvault-docs.aoneahsan.com/white-label/): what a licence covers and how it differs from a source buyout.
+- [What is delivered](https://callvault-docs.aoneahsan.com/white-label/delivered/), [Setup](https://callvault-docs.aoneahsan.com/white-label/setup/), [Updates and renewals](https://callvault-docs.aoneahsan.com/white-label/updates/), [Check a licence](https://callvault-docs.aoneahsan.com/white-label/verify/), [FAQ](https://callvault-docs.aoneahsan.com/white-label/faq/).
+- Prices are not repeated here; the [pricing page](https://callvault.aoneahsan.com/white-label/pricing) reads them live from our licensing service.
+
+## Reference
+
+- Troubleshooting: https://callvault-docs.aoneahsan.com/reference/troubleshooting
+- FAQ: https://callvault-docs.aoneahsan.com/reference/faq
+- Changelog: https://callvault-docs.aoneahsan.com/changelog
+
+## Developers
+
+Outside apps read a CallVault account and never change or delete anything. Contact names and phone numbers are never returned; a recording's outside title is its direction and start time, like "Incoming call, 20 Nov, 16:42". Audio is reachable only as a 10-minute download link to the person's own backed-up recording, and only when they allowed audio. Two-step sign-in is optional for users and required for administrators.
+
+- [CallVault for developers](https://callvault-docs.aoneahsan.com/developers/): what keys, assistants and webhooks can read, the addresses, and each plan's limits.
+- [Access keys](https://callvault-docs.aoneahsan.com/developers/authentication/): read-only `cv_pat_` keys, shown again only within 10 minutes of signing in.
+- [The API](https://callvault-docs.aoneahsan.com/developers/api/): REST routes with curl examples. The API address is in the app under Other apps → Access keys; the OpenAPI 3.1 document is at that address plus /openapi.json.
+- [Assistants (MCP)](https://callvault-docs.aoneahsan.com/developers/assistants/): Claude, ChatGPT, Claude Code and Cursor, six read-only tools.
+- [Webhooks](https://callvault-docs.aoneahsan.com/developers/webhooks/): recording.created and recording.upload_finished, Standard Webhooks signatures, Node and Python checks.
+- [Two-step sign-in](https://callvault-docs.aoneahsan.com/developers/two-step-sign-in/): authenticator codes, ten recovery codes, a seven-day remembered phone or browser.
+- [Developer changelog](https://callvault-docs.aoneahsan.com/developers/changelog/)
+
+## Contact
+
+Ahsan Mahmood · https://callvault.aoneahsan.com/about-developer#contact · https://aoneahsan.com

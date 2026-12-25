@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>CallVault updates</title>
+        <link>https://callvault-docs.aoneahsan.com/ja/updates/</link>
+        <description>Release notes and announcements for CallVault.</description>
+        <lastBuildDate>Sun, 22 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <copyright>Copyright © 2026 CallVault.</copyright>
+        <item>
+            <title><![CDATA[CallVaultが、ご自分のスクリプトやアシスタントから読み取り専用で使えるようになりました]]></title>
+            <link>https://callvault-docs.aoneahsan.com/ja/updates/callvault-other-apps/</link>
+            <guid>https://callvault-docs.aoneahsan.com/ja/updates/callvault-other-apps/</guid>
+            <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[アクセスキー、Claude、ChatGPT、Claude Code、Cursor向けのMCPサーバー、署名付きのWebhook、2段階ログイン。外部のアプリにできるのは読み取りだけで、変更や削除はできません。]]></description>
+            <content:encoded><![CDATA[<p>ご自分のツールを、CallVaultアカウントにつなげるようになりました。バックアップ用のスクリプトは、アクセスキーで録音を読み取れます。ClaudeやChatGPTは、「先週は何件の通話を録音した？」という質問に答えられます。録音の音声のアップロードが完了した瞬間に、ご自分のサーバーへ通知することもできます。</p>
+<!-- -->
+<p>すべて読み取り専用です。CallVaultの外のものが、録音、メモ、設定を変更したり削除したりすることはできません。連絡先名と電話番号が外に出ることもありません。外部のアプリに届く録音のタイトルは、「Incoming call, 20 Nov, 16:42」のように、着信か発信かと時刻から作られます。</p>
+<p>特に慎重に扱ったのは音声です。通話には相手の声が入っているからです。アプリやアシスタントが音声を受け取れるのは、あなたがそのアプリの<strong>音声のダウンロード</strong>にチェックを入れた場合だけです。その場合も、渡されるのはバックアップ済みのご自分の録音1件へのリンクだけで、10分後に使えなくなります。</p>
+<p>2段階ログインも、スマートフォンとウェブのライブラリに同時に加わりました。オンにしておけば、誰かがあなたのGoogleアカウントを手に入れても、それだけではキーを作れません。</p>
+<p>すべて<strong>他のアプリ</strong>と<strong>セキュリティ</strong>にあります。Androidアプリに加えて、ウェブのライブラリでも使えるようになりました。<a class="" href="https://callvault-docs.aoneahsan.com/ja/developers/">開発者向けドキュメント</a>では、API、クライアントごとのアシスタントの設定、NodeとPythonでのWebhookの署名の検証、2段階ログインを説明しています。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVaultを自社の名前で提供できるようになりました]]></title>
+            <link>https://callvault-docs.aoneahsan.com/ja/updates/callvault-white-label/</link>
+            <guid>https://callvault-docs.aoneahsan.com/ja/updates/callvault-white-label/</guid>
+            <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[企業は、CallVaultを自社のAndroid通話録音アプリとしてライセンスを受けて提供することも、ソースコードをまるごと買い取ることもできます。ライセンスに含まれるものと、価格の確認先を説明します。]]></description>
+            <content:encoded><![CDATA[<p>企業が、自社の名前で、自社のユーザーにCallVaultを提供できるようになりました。当方が、その企業の名前、アイコン、色を使ってAndroidアプリをビルドし、ダウンロードページをその企業のドメインに設置します。その裏側のバックアップ、管理ダッシュボード、アップデートは、当方が引き続き運用します。</p>
+<!-- -->
+<p>アプリの届け方は、現在のCallVaultと同じです。購入者のサイトから署名済みAPKとして配布し、同じ自動アップデートが付きます。録音の仕方も同じで、普通のAndroidアプリが使えるマイク経由です。そのため購入者のユーザーには、頼りにする前に実際の通話で一度テストしてもらってください。</p>
+<p>ライセンスでは、ソースコードは当方に残ります。買い取りでは、リポジトリをお渡しし、当方はCallVaultをほかの誰にも販売しなくなります。その対価として、CallVaultが売上を得ている限り、総売上高の7%のロイヤルティが発生します。その前に販売されたライセンスの条件は、そのまま維持されます。どちらにも6か月間のアップデートが付属し、更新すると延長されます。</p>
+<p>価格は<a href="https://callvault.aoneahsan.com/white-label/pricing" target="_blank" rel="noopener noreferrer" class="">ホワイトラベルの料金ページ</a>にあり、当方のライセンスサービスからその都度読み込んでいます。納品されるもの、準備、ライセンスの確認については、<a class="" href="https://callvault-docs.aoneahsan.com/ja/white-label/">ホワイトラベルのドキュメント</a>で説明しています。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.3.0]]></title>
+            <link>https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-3-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-3-0/</guid>
+            <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[非公開クラウドバックアップが、公開ファイルリンクに代わりました。トラックごとの再生と書き出し、録音の設定、検証されるアップデートも加わりました。実機テスト用のプレリリースです。]]></description>
+            <content:encoded><![CDATA[<p>実機テスト用のプレリリースである1.3.0には、大きな変更が3つあります。クラウドのコピーは非公開ファイルになりました。通話は、CallVaultが見つけたトラックごとに開きます。そして、録音の準備ができているかどうかを、大事な通話の前に1つの画面で確かめられます。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-120-left-you">1.2.0の時点では<a href="https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-3-0/#where-120-left-you" class="hash-link" aria-label="1.2.0の時点ではへの直接リンク" title="1.2.0の時点ではへの直接リンク" translate="no">​</a></h2>
+<p>再生、検索、メモ、書き出しは、すべて動いていました。しかし、バックアップした録音は公開リンクの先にある1つのファイルで、トラックを1つだけ取り出すことはできませんでした。録音の準備ができているかどうかを、通話の前に知る方法もありませんでした。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-130-changes">1.3.0で変わること<a href="https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-3-0/#what-130-changes" class="hash-link" aria-label="1.3.0で変わることへの直接リンク" title="1.3.0で変わることへの直接リンク" translate="no">​</a></h2>
+<p>クラウドのコピーは、非公開ファイルになりました。あなたはアプリとウェブのライブラリで開くことができ、CallVaultの管理者も開けます。どの録音にも公開リンクはなく、非公開クラウドバックアップは、これまでどおりオンにするまでオフです。1.2.0のバックアップは移行済みなので、何もする必要はありません。</p>
+<p>通話は、CallVaultが見つけたトラックごとに開き、それぞれに実際の音源のラベルが付きます。1つだけ再生することも、1つだけ書き出すこともできます。そこにあるトラックをまとめたミックス音声を作ることもできます。</p>
+<p>「録音の設定」には、マイク、電話の状態、通知が「許可済み」または「操作が必要」と表示され、その下に電池の最適化の除外と任意のユーザー補助が並びます。録音の準備ができているかどうかもわかります。</p>
+<p>アカウントがなくても、100件までの録音をスマートフォンに保存できます。上限に達すると、新しい録音は一時停止します。何も削除されず、再生、検索、書き出しは引き続き使えます。Googleでログインすると、件数の上限がなくなります。</p>
+<p>Free、Pro、Familyのプランで決まるのは、非公開クラウドバックアップの上限だけです。録音、取り込み、再生、検索、メモ、書き出しは、どのプランでも無料です。</p>
+<p>アップデートは、ウェブサイトのリリースから届きます。アプリは、ダウンロードしたファイルのサイズ、SHA-256、バージョンコードをリリースポリシーと、パッケージ名と署名証明書をインストール済みのアプリと照合してから、Androidのインストーラーを開きます。</p>
+<p>新しい画面はすべて、新しくなったブランドの色で、英語とウルドゥー語で提供します。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-to-do-with-this-build">このビルドですること<a href="https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-3-0/#what-to-do-with-this-build" class="hash-link" aria-label="このビルドですることへの直接リンク" title="このビルドですることへの直接リンク" translate="no">​</a></h2>
+<p>このビルドは実機テスト用のプレリリースです。APKと<code>SHA256SUMS</code>ファイルとともに公開リリースページにあり、ダウンロードボタンは、リリースが安定版になると表示されます。</p>
+<p>APKをSHA256SUMSと照合してインストールし、「録音の設定」を開いて「録音の準備ができました」と表示されるまで進めてください。その後、テスト通話を1回してください。普通のアプリにどの音源が聞こえるかを決めるのはスマートフォンで、多くの機種では、スピーカーにしたときだけ相手の声がはっきり入ります。大事な通話でこのビルドを頼りにする前に、実際に聞いて確かめてください。</p>
+<p>録音に関する法律は地域によって異なります。お住まいの地域で必要な同意を得るのは、ご自分の責任です。これは一般的な情報であり、法的助言ではありません。</p>
+<p>インストールの手順とSHA-256の照合は<a class="" href="https://callvault-docs.aoneahsan.com/ja/getting-started/install/">インストールガイド</a>に、短いまとめは<a class="" href="https://callvault-docs.aoneahsan.com/ja/changelog/">変更履歴</a>にあります。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.2.0]]></title>
+            <link>https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-2-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-2-0/</guid>
+            <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[2026年7月22日公開のCallVault 1.2.0。パッケージと基盤の刷新、ウェブダッシュボードの仕上げ、SEOの改善、新しいドキュメントサイトをお届けします。]]></description>
+            <content:encoded><![CDATA[<p>CallVault 1.2.0では、アプリの依存パッケージと基盤を最新にし、ウェブダッシュボードを磨き、このドキュメントサイトを加えました。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="whats-new">新しくなったこと<a href="https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-2-0/#whats-new" class="hash-link" aria-label="新しくなったことへの直接リンク" title="新しくなったことへの直接リンク" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>基盤の刷新</strong> — Riverpod、ルーティング、グラフなどのパッケージを現行版にしました。</li>
+<li class=""><strong>ウェブダッシュボードの仕上げ</strong> — アクセシビリティの修正と多言語対応に加え、状態をURLに残すようにしました。タブ、フィルター、検索が、再読み込みやリンクの共有の後も保たれます。</li>
+<li class=""><strong>SEOと見つけやすさ</strong>を、ウェブの各画面で改善しました。</li>
+<li class=""><strong>このドキュメントサイト</strong>を公開しました。</li>
+<li class=""><strong>信頼性</strong> — 録音と同期パイプラインの内部を改善しました。</li>
+</ul>
+<p>すべての内容は<a class="" href="https://callvault-docs.aoneahsan.com/ja/changelog/">変更履歴</a>に、始め方は<a class="" href="https://callvault-docs.aoneahsan.com/ja/getting-started/install/">インストールガイド</a>にあります。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[CallVault 1.1.0 — 最初の公開リリース]]></title>
+            <link>https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-1-0/</link>
+            <guid>https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-1-0/</guid>
+            <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[最初の公開リリース、CallVault 1.1.0。ご自分の通話を録音し、速度を変えて再生し、履歴を検索し、必要なら録音をバックアップできます。]]></description>
+            <content:encoded><![CDATA[<p>CallVaultの最初の公開リリースです。通話をオフライン優先で保存し、必要なら自分専用の非公開クラウドストレージにバックアップする、個人向けのAndroid通話録音アプリです。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="highlights">主な内容<a href="https://callvault-docs.aoneahsan.com/ja/updates/callvault-1-1-0/#highlights" class="hash-link" aria-label="主な内容への直接リンク" title="主な内容への直接リンク" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>ご自分の通話を録音</strong>: 自動で録音します。標準のAndroidスマートフォンで録れるもの、録れないものも、正直に説明しています。</li>
+<li class=""><strong>再生と検索</strong>: 速度を変えて<strong>再生</strong>でき、番号、連絡先、メモで履歴を<strong>検索</strong>できます。</li>
+<li class=""><strong>お気に入りとメモ</strong>: ログインしていれば、端末間で同期されます。</li>
+<li class=""><strong>任意のバックアップ</strong>: 自分専用の非公開クラウドストレージに保存できます。オフライン優先なので、接続がなくても何も失われません。</li>
+</ul>
+<p>CallVaultはGoogle Playにはありません。<a class="" href="https://callvault-docs.aoneahsan.com/ja/getting-started/install/">APKのサイドロード</a>でインストールしてください。</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>
