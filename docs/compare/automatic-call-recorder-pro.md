@@ -18,7 +18,7 @@ Stay on Automatic Call Recorder Pro if one of these is you:
 
 Move if these matter more:
 
-- Updated this year. Its listing last changed in November 2022.
+- CallVault was updated this year. Its listing last changed in November 2022.
 - Once you turn it on, backup runs by itself. This app’s listing has you share each recording by hand.
 
 ## How do you move? {#how-do-you-move}
