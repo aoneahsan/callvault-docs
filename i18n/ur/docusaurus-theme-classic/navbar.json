@@ -1,0 +1,29 @@
+{
+  "logo.alt": {
+    "message": "CallVault کی دستاویزات"
+  },
+  "item.label.Docs": {
+    "message": "دستاویزات"
+  },
+  "item.label.Changelog": {
+    "message": "چینج لاگ"
+  },
+  "item.label.Updates": {
+    "message": "اپ ڈیٹس"
+  },
+  "item.label.Get CallVault": {
+    "message": "CallVault حاصل کریں"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Android app (signed APK)": {
+    "message": "Android ایپ (دستخط شدہ APK)"
+  },
+  "item.label.CallVault website": {
+    "message": "CallVault کی ویب سائٹ"
+  },
+  "item.label.All apps": {
+    "message": "تمام ایپس"
+  }
+}

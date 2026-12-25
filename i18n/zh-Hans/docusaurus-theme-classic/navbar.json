@@ -1,0 +1,29 @@
+{
+  "logo.alt": {
+    "message": "CallVault 文档"
+  },
+  "item.label.Docs": {
+    "message": "文档"
+  },
+  "item.label.Changelog": {
+    "message": "更新日志"
+  },
+  "item.label.Updates": {
+    "message": "更新动态"
+  },
+  "item.label.Get CallVault": {
+    "message": "获取 CallVault"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Android app (signed APK)": {
+    "message": "Android 应用（已签名的 APK）"
+  },
+  "item.label.CallVault website": {
+    "message": "CallVault 网站"
+  },
+  "item.label.All apps": {
+    "message": "所有应用"
+  }
+}

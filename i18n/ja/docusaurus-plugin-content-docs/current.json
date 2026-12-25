@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "Next"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "使い始め方"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "使い始め方"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "署名済みAPKからCallVaultをインストールし、「録音の設定」が求める許可を与え、最初の通話の前に通話録音の法律についての注意を読みます。"
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "ユーザーガイド"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "ユーザーガイド: 録音、バックアップ、その他"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "スマートフォンとウェブアプリでCallVaultを使ってできること。録音、再生、検索とお気に入り、非公開バックアップ、プラン、プロフィール、削除を説明します。"
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "管理者向けガイド"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "管理者向けガイド: ダッシュボード、役割、ユーザー"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "管理者としてCallVaultを運用する方法。ウェブの管理ダッシュボード、役割の付与、プランとリリース、ユーザーとそのデータの管理を説明します。"
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "アーキテクチャ"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "CallVaultの作り"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "CallVaultの作り。トラックごとにバックアップする同期パイプライン、スマートフォン自身のデータベース、セキュリティとプライバシーの制限、ウェブとネイティブの分担を説明します。"
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "開発者向け"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "CallVaultへの乗り換え"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "ホワイトラベルとライセンス"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "リファレンスとよくある質問"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "リファレンスとよくある質問"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "録音されなかった通話、相手の声が小さいとき、バックアップ、ログインのトラブルシューティングと、CallVaultについて特によくある質問への率直な答えです。"
+  }
+}

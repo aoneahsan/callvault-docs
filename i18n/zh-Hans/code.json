@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "开发开始。第一天完成了 Flutter 应用、托管后端和第一版原生录音引擎，能通过麦克风路径录音，也能从其他录音应用的文件夹导入。"
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "录制你的通话"
+  },
+  "about.journey.2026-06-23": {
+    "message": "由服务器检查角色、带审计的服务器函数，以及第一版网页管理面板。"
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "角色与访问权限"
+  },
+  "about.journey.2026-07-22": {
+    "message": "发布 1.2.0 版，这些文档上线。"
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "更新日志"
+  },
+  "about.journey.2026-09-17": {
+    "message": "后端上线：备份以私有文件形式保存，并推出 Free、Pro 和 Family 套餐。"
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "套餐与 Family"
+  },
+  "about.journey.2026-09-23": {
+    "message": "首个已签名的 APK 在发布页面发布：v1.3.0，用于真机测试的预发布版，附有 SHA256SUMS 文件。"
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "安装 CallVault"
+  },
+  "about.journey.2026-09-26": {
+    "message": "v1.4.0 带来 CallVault 字母标志：字母 C 环抱着 V，配一个珊瑚色录音圆点，并取代 1.3.0 成为新的预发布版。"
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "更新日志"
+  },
+  "about.journey.2026-10-29": {
+    "message": "付费套餐改为申请制，由管理员确认付款，每次授予都记入审计日志。"
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "套餐与版本发布"
+  },
+  "about.journey.2026-11-07": {
+    "message": "对比指南上线，从 11 款其他录音应用迁移，每款各有一篇。"
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "从其他录音应用迁移"
+  },
+  "about.journey.2026-11-13": {
+    "message": "企业可以获得许可，以自己的名称运行 CallVault。"
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "白标"
+  },
+  "about.journey.2026-11-22": {
+    "message": "开放平台上线：只读 API、AI 助手连接、Webhook 和两步登录。"
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "CallVault 开发者说明"
+  },
+  "about.journey.2026-12-18": {
+    "message": "文档首页重写，新增“从这里开始”路线和热门指南，旁边是“Zaions 的更多产品”。"
+  },
+  "about.built.1": {
+    "message": "一套代码，原生录音"
+  },
+  "about.built.1.body": {
+    "message": "Flutter 用同一套代码构建 Android 应用和网页录音库。录音部分用原生 Kotlin 编写，因为 Android 在那一层提供通话状态和麦克风。"
+  },
+  "about.built.2": {
+    "message": "以手机上的数据为准"
+  },
+  "about.built.2.body": {
+    "message": "手机上的 SQLite 数据库保存着每条录音的信息，所以录音库离线也能用；手机上的副本在同步并通过校验和验证之前，都不会移除。"
+  },
+  "about.built.3": {
+    "message": "私有文件，数据归所有者"
+  },
+  "about.built.3.body": {
+    "message": "已备份的音频以私有文件形式存储，只能通过需要登录的服务器函数访问。每条录音都属于录下它的账号。"
+  },
+  "about.built.4": {
+    "message": "写明限制的文档"
+  },
+  "about.built.4.body": {
+    "message": "这些页面会说明哪些录音效果取决于手机、没有端到端加密，以及管理员可以访问已备份的音频。"
+  },
+  "about.built.5": {
+    "message": "无第三方广告"
+  },
+  "about.built.5.body": {
+    "message": "分析服务只统计页面和功能的使用情况，绝不会收到录音、备注、号码或姓名。"
+  },
+  "about.built.6": {
+    "message": "在 Google Play 之外发布"
+  },
+  "about.built.6.body": {
+    "message": "一个附有 SHA256SUMS 文件的已签名 APK，以及一个会在 Android 安装任何内容之前检查签名证书的更新程序。"
+  },
+  "about.more.1": {
+    "message": "Zaions 的更多产品"
+  },
+  "about.more.1.line": {
+    "message": "他开发的其他产品，每款一句话介绍。"
+  },
+  "about.more.2": {
+    "message": "他在 aoneahsan.com 上的项目"
+  },
+  "about.more.2.line": {
+    "message": "每个产品都有自己的页面。"
+  },
+  "about.more.3": {
+    "message": "CallVault 项目页面"
+  },
+  "about.more.3.line": {
+    "message": "他作品集中的 CallVault。"
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "他发布产品的地方。"
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "包括本网站的源代码和 APK 发布版本。"
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "他的个人主页。"
+  },
+  "about.title": {
+    "message": "关于 CallVault 的开发者 Ahsan Mahmood"
+  },
+  "about.description": {
+    "message": "谁在编写 CallVault 和这些文档：Zaions 的 Ahsan Mahmood。他为什么开发它，自 2026年6月以来的里程碑及对应页面，以及它是怎样做成的。"
+  },
+  "docs.name": {
+    "message": "CallVault 文档"
+  },
+  "about.kicker": {
+    "message": "关于开发者"
+  },
+  "about.heading": {
+    "message": "由 Ahsan Mahmood 开发"
+  },
+  "about.p1": {
+    "message": "CallVault 和这些文档都由 Ahsan Mahmood（aoneahsan）编写，他的产品以 Zaions 的名义发布。他开发 CallVault，是想让人们能把自己的通话留在一部会如实说明自己能录到什么的手机上。"
+  },
+  "about.p2": {
+    "message": "如果你正在考虑是否把通话交给一款应用，这一页会告诉你它由谁开发、为什么开发，以及哪一天有了什么变化。"
+  },
+  "about.visit": {
+    "message": "访问 Ahsan 的作品集"
+  },
+  "about.zaions": {
+    "message": "Zaions，他发布产品的地方"
+  },
+  "about.vision": {
+    "message": "为什么会有 CallVault"
+  },
+  "about.p3": {
+    "message": "人们录下通话各有各的理由。有人为了安全想留一份记录，也有人只是想留住一通电话，就像你会想留住和爸爸聊得很开心的那一次。Ahsan 想要一款无论出于什么理由都能做到这件事的应用，他用一句话说明了目标：“目标是为最终用户提供一款真正能用的产品。”"
+  },
+  "about.p4": {
+    "message": "所以这些文档花了很多篇幅说明你的手机能录到什么、录不到什么，所以{link1}以一次测试电话结束，所以在你开启{link2}之前，录音一直留在手机上。"
+  },
+  "about.p4.link1": {
+    "message": "入门指南"
+  },
+  "about.p4.link2": {
+    "message": "私有云备份"
+  },
+  "about.p5": {
+    "message": "录的是谁的通话、需要谁的同意，要由录音的人依照所在地法律去处理。CallVault 不会向对方播报正在录音。以上为一般信息，不构成法律意见，详见{link1}。"
+  },
+  "about.p5.link1": {
+    "message": "通话录音法律"
+  },
+  "about.journey": {
+    "message": "至今的历程"
+  },
+  "about.p6": {
+    "message": "日期取自 CallVault 代码仓库的历史、{link1}和 {link2}。无法确定日期的内容都没有列入。"
+  },
+  "about.p6.link1": {
+    "message": "更新日志"
+  },
+  "about.p6.link2": {
+    "message": "GitHub 发布页面 ↗"
+  },
+  "about.built": {
+    "message": "CallVault 是怎样做成的"
+  },
+  "about.p7": {
+    "message": "音频存放在哪里、谁可以访问，见{link1}；备份经过哪些状态，见{link2}。"
+  },
+  "about.p7.link1": {
+    "message": "安全与隐私"
+  },
+  "about.p7.link2": {
+    "message": "同步流程"
+  },
+  "about.more": {
+    "message": "Ahsan 与 Zaions 的更多作品"
+  },
+  "about.contact": {
+    "message": "联系"
+  },
+  "about.p8": {
+    "message": "要报告故障或提出功能建议，请使用 {link1}。隐私问题和数据请求，请发送到{link2}中写明的地址；大多数录音和备份问题，可以先在{link3}中找到答案。"
+  },
+  "about.p8.link1": {
+    "message": "aoneahsan.com 上的反馈页面 ↗"
+  },
+  "about.p8.link2": {
+    "message": "《隐私政策》↗"
+  },
+  "about.p8.link3": {
+    "message": "故障排查"
+  },
+  "about.p9": {
+    "message": "最后更新：{date}"
+  },
+  "apps.apk.name": {
+    "message": "Android 应用（已签名的 APK）"
+  },
+  "apps.apk.title": {
+    "message": "在你的 Android 手机上"
+  },
+  "apps.apk.text": {
+    "message": "录制你自己的通话并保存在手机上。已签名的 APK 从发布页面下载（早期版本），不是从 Google Play。"
+  },
+  "apps.apk.cta": {
+    "message": "下载 APK"
+  },
+  "apps.web.name": {
+    "message": "CallVault 网站"
+  },
+  "apps.web.title": {
+    "message": "在你的浏览器中"
+  },
+  "apps.web.text": {
+    "message": "你的网页录音库：只有你选择备份的录音，别无其他。"
+  },
+  "apps.web.cta": {
+    "message": "打开网站"
+  },
+  "apps.docs.name": {
+    "message": "文档"
+  },
+  "apps.docs.title": {
+    "message": "这些文档"
+  },
+  "apps.docs.text": {
+    "message": "录音、备份、隐私，以及大家最先会问的问题。"
+  },
+  "apps.docs.cta": {
+    "message": "阅读文档"
+  },
+  "apps.title": {
+    "message": "获取 CallVault"
+  },
+  "apps.description": {
+    "message": "CallVault 发布的所有地方：由你自己安装的 Android 应用（已签名的 APK）、带有登录后可用的网页录音库的网站，以及这些文档。"
+  },
+  "apps.lead": {
+    "message": "在 Android 手机上录音，在网页录音库中回看，这些文档就在旁边的标签页里。"
+  },
+  "apps.here": {
+    "message": "你正在阅读"
+  },
+  "ecosystem.view.grid": {
+    "message": "卡片"
+  },
+  "ecosystem.view.list": {
+    "message": "列表"
+  },
+  "ecosystem.view.table": {
+    "message": "表格"
+  },
+  "ecosystem.details": {
+    "message": "详情"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "：{name}"
+  },
+  "ecosystem.column.product": {
+    "message": "产品"
+  },
+  "ecosystem.column.line": {
+    "message": "用途"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "运行平台"
+  },
+  "ecosystem.column.links": {
+    "message": "链接"
+  },
+  "ecosystem.page.title": {
+    "message": "Zaions 的更多产品：Ahsan Mahmood 的应用"
+  },
+  "ecosystem.page.description": {
+    "message": "Ahsan Mahmood 以 Zaions 的名义开发的另外 {others} 款产品，从 Android 工具、网页应用到开发者软件包，每款都写明它从什么问题出发，并附有链接。"
+  },
+  "ecosystem.title": {
+    "message": "Zaions 的更多产品"
+  },
+  "ecosystem.page.lede": {
+    "message": "这份文档介绍的是 CallVault，它是 Ahsan Mahmood 以 Zaions 的名义开发和发布的 {count} 款产品之一。下面是另外 {others} 款，每款都从它要解决的问题说起。它们是独立的应用，使用各自的账号，都无法读取你的 CallVault 录音。"
+  },
+  "ecosystem.views": {
+    "message": "产品的显示方式"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "由 {ahsan} 开发，{zaions} 发布。最后更新：{date}。"
+  },
+  "feed.title": {
+    "message": "CallVault 更新动态订阅"
+  },
+  "feed.description": {
+    "message": "CallVault 的所有版本说明和公告，最新的在前，并提供 RSS 和 Atom 源，可用阅读器订阅，新版本发布时即可知道。"
+  },
+  "feed.heading": {
+    "message": "订阅源"
+  },
+  "sitemap.updates": {
+    "message": "更新动态"
+  },
+  "sitemap.title": {
+    "message": "CallVault 文档的网站地图"
+  },
+  "sitemap.description": {
+    "message": "CallVault 的所有文档页面和更新动态都列在这里：入门指南、用户指南和管理员指南、架构、开发者、对比和版本。"
+  },
+  "sitemap.heading": {
+    "message": "网站地图"
+  },
+  "sitemap.filter": {
+    "message": "筛选页面"
+  },
+  "sitemap.none": {
+    "message": "没有与“{query}”匹配的页面。"
+  },
+  "ecosystem.docs": {
+    "message": "阅读其文档"
+  },
+  "ecosystem.newTab": {
+    "message": "（在新标签页中打开）"
+  },
+  "ecosystem.checked": {
+    "message": "运行平台：{runsOn}。已于 {date}对照其官方页面核对。"
+  },
+  "ecosystem.backToAll": {
+    "message": "Zaions 的所有产品"
+  },
+  "ecosystem.nextProduct": {
+    "message": "下一个：{name}"
+  },
+  "ecosystem.play": {
+    "message": "继续自动轮播"
+  },
+  "ecosystem.pause": {
+    "message": "停止自动轮播"
+  },
+  "ecosystem.note": {
+    "message": "Ahsan Mahmood 的其他应用。每一款都是独立的产品，使用各自的账号，都无法读取你的 CallVault 录音。"
+  },
+  "ecosystem.position": {
+    "message": "第 {n} 个，共 {total} 个"
+  },
+  "ecosystem.previous": {
+    "message": "上一个产品"
+  },
+  "ecosystem.next": {
+    "message": "下一个产品"
+  },
+  "ecosystem.all": {
+    "message": "查看 Zaions 的所有产品"
+  },
+  "ecosystem.visit": {
+    "message": "访问 {name}"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "此页面出错了。"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "回到顶部"
+  },
+  "theme.blog.archive.title": {
+    "message": "归档"
+  },
+  "theme.blog.archive.description": {
+    "message": "归档"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "文章列表分页导航"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "较新的文章"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "较早的文章"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "文章分页导航"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "较新一篇"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "较早一篇"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "查看所有标签"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "跟随系统"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "浅色模式"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "深色模式"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切换浅色和深色模式（当前为{mode}）"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "页面路径"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "文档页面"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "上一页"
+  },
+  "theme.docs.paginator.next": {
+    "message": "下一页"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} 篇文档"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "标有“{tagName}”的 {nDocsTagged}"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "版本：{versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "这是 {siteTitle} {versionLabel} 版尚未发布的文档。"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "这是 {siteTitle} {versionLabel} 版的文档，此版本已不再维护。"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新文档请参阅{latestVersionLink}（{versionLabel}）。"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新版本"
+  },
+  "theme.common.editThisPage": {
+    "message": "编辑此页"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "：{date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "（{user}）"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "最后更新{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "“{heading}”的直接链接"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "版本"
+  },
+  "theme.NotFound.title": {
+    "message": "找不到页面"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "标签："
+  },
+  "theme.admonition.caution": {
+    "message": "小心"
+  },
+  "theme.admonition.danger": {
+    "message": "危险"
+  },
+  "theme.admonition.info": {
+    "message": "信息"
+  },
+  "theme.admonition.note": {
+    "message": "说明"
+  },
+  "theme.admonition.tip": {
+    "message": "提示"
+  },
+  "theme.admonition.warning": {
+    "message": "警告"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "关闭"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近文章导航"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展开侧边栏分类“{label}”"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "收起侧边栏分类“{label}”"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（在新标签页中打开）"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主导航"
+  },
+  "theme.NotFound.p1": {
+    "message": "找不到你要查看的内容。"
+  },
+  "theme.NotFound.p2": {
+    "message": "请联系将你引导到原始网址的网站所有者，告知对方链接已失效。"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "语言"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "本页内容"
+  },
+  "theme.blog.post.readMore": {
+    "message": "阅读全文"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "阅读《{title}》全文"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "阅读约需 {readingTime} 分钟"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "首页"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "复制"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "已复制"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "将代码复制到剪贴板"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切换自动换行"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "收起侧边栏"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "收起侧边栏"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "文档侧边栏"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "关闭导航栏"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← 返回主菜单"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "切换导航栏"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "展开下拉菜单"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "收起下拉菜单"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "展开侧边栏"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "展开侧边栏"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "没有找到结果"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "查看“{context}”以外的所有结果"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "查看“{context}”中的所有结果"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "查看所有结果"
+  },
+  "theme.SearchBar.label": {
+    "message": "搜索"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}”的搜索结果"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "搜索文档"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "全部"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "找到 {count} 篇文档"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "没有找到文档"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} 篇文章"
+  },
+  "theme.blog.tagTitle": {
+    "message": "标有“{tagName}”的 {nPosts}"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "作者"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "查看所有作者"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "这位作者还没有发表文章。"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "未列出的页面"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "此页面未列出。搜索引擎不会将其编入索引，只有拥有直接链接的用户才能访问。"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "草稿页面"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "此页面是草稿，只在开发环境中可见，不会包含在正式构建中。"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} 项"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "重试"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "跳到主要内容"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "标签"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "游戏之夜玩到一半得停下时，这款地产游戏会暂停，每张地契都原样保留。"
+  },
+  "ecosystem.line.lifewell": {
+    "message": "想记住身边的人跟你说过什么、喜欢什么，就给每个人建一页。"
+  },
+  "ecosystem.line.native-update": {
+    "message": "Capacitor 应用的修复等不及商店审核时，它会在线推送新的代码包。"
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "想法需要有人来做时，他用一套 React 代码做出网页应用、Android 应用和浏览器扩展。"
+  },
+  "ecosystem.line.labflow": {
+    "message": "检验科还在用纸和表格时，它把申请、标本和结果一路跟到发布。"
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "网页视频要放慢、循环或加一条带时间的笔记时，不用离开页面。"
+  },
+  "ecosystem.line.ztools": {
+    "message": "需要快速排版、转换或编码，又想知道数据会不会离开浏览器时。"
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "Windows 磁盘被缓存和更新残留塞满时，它先列出每个路径，再删除。"
+  },
+  "ecosystem.line.achat": {
+    "message": "想和选定的人聊天又不想给手机号，或者想开一个不用账号的房间时。"
+  },
+  "ecosystem.line.clearhire": {
+    "message": "简历要经得起核实时，前雇主可以在那一行旁边确认公司、职位和时间。"
+  },
+  "ecosystem.line.netcage": {
+    "message": "某个 Android 应用应该保持离线时，NetCage 拦下它的 Wi-Fi、移动数据或两者，也可以按时间表。"
+  },
+  "ecosystem.line.habitforge": {
+    "message": "光有连续天数还不够时，你的打卡会拧成一根绳子，停下的地方会散开。"
+  },
+  "ecosystem.line.empora": {
+    "message": "WooCommerce 店铺需要好几个附加功能时，一个 WordPress 插件全都装下，用哪个就开哪个。"
+  },
+  "ecosystem.line.trizlink": {
+    "message": "链接要换目的地、自己却不能变时，旁边还有二维码和个人主页。"
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "孕期的每一周需要记录时，它记下血压、症状、胎动和产检。"
+  },
+  "ecosystem.line.tilawah": {
+    "message": "学习诵读《古兰经》时，录制的 Tajweed 和 Tafseer 课程与一对一直播课放在一起。"
+  },
+  "ecosystem.line.macleanup": {
+    "message": "Mac 需要清理时，28 个带编号的部分让你先看清楚再运行。"
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "Linux 磁盘被缓存塞满时，它先预览每个路径并试运行一遍，然后才删除。"
+  },
+  "ecosystem.line.waylock": {
+    "message": "一天要跑很多站时，它排好顺序并在 Google 地图里打开路线。目前在内部测试，还不能公开安装。"
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "Capacitor 应用要在网页、Android 和 iOS 上用一次调用完成 Google 登录、又不用 Firebase 时。"
+  },
+  "ecosystem.line.eatthis": {
+    "message": "知道缺什么营养素、却不知道吃什么时，可以按营养素、感受或一天中的时段来找。"
+  },
+  "ecosystem.line.slackvault": {
+    "message": "Slack 消息要比发送时的套餐留得更久时，你团队自己的 Firebase 里会有一份副本。"
+  },
+  "ecosystem.line.smsapp": {
+    "message": "一条消息要发给很多巴基斯坦号码时，它用你自己的 Android 手机和 SIM 卡发送，你不启动就什么也不会发出。"
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "应用把数据存在好几个地方时，一个 API 就管住 localStorage、IndexedDB、Cookie 和原生存储。"
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "网页和 Android"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "npm、pub.dev 和网页"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "浏览器扩展"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "网页、Android 和 Chrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "网页"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "Android（测试中）"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "网页和浏览器"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "Android 和网页"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "CallVault 更新动态"
+  },
+  "description": {
+    "message": "CallVault 的版本说明和公告，最新的在前：Android 应用、网页录音库和文档有哪些变化，以及各自的发布日期。"
+  },
+  "sidebar.title": {
+    "message": "最近更新"
+  }
+}

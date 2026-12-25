@@ -1,0 +1,77 @@
+{
+  "link.title.Get CallVault": {
+    "message": "Obtenir CallVault"
+  },
+  "link.title.Docs": {
+    "message": "Docs"
+  },
+  "link.title.CallVault": {
+    "message": "CallVault"
+  },
+  "link.title.More": {
+    "message": "Plus"
+  },
+  "link.item.label.Android app (signed APK)": {
+    "message": "Appli Android (APK signé)"
+  },
+  "link.item.label.CallVault website": {
+    "message": "Site de CallVault"
+  },
+  "link.item.label.All apps": {
+    "message": "Toutes les applis"
+  },
+  "link.item.label.Getting started": {
+    "message": "Premiers pas"
+  },
+  "link.item.label.User guide": {
+    "message": "Guide de l’utilisateur"
+  },
+  "link.item.label.Architecture": {
+    "message": "Architecture"
+  },
+  "link.item.label.Developers": {
+    "message": "Développeurs"
+  },
+  "link.item.label.FAQ": {
+    "message": "FAQ"
+  },
+  "link.item.label.Pricing": {
+    "message": "Tarifs"
+  },
+  "link.item.label.Download the APK": {
+    "message": "Télécharger l’APK"
+  },
+  "link.item.label.Privacy policy": {
+    "message": "Politique de confidentialité"
+  },
+  "link.item.label.Terms": {
+    "message": "Conditions d’utilisation"
+  },
+  "link.item.label.Data deletion": {
+    "message": "Suppression des données"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Updates": {
+    "message": "Nouveautés"
+  },
+  "link.item.label.Feed": {
+    "message": "Flux"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Plan du site"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Autres créations de Zaions"
+  },
+  "link.item.label.About the developer": {
+    "message": "À propos du développeur"
+  },
+  "link.item.label.The CallVault project page": {
+    "message": "La page du projet CallVault"
+  },
+  "copyright": {
+    "message": "CallVault — développé avec amour par l’équipe Zaions · © 2026 CallVault"
+  }
+}

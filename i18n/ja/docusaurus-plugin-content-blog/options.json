@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "CallVaultの更新情報"
+  },
+  "description": {
+    "message": "CallVaultのリリースノートとお知らせを、新しい順に。Androidアプリ、ウェブのライブラリ、ドキュメントで何が変わったかを、公開日とともに紹介します。"
+  },
+  "sidebar.title": {
+    "message": "最近の更新情報"
+  }
+}

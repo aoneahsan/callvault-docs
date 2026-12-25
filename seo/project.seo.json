@@ -24,6 +24,9 @@
     "changelog": "/news",
     "compare": "/compare",
     "faq": "/#cvh-faq",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "contact": "/contact",
     "privacy": "/privacy-policy",
     "terms": "/terms"
   },
@@ -57,7 +60,7 @@
   "related": [],
   "retired": [],
   "privatePaths": ["/app", "/admin", "/sign-in", "/blocked", "/update-required", "/oauth"],
-  "locales": ["en"],
+  "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja", "ur"],
   "socials": [],
   "sites": {
     "product": { "origin": "https://callvault.aoneahsan.com", "indexNowKey": "6cc1125223fee182604ace9607a73e7f", "touchIcon": "/icons/apple-touch-icon.png" },

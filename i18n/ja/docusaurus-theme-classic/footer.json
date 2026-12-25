@@ -1,0 +1,77 @@
+{
+  "link.title.Get CallVault": {
+    "message": "CallVaultを入手"
+  },
+  "link.title.Docs": {
+    "message": "ドキュメント"
+  },
+  "link.title.CallVault": {
+    "message": "CallVault"
+  },
+  "link.title.More": {
+    "message": "その他"
+  },
+  "link.item.label.Android app (signed APK)": {
+    "message": "Androidアプリ（署名済みAPK）"
+  },
+  "link.item.label.CallVault website": {
+    "message": "CallVaultのウェブサイト"
+  },
+  "link.item.label.All apps": {
+    "message": "すべてのアプリ"
+  },
+  "link.item.label.Getting started": {
+    "message": "使い始め方"
+  },
+  "link.item.label.User guide": {
+    "message": "ユーザーガイド"
+  },
+  "link.item.label.Architecture": {
+    "message": "アーキテクチャ"
+  },
+  "link.item.label.Developers": {
+    "message": "開発者向け"
+  },
+  "link.item.label.FAQ": {
+    "message": "よくある質問"
+  },
+  "link.item.label.Pricing": {
+    "message": "料金"
+  },
+  "link.item.label.Download the APK": {
+    "message": "APKをダウンロード"
+  },
+  "link.item.label.Privacy policy": {
+    "message": "プライバシーポリシー"
+  },
+  "link.item.label.Terms": {
+    "message": "利用規約"
+  },
+  "link.item.label.Data deletion": {
+    "message": "データの削除"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Updates": {
+    "message": "更新情報"
+  },
+  "link.item.label.Feed": {
+    "message": "フィード"
+  },
+  "link.item.label.Sitemap": {
+    "message": "サイトマップ"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaionsのほかのアプリ"
+  },
+  "link.item.label.About the developer": {
+    "message": "開発者について"
+  },
+  "link.item.label.The CallVault project page": {
+    "message": "CallVaultのプロジェクトページ"
+  },
+  "copyright": {
+    "message": "CallVault — Zaionsチームが愛情を込めて開発 · © 2026 CallVault"
+  }
+}

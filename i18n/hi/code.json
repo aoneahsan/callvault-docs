@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "काम शुरू होता है। पहले दिन में Flutter ऐप, होस्ट किया हुआ बैकएंड और रिकॉर्डिंग का पहला नेटिव इंजन है, जो माइक्रोफ़ोन से रिकॉर्ड करता है और दूसरे रिकॉर्डर के फ़ोल्डर से इंपोर्ट करता है।"
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "अपनी कॉल रिकॉर्ड करना"
+  },
+  "about.journey.2026-06-23": {
+    "message": "सर्वर पर जांची जाने वाली भूमिकाएं, ऑडिट होने वाले सर्वर फ़ंक्शन और पहला वेब एडमिन डैशबोर्ड।"
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "भूमिकाएं और एक्सेस"
+  },
+  "about.journey.2026-07-22": {
+    "message": "वर्शन 1.2.0, और ये दस्तावेज़ ऑनलाइन होते हैं।"
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "बदलावों की सूची"
+  },
+  "about.journey.2026-09-17": {
+    "message": "बैकएंड लाइव होता है: निजी फ़ाइलों के रूप में बैकअप, और Free, Pro और Family प्लान।"
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "प्लान और Family"
+  },
+  "about.journey.2026-09-23": {
+    "message": "पहला साइन किया हुआ APK रिलीज़ पेज पर पहुंचता है: v1.3.0, डिवाइस पर टेस्ट के लिए प्री-रिलीज़, अपनी SHA256SUMS फ़ाइल के साथ।"
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "CallVault इंस्टॉल करें"
+  },
+  "about.journey.2026-09-26": {
+    "message": "v1.4.0 के साथ CallVault का मोनोग्राम आता है, C के अंदर V और एक कोरल रंग का रिकॉर्ड बिंदु, और यह प्री-रिलीज़ के तौर पर 1.3.0 की जगह लेता है।"
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "बदलावों की सूची"
+  },
+  "about.journey.2026-10-29": {
+    "message": "अनुरोध पर पैसे वाले प्लान: एडमिन भुगतान की पुष्टि करता है, और दिया गया हर प्लान ऑडिट लॉग में दर्ज होता है।"
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "प्लान और रिलीज़"
+  },
+  "about.journey.2026-11-07": {
+    "message": "तुलना वाली गाइड खुलती हैं, 11 दूसरे रिकॉर्डर में से हर एक से आने के लिए एक।"
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "दूसरे रिकॉर्डर से आना"
+  },
+  "about.journey.2026-11-13": {
+    "message": "कारोबार CallVault का लाइसेंस अपने नाम से ले सकते हैं।"
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "व्हाइट-लेबल"
+  },
+  "about.journey.2026-11-22": {
+    "message": "ओपन प्लैटफ़ॉर्म लाइव होता है: सिर्फ़ पढ़ने वाला API, AI असिस्टेंट के लिए कनेक्शन, वेबहुक और दो-चरण साइन इन।"
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "डेवलपर के लिए CallVault"
+  },
+  "about.journey.2026-12-18": {
+    "message": "दस्तावेज़ का यह मुख्य पेज नए सिरे से लिखा जाता है, “यहां से शुरू करें” के रास्ते और लोकप्रिय गाइड के साथ, और बगल में “Zaions के और ऐप्स”।"
+  },
+  "about.built.1": {
+    "message": "एक कोडबेस, एक नेटिव रिकॉर्डर"
+  },
+  "about.built.1.body": {
+    "message": "Android ऐप और वेब लाइब्रेरी, दोनों Flutter के एक ही कोडबेस से बनते हैं। रिकॉर्डर खुद नेटिव Kotlin में है, जहां Android कॉल की स्थिति और माइक्रोफ़ोन उपलब्ध कराता है।"
+  },
+  "about.built.2": {
+    "message": "असली रिकॉर्ड फ़ोन पर है"
+  },
+  "about.built.2.body": {
+    "message": "फ़ोन पर एक SQLite डेटाबेस में हर रिकॉर्डिंग रहती है, इसलिए लाइब्रेरी ऑफ़लाइन काम करती है, और फ़ोन की कोई कॉपी सिंक होने और उसके चेकसम की पुष्टि होने से पहले नहीं हटाई जाती।"
+  },
+  "about.built.3": {
+    "message": "निजी फ़ाइलें, मालिक तक सीमित पंक्तियां"
+  },
+  "about.built.3.body": {
+    "message": "बैकअप किया हुआ ऑडियो निजी फ़ाइलों के रूप में रखा जाता है, जिन तक सिर्फ़ साइन इन वाले सर्वर फ़ंक्शन से पहुंचा जाता है। हर रिकॉर्डिंग उस खाते की होती है जिसने उसे बनाया।"
+  },
+  "about.built.4": {
+    "message": "दस्तावेज़, जो सीमाएं भी बताते हैं"
+  },
+  "about.built.4.body": {
+    "message": "इन पेजों पर लिखा है कि रिकॉर्डिंग कहां फ़ोन पर निर्भर करती है, कि एंड-टू-एंड एन्क्रिप्शन नहीं है, और कि एडमिन बैकअप किए हुए ऑडियो तक पहुंच सकता है।"
+  },
+  "about.built.5": {
+    "message": "किसी और कंपनी के विज्ञापन नहीं"
+  },
+  "about.built.5.body": {
+    "message": "एनालिटिक्स स्क्रीन और सुविधाओं की गिनती करते हैं और उन्हें कभी रिकॉर्डिंग, नोट, नंबर या नाम नहीं मिलते।"
+  },
+  "about.built.6": {
+    "message": "Google Play के बाहर जारी"
+  },
+  "about.built.6.body": {
+    "message": "SHA256SUMS फ़ाइल के साथ साइन किया हुआ APK, और एक अपडेटर जो Android के कुछ भी इंस्टॉल करने से पहले साइनिंग सर्टिफ़िकेट जांचता है।"
+  },
+  "about.more.1": {
+    "message": "Zaions के और ऐप्स"
+  },
+  "about.more.1.line": {
+    "message": "उनके बनाए दूसरे प्रोडक्ट, हर एक के लिए एक पंक्ति।"
+  },
+  "about.more.2": {
+    "message": "aoneahsan.com पर उनके प्रोजेक्ट"
+  },
+  "about.more.2.line": {
+    "message": "हर प्रोडक्ट, अपने अलग पेज के साथ।"
+  },
+  "about.more.3": {
+    "message": "CallVault का प्रोजेक्ट पेज"
+  },
+  "about.more.3.line": {
+    "message": "उनके पोर्टफ़ोलियो में CallVault।"
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "जहां उनके प्रोडक्ट प्रकाशित होते हैं।"
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "इस साइट का सोर्स और APK की रिलीज़ भी यहीं हैं।"
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "उनकी प्रोफ़ाइल।"
+  },
+  "about.title": {
+    "message": "CallVault के डेवलपर, Ahsan Mahmood के बारे में"
+  },
+  "about.description": {
+    "message": "CallVault और ये दस्तावेज़ कौन लिखता है: Zaions के Ahsan Mahmood। उन्होंने इसे क्यों बनाया, जून 2026 से इसके अहम पड़ाव और हर एक के पेज, और यह कैसे बना है।"
+  },
+  "docs.name": {
+    "message": "CallVault दस्तावेज़"
+  },
+  "about.kicker": {
+    "message": "डेवलपर के बारे में"
+  },
+  "about.heading": {
+    "message": "Ahsan Mahmood ने बनाया"
+  },
+  "about.p1": {
+    "message": "CallVault और ये दस्तावेज़ Ahsan Mahmood (aoneahsan) लिखते हैं, जो अपने प्रोडक्ट Zaions के नाम से प्रकाशित करते हैं। उन्होंने CallVault इसलिए बनाया कि लोग अपनी फ़ोन कॉल ऐसे फ़ोन पर रख सकें जो ईमानदारी से बताए कि वह क्या सुन सकता है।"
+  },
+  "about.p2": {
+    "message": "अगर यह तय करना हो कि अपनी कॉल किसी ऐप के भरोसे छोड़ी जाएं या नहीं, तो यह पेज बताता है कि इसे किसने बनाया, क्यों बनाया, और किस दिन क्या बदला।"
+  },
+  "about.visit": {
+    "message": "Ahsan का पोर्टफ़ोलियो देखें"
+  },
+  "about.zaions": {
+    "message": "Zaions, जहां उनके प्रोडक्ट प्रकाशित होते हैं"
+  },
+  "about.vision": {
+    "message": "CallVault क्यों है"
+  },
+  "about.p3": {
+    "message": "लोग अपनी-अपनी वजहों से फ़ोन कॉल रिकॉर्ड करते हैं। किसी को सुरक्षा के लिए रिकॉर्ड चाहिए। कोई बस एक कॉल रखना चाहता है, जैसे पापा से हुई एक प्यारी बातचीत। Ahsan को ऐसा एक ऐप चाहिए था जो इनमें से हर वजह के लिए यह काम करे, और उन्होंने लक्ष्य एक पंक्ति में रखा: “लक्ष्य यह है कि लोगों को एक काम करने वाला प्रोडक्ट मिले।”"
+  },
+  "about.p4": {
+    "message": "इसीलिए ये दस्तावेज़ इतने विस्तार से बताते हैं कि आपका फ़ोन क्या सुन सकता है और क्या नहीं, इसीलिए {link1} का आखिरी चरण एक टेस्ट कॉल है, और इसीलिए रिकॉर्डिंग तब तक फ़ोन पर रहती हैं, जब तक आप {link2} चालू न करें।"
+  },
+  "about.p4.link1": {
+    "message": "शुरुआत"
+  },
+  "about.p4.link2": {
+    "message": "निजी क्लाउड बैकअप"
+  },
+  "about.p5": {
+    "message": "किसकी कॉल रिकॉर्ड करनी है और किसकी सहमति चाहिए, यह रिकॉर्ड करने वाले व्यक्ति को अपने यहां के कानून के मुताबिक तय करना है। CallVault दूसरे व्यक्ति को रिकॉर्डिंग की घोषणा नहीं करता। यह सामान्य जानकारी है, कानूनी सलाह नहीं; देखें {link1}।"
+  },
+  "about.p5.link1": {
+    "message": "कॉल रिकॉर्डिंग का कानून"
+  },
+  "about.journey": {
+    "message": "अब तक का सफ़र"
+  },
+  "about.p6": {
+    "message": "तारीखें CallVault की रिपॉज़िटरी के इतिहास, {link1} और {link2} से ली गई हैं। जिसकी तारीख तय नहीं हो सकी, वह यहां नहीं है।"
+  },
+  "about.p6.link1": {
+    "message": "बदलावों की सूची"
+  },
+  "about.p6.link2": {
+    "message": "GitHub की रिलीज़ ↗"
+  },
+  "about.built": {
+    "message": "CallVault कैसे बना है"
+  },
+  "about.p7": {
+    "message": "ऑडियो कहां रहता है और उस तक कौन पहुंच सकता है, यह {link1} में है, और बैकअप जिन स्थितियों से गुज़रता है, वे {link2} में हैं।"
+  },
+  "about.p7.link1": {
+    "message": "सुरक्षा और निजता"
+  },
+  "about.p7.link2": {
+    "message": "सिंक पाइपलाइन"
+  },
+  "about.more": {
+    "message": "Ahsan और Zaions के और काम"
+  },
+  "about.contact": {
+    "message": "संपर्क"
+  },
+  "about.p8": {
+    "message": "गड़बड़ी बताने या किसी सुविधा का सुझाव देने के लिए {link1} का इस्तेमाल करें। निजता से जुड़े सवाल और डेटा के अनुरोध {link2} में दिए गए पते पर भेजें, और रिकॉर्डिंग और बैकअप की ज़्यादातर समस्याओं का जवाब पहले से {link3} में है।"
+  },
+  "about.p8.link1": {
+    "message": "aoneahsan.com का अनुरोध पेज ↗"
+  },
+  "about.p8.link2": {
+    "message": "निजता नीति ↗"
+  },
+  "about.p8.link3": {
+    "message": "समस्याओं का हल"
+  },
+  "about.p9": {
+    "message": "पिछला अपडेट: {date}"
+  },
+  "apps.apk.name": {
+    "message": "Android ऐप (साइन किया हुआ APK)"
+  },
+  "apps.apk.title": {
+    "message": "आपके Android फ़ोन पर"
+  },
+  "apps.apk.text": {
+    "message": "आपकी अपनी कॉल रिकॉर्ड करके फ़ोन पर ही रखता है। रिलीज़ पेज का साइन किया हुआ APK (शुरुआती रिलीज़), Google Play से नहीं।"
+  },
+  "apps.apk.cta": {
+    "message": "APK डाउनलोड करें"
+  },
+  "apps.web.name": {
+    "message": "CallVault की वेबसाइट"
+  },
+  "apps.web.title": {
+    "message": "आपके ब्राउज़र में"
+  },
+  "apps.web.text": {
+    "message": "आपकी वेब लाइब्रेरी: सिर्फ़ वे रिकॉर्डिंग जिनका बैकअप आपने चुना, और कुछ नहीं।"
+  },
+  "apps.web.cta": {
+    "message": "वेबसाइट खोलें"
+  },
+  "apps.docs.name": {
+    "message": "दस्तावेज़"
+  },
+  "apps.docs.title": {
+    "message": "ये दस्तावेज़"
+  },
+  "apps.docs.text": {
+    "message": "रिकॉर्डिंग, बैकअप, निजता, और वे जवाब जो लोग सबसे पहले पूछते हैं।"
+  },
+  "apps.docs.cta": {
+    "message": "दस्तावेज़ पढ़ें"
+  },
+  "apps.title": {
+    "message": "CallVault पाएं"
+  },
+  "apps.description": {
+    "message": "CallVault जहां-जहां जारी होता है: Android ऐप, साइन किए हुए APK के रूप में जिसे खुद इंस्टॉल करना होता है; वेबसाइट, जिसमें साइन इन के बाद वेब लाइब्रेरी है; और ये दस्तावेज़।"
+  },
+  "apps.lead": {
+    "message": "Android फ़ोन पर रिकॉर्ड करें, वेब लाइब्रेरी में पीछे मुड़कर देखें, और ये दस्तावेज़ एक टैब की दूरी पर रखें।"
+  },
+  "apps.here": {
+    "message": "यह पेज वहीं का है"
+  },
+  "ecosystem.view.grid": {
+    "message": "कार्ड"
+  },
+  "ecosystem.view.list": {
+    "message": "सूची"
+  },
+  "ecosystem.view.table": {
+    "message": "तालिका"
+  },
+  "ecosystem.details": {
+    "message": "जानकारी"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "{name} के बारे में"
+  },
+  "ecosystem.column.product": {
+    "message": "प्रोडक्ट"
+  },
+  "ecosystem.column.line": {
+    "message": "कहां काम आता है"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "कहां चलता है"
+  },
+  "ecosystem.column.links": {
+    "message": "लिंक"
+  },
+  "ecosystem.page.title": {
+    "message": "Zaions के और ऐप्स: Ahsan Mahmood के बनाए ऐप्स"
+  },
+  "ecosystem.page.description": {
+    "message": "Ahsan Mahmood के Zaions के तहत बनाए {others} दूसरे प्रोडक्ट, Android टूल और वेब ऐप्स से लेकर डेवलपर पैकेज तक, हर एक उस समस्या के साथ जिससे वह शुरू हुआ, और एक लिंक।"
+  },
+  "ecosystem.title": {
+    "message": "Zaions के और ऐप्स"
+  },
+  "ecosystem.page.lede": {
+    "message": "ये दस्तावेज़ CallVault के हैं, जो Ahsan Mahmood के बनाए और Zaions के नाम से प्रकाशित {count} प्रोडक्ट में से एक है। नीचे बाकी {others} हैं, हर एक उस समस्या के साथ जिससे वह शुरू हुआ। ये अलग ऐप्स हैं और इनके खाते भी अलग हैं; इनमें से कोई भी आपकी CallVault रिकॉर्डिंग नहीं पढ़ सकता।"
+  },
+  "ecosystem.views": {
+    "message": "प्रोडक्ट किस रूप में दिखाएं"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "{ahsan} ने बनाया और {zaions} ने प्रकाशित किया। पिछला अपडेट: {date}।"
+  },
+  "feed.title": {
+    "message": "CallVault अपडेट की फ़ीड"
+  },
+  "feed.description": {
+    "message": "CallVault के हर रिलीज़ नोट और घोषणा की सूची, सबसे नए सबसे ऊपर, साथ में RSS और Atom फ़ीड, जिनसे कोई फ़ीड रीडर नया वर्शन आते ही बता सकता है।"
+  },
+  "feed.heading": {
+    "message": "फ़ीड"
+  },
+  "sitemap.updates": {
+    "message": "अपडेट"
+  },
+  "sitemap.title": {
+    "message": "CallVault दस्तावेज़ का साइटमैप"
+  },
+  "sitemap.description": {
+    "message": "CallVault दस्तावेज़ का हर पेज और हर अपडेट एक ही सूची में: शुरुआत, यूज़र और एडमिन गाइड, आर्किटेक्चर, डेवलपर, तुलनाएं और रिलीज़।"
+  },
+  "sitemap.heading": {
+    "message": "साइटमैप"
+  },
+  "sitemap.filter": {
+    "message": "पेज छांटें"
+  },
+  "sitemap.none": {
+    "message": "“{query}” से मेल खाता कोई पेज नहीं है।"
+  },
+  "ecosystem.docs": {
+    "message": "इसका दस्तावेज़ पढ़ें"
+  },
+  "ecosystem.newTab": {
+    "message": "(नए टैब में खुलता है)"
+  },
+  "ecosystem.checked": {
+    "message": "कहां चलता है: {runsOn}। इसके अपने पेजों से {date} को मिलान किया गया।"
+  },
+  "ecosystem.backToAll": {
+    "message": "Zaions के सभी प्रोडक्ट"
+  },
+  "ecosystem.nextProduct": {
+    "message": "अगला: {name}"
+  },
+  "ecosystem.play": {
+    "message": "प्रोडक्ट को चलने दें"
+  },
+  "ecosystem.pause": {
+    "message": "प्रोडक्ट को चलने से रोकें"
+  },
+  "ecosystem.note": {
+    "message": "Ahsan Mahmood के दूसरे ऐप्स। हर एक अलग प्रोडक्ट है और उसका खाता भी अलग है; इनमें से कोई भी आपकी CallVault रिकॉर्डिंग नहीं पढ़ सकता।"
+  },
+  "ecosystem.position": {
+    "message": "{total} में से {n}"
+  },
+  "ecosystem.previous": {
+    "message": "पिछला प्रोडक्ट"
+  },
+  "ecosystem.next": {
+    "message": "अगला प्रोडक्ट"
+  },
+  "ecosystem.all": {
+    "message": "Zaions के सभी प्रोडक्ट देखें"
+  },
+  "ecosystem.visit": {
+    "message": "{name} देखें"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "इस पेज में गड़बड़ी आ गई।"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "वापस सबसे ऊपर जाएं"
+  },
+  "theme.blog.archive.title": {
+    "message": "पुराने अपडेट"
+  },
+  "theme.blog.archive.description": {
+    "message": "पुराने अपडेट"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "अपडेट की सूची के पेज"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "नए अपडेट"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "पुराने अपडेट"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "अपडेट के पेज"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "इससे नया अपडेट"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "इससे पुराना अपडेट"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "सभी टैग देखें"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "सिस्टम मोड"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "लाइट मोड"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "डार्क मोड"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "डार्क और लाइट मोड के बीच बदलें (अभी {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "पेज का रास्ता"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "दस्तावेज़ के पेज"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "पिछला"
+  },
+  "theme.docs.paginator.next": {
+    "message": "अगला"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} दस्तावेज़|{count} दस्तावेज़"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "“{tagName}” टैग वाले {nDocsTagged}"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "वर्शन: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "यह {siteTitle} के {versionLabel} वर्शन का दस्तावेज़ है, जो अभी जारी नहीं हुआ है।"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "यह {siteTitle} {versionLabel} का दस्तावेज़ है, जिसकी अब देखरेख नहीं होती।"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "ताज़ा दस्तावेज़ के लिए {latestVersionLink} ({versionLabel}) देखें।"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "नवीनतम वर्शन"
+  },
+  "theme.common.editThisPage": {
+    "message": "इस पेज में बदलाव करें"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": ": {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": ", {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "पिछला अपडेट{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "“{heading}” का सीधा लिंक"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "वर्शन"
+  },
+  "theme.NotFound.title": {
+    "message": "पेज नहीं मिला"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "टैग:"
+  },
+  "theme.admonition.caution": {
+    "message": "सावधानी"
+  },
+  "theme.admonition.danger": {
+    "message": "खतरा"
+  },
+  "theme.admonition.info": {
+    "message": "जानकारी"
+  },
+  "theme.admonition.note": {
+    "message": "ध्यान दें"
+  },
+  "theme.admonition.tip": {
+    "message": "सुझाव"
+  },
+  "theme.admonition.warning": {
+    "message": "चेतावनी"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "बंद करें"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "हाल के अपडेट की सूची"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "साइडबार में “{label}” खोलें"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "साइडबार में “{label}” समेटें"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(नए टैब में खुलता है)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "मुख्य"
+  },
+  "theme.NotFound.p1": {
+    "message": "यहां जो पेज होना चाहिए था, वह नहीं मिला।"
+  },
+  "theme.NotFound.p2": {
+    "message": "जिस साइट के लिंक से आप यहां आए, उसके मालिक को बताएं कि उनका लिंक काम नहीं कर रहा।"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "भाषाएं"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "इस पेज पर"
+  },
+  "theme.blog.post.readMore": {
+    "message": "आगे पढ़ें"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} के बारे में आगे पढ़ें"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "{readingTime} मिनट में पढ़ें|{readingTime} मिनट में पढ़ें"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "मुख्य पेज"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "कॉपी करें"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "कॉपी हो गया"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "कोड को क्लिपबोर्ड पर कॉपी करें"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "लाइन मोड़ना चालू या बंद करें"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "साइडबार समेटें"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "साइडबार समेटें"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "दस्तावेज़ का साइडबार"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "नेविगेशन बार बंद करें"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← मुख्य मेन्यू पर वापस"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "नेविगेशन बार खोलें या बंद करें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ड्रॉपडाउन खोलें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "ड्रॉपडाउन समेटें"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "साइडबार खोलें"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "साइडबार खोलें"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "कोई नतीजा नहीं"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "“{context}” के बाहर के सभी नतीजे देखें"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "“{context}” के अंदर के सभी नतीजे देखें"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "सभी नतीजे देखें"
+  },
+  "theme.SearchBar.label": {
+    "message": "खोजें"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}” के नतीजे"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "दस्तावेज़ में खोजें"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "हर जगह"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} दस्तावेज़ मिला|{count} दस्तावेज़ मिले"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "कोई दस्तावेज़ नहीं मिला"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} अपडेट|{count} अपडेट"
+  },
+  "theme.blog.tagTitle": {
+    "message": "“{tagName}” टैग वाले {nPosts}"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "लेखक"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "सभी लेखक देखें"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "इस लेखक ने अभी कोई अपडेट नहीं लिखा है।"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "सूची से बाहर का पेज"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "यह पेज सूची में नहीं है। खोज इंजन इसे इंडेक्स नहीं करेंगे, और इसे सिर्फ़ वही लोग खोल सकते हैं जिनके पास इसका सीधा लिंक है।"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "ड्राफ़्ट पेज"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "यह पेज अभी ड्राफ़्ट है। यह सिर्फ़ डेवलपमेंट में दिखेगा और प्रोडक्शन बिल्ड में शामिल नहीं होगा।"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} आइटम|{count} आइटम"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "फिर से कोशिश करें"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "सीधे मुख्य सामग्री पर जाएं"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "टैग"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "गेम की शाम बीच में रोकनी पड़े, तो यह प्रॉपर्टी गेम रुक जाता है और हर कागज़ात अपनी जगह रहता है।"
+  },
+  "ecosystem.line.lifewell": {
+    "message": "अपने लोगों ने क्या बताया और उन्हें क्या पसंद है, यह याद रखना हो, तो हर एक का अपना पेज होता है।"
+  },
+  "ecosystem.line.native-update": {
+    "message": "जब Capacitor ऐप का सुधार स्टोर की जांच का इंतज़ार न कर सके, यह नया बंडल ओवर-द-एयर भेजता है।"
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "जब किसी आइडिया को बनाने वाला चाहिए, वे एक ही React कोड से वेब ऐप, Android ऐप और ब्राउज़र एक्सटेंशन बनाते हैं।"
+  },
+  "ecosystem.line.labflow": {
+    "message": "जब जांच लैब कागज़ और स्प्रेडशीट पर चलती हो, यह ऑर्डर, सैंपल और नतीजे जारी होने तक संभालता है।"
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "जब वेब वीडियो को धीमा करना, दोहराना या समय के साथ नोट लगाना हो, और पेज न छोड़ना हो।"
+  },
+  "ecosystem.line.ztools": {
+    "message": "जब कुछ जल्दी फ़ॉर्मैट, बदलना या एन्कोड करना हो, और जानना हो कि वह ब्राउज़र से बाहर जाता है या नहीं।"
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "जब Windows की डिस्क कैश और अपडेट के बचे हिस्सों से भर जाए, यह हटाने से पहले हर पाथ का नाम बताता है।"
+  },
+  "ecosystem.line.achat": {
+    "message": "जब चुने हुए लोगों से फ़ोन नंबर दिए बिना बात करनी हो, या बिना खाते के रूम खोलना हो।"
+  },
+  "ecosystem.line.clearhire": {
+    "message": "जब रेज़्यूमे को परखा जाना हो, पुरानी कंपनी उस पंक्ति के बगल में कंपनी, पद और तारीखें पक्की कर सकती है।"
+  },
+  "ecosystem.line.netcage": {
+    "message": "जब एक Android ऐप को ऑफ़लाइन रहना हो, NetCage उसका Wi-Fi, मोबाइल डेटा या दोनों रोकता है, चाहें तो तय समय पर।"
+  },
+  "ecosystem.line.habitforge": {
+    "message": "जब दिनों की गिनती काफ़ी न हो, आपके चेक-इन एक रस्सी बनते हैं जिसके रेशे वहां खुलते हैं जहां आप रुके।"
+  },
+  "ecosystem.line.empora": {
+    "message": "जब WooCommerce की दुकान को कई सुविधाएं चाहिए, एक ही WordPress प्लगइन में सब हैं, और आप काम की चालू करते हैं।"
+  },
+  "ecosystem.line.trizlink": {
+    "message": "जब लिंक को खुद बदले बिना कहीं और ले जाना हो, साथ में QR कोड और बायो पेज भी।"
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "जब गर्भावस्था के हफ़्तों का रिकॉर्ड चाहिए, यह ब्लड प्रेशर, लक्षण, किक और विज़िट लिखता है।"
+  },
+  "ecosystem.line.tilawah": {
+    "message": "जब क़ुरआन की तिलावत सीखनी हो, तजवीद और तफ़सीर के रिकॉर्ड किए पाठ एक-से-एक लाइव सत्रों के साथ मिलते हैं।"
+  },
+  "ecosystem.line.macleanup": {
+    "message": "जब Mac को सफ़ाई चाहिए, 28 नंबर वाले हिस्से आपको चलाने से पहले देखने देते हैं।"
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "जब Linux की डिस्क कैश से भर जाए, यह हर पाथ दिखाता है और कुछ मिटाने से पहले ड्राई रन करता है।"
+  },
+  "ecosystem.line.waylock": {
+    "message": "जब दिन में कई स्टॉप हों, यह उन्हें क्रम में रखता है और रास्ता Google Maps में खोलता है। इंटरनल टेस्टिंग में है, अभी सबके लिए इंस्टॉल नहीं।"
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "जब Capacitor ऐप को वेब, Android और iOS पर एक ही कॉल से Google साइन इन चाहिए, Firebase के बिना।"
+  },
+  "ecosystem.line.eatthis": {
+    "message": "जब पोषक तत्व पता हो पर खाना नहीं, यह पोषक तत्व, आपको कैसा लग रहा है या दिन के समय से खोजता है।"
+  },
+  "ecosystem.line.slackvault": {
+    "message": "जब Slack का मैसेज उस प्लान से ज़्यादा टिकना चाहिए जिस पर भेजा गया था, उसकी कॉपी आपकी टीम के Firebase में रहती है।"
+  },
+  "ecosystem.line.smsapp": {
+    "message": "जब एक मैसेज कई पाकिस्तानी नंबरों तक पहुंचाना हो, यह आपके अपने Android फ़ोन और SIM से भेजता है, और आपके शुरू करने तक कुछ नहीं जाता।"
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "जब ऐप कई जगह डेटा रखता हो, एक ही API localStorage, IndexedDB, कुकी और नेटिव स्टोरेज संभालता है।"
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "वेब और Android"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "npm, pub.dev और वेब"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "ब्राउज़र एक्सटेंशन"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "वेब, Android और Chrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "वेब"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "Android, टेस्टिंग में"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "वेब और ब्राउज़र"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "Android और वेब"
+  }
+}

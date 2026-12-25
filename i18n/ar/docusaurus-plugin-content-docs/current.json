@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "التالي"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "البدء"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "البدء"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "تثبيت CallVault من ملف APK الموقّع، ومنح الأذونات التي يطلبها إعداد الالتقاط، وقراءة إخلاء المسؤولية الخاص بقانون تسجيل المكالمات قبل مكالمتك الأولى."
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "دليل المستخدم"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "دليل المستخدم: التسجيل والنسخ الاحتياطي والمزيد"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "كل ما يمكنك فعله مع CallVault على الهاتف وفي تطبيق الويب: التسجيل، والتشغيل، والبحث والمفضلة، والنسخ الاحتياطي الخاص، والخطط، والملف الشخصي، والحذف."
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "دليل الإدارة"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "دليل الإدارة: لوحة الإدارة والأدوار والمستخدمون"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "كيفية تشغيل CallVault كمسؤول: لوحة الإدارة على الويب، وكيفية منح الأدوار، والخطط والإصدارات، وإدارة المستخدمين وبياناتهم."
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "البنية"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "كيف بُني CallVault"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "كيف بُني CallVault: مسار المزامنة الذي ينسخ كل مسار صوتي احتياطيًا، وقاعدة البيانات الموجودة على الهاتف نفسه، وحدود الأمان والخصوصية، والفصل بين الويب والتطبيق الأصلي."
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "المطوّرون"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "الانتقال إلى CallVault"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "الترخيص والعلامة البيضاء"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "المرجع والأسئلة الشائعة"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "المرجع والأسئلة الشائعة"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "استكشاف مشكلات التسجيلات المفقودة وخفوت صوت الطرف الآخر والنسخ الاحتياطي وتسجيل الدخول، مع إجابات مباشرة عن أكثر ما يسأل عنه الناس بشأن CallVault."
+  }
+}

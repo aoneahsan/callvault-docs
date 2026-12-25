@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "Siguiente"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "Primeros pasos"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "Primeros pasos"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "Instala CallVault desde su APK firmado, da los permisos que pide Configuración de captura y lee el aviso sobre las leyes de grabación de llamadas antes de tu primera llamada."
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "Guía de uso"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "Guía de uso: grabación, copia y más"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "Todo lo que puedes hacer con CallVault en el teléfono y en la app web: grabar, reproducir, buscar y marcar favoritos, copia privada, planes, perfil y eliminación."
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "Guía de administración"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "Guía de administración: panel, roles y usuarios"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "Cómo administrar CallVault: el panel web de administración, cómo se otorgan los roles, los planes y las versiones, y la gestión de los usuarios y sus datos."
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "Arquitectura"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "Cómo está hecho CallVault"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "Cómo está hecho CallVault: el proceso que sincroniza cada pista, la base de datos del propio teléfono, los límites de seguridad y privacidad, y la división entre web y nativo."
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "Desarrolladores"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "Cambiarte a CallVault"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "Marca blanca y licencias"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "Referencia y preguntas frecuentes"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "Referencia y preguntas frecuentes"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "Solución de problemas con grabaciones que faltan, la otra parte que se oye débil, las copias y el inicio de sesión, y respuestas directas a lo que más se pregunta sobre CallVault."
+  }
+}

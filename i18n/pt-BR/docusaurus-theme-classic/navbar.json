@@ -1,0 +1,29 @@
+{
+  "logo.alt": {
+    "message": "Documentação do CallVault"
+  },
+  "item.label.Docs": {
+    "message": "Documentação"
+  },
+  "item.label.Changelog": {
+    "message": "Registro de alterações"
+  },
+  "item.label.Updates": {
+    "message": "Novidades"
+  },
+  "item.label.Get CallVault": {
+    "message": "Obter o CallVault"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Android app (signed APK)": {
+    "message": "App Android (APK assinado)"
+  },
+  "item.label.CallVault website": {
+    "message": "Site do CallVault"
+  },
+  "item.label.All apps": {
+    "message": "Todos os apps"
+  }
+}

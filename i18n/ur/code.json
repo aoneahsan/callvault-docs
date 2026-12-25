@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "کام شروع ہوتا ہے۔ پہلے دن میں Flutter ایپ، ہوسٹ کیا ہوا بیک اینڈ اور پہلا نیٹو کیپچر انجن ہے، جو مائیکروفون راستے پر ریکارڈ کرتا اور دوسرے ریکارڈر کے فولڈر سے درآمد کرتا ہے۔"
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "اپنی کالیں ریکارڈ کرنا"
+  },
+  "about.journey.2026-06-23": {
+    "message": "سرور کے جانچے ہوئے کردار، آڈٹ ہونے والے سرور فنکشنز اور پہلا ویب ایڈمن ڈیش بورڈ۔"
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "کردار اور رسائی"
+  },
+  "about.journey.2026-07-22": {
+    "message": "ورژن 1.2.0 آتا ہے، اور یہ دستاویزات آن لائن ہوتی ہیں۔"
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "چینج لاگ"
+  },
+  "about.journey.2026-09-17": {
+    "message": "بیک اینڈ لائیو ہوتا ہے: نجی فائلوں کے طور پر بیک اپ، اور Free،‏ Pro اور Family پلان۔"
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "پلان اور Family"
+  },
+  "about.journey.2026-09-23": {
+    "message": "پہلا دستخط شدہ APK ریلیز صفحے پر پہنچتا ہے: v1.3.0، ڈیوائس ٹیسٹنگ کی پری ریلیز، اپنی SHA256SUMS فائل کے ساتھ۔"
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "CallVault انسٹال کریں"
+  },
+  "about.journey.2026-09-26": {
+    "message": "v1.4.0 پر CallVault کا مونوگرام آتا ہے، C جس نے V کو تھام رکھا ہے، ساتھ مرجانی رنگ کا ریکارڈ نقطہ، اور پری ریلیز کے طور پر یہ 1.3.0 کی جگہ لیتا ہے۔"
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "چینج لاگ"
+  },
+  "about.journey.2026-10-29": {
+    "message": "ادا شدہ پلان درخواست پر، جہاں منتظم ادائیگی کی تصدیق کرتا ہے اور ہر دیا گیا پلان آڈٹ لاگ میں درج ہوتا ہے۔"
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "پلان اور ریلیز"
+  },
+  "about.journey.2026-11-07": {
+    "message": "موازنے کی گائیڈز کھلتی ہیں، 11 دوسرے ریکارڈرز میں سے ہر ایک سے منتقلی کے لیے ایک۔"
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "دوسرے ریکارڈر سے منتقلی"
+  },
+  "about.journey.2026-11-13": {
+    "message": "کاروبار CallVault کا لائسنس اپنے نام سے لے سکتے ہیں۔"
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "وائٹ لیبل"
+  },
+  "about.journey.2026-11-22": {
+    "message": "اوپن پلیٹ فارم لائیو ہوتا ہے: صرف پڑھنے والی API،‏ AI معاونین کے لیے کنکشن، ویب ہُکس اور دو مرحلہ سائن ان۔"
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "ڈویلپرز کے لیے CallVault"
+  },
+  "about.journey.2026-12-18": {
+    "message": "دستاویزات کا یہ صفحۂ اول نئے سرے سے لکھا جاتا ہے، ”یہاں سے شروع کریں“ کے راستے اور مقبول گائیڈز کے ساتھ، اور پہلو میں ”Zaions کی مزید پیشکشیں“۔"
+  },
+  "about.built.1": {
+    "message": "ایک کوڈ بیس، ایک نیٹو ریکارڈر"
+  },
+  "about.built.1.body": {
+    "message": "Flutter ایک ہی کوڈ بیس سے Android ایپ اور ویب لائبریری بناتا ہے۔ خود ریکارڈر نیٹو Kotlin میں ہے، جہاں Android کال کی حالت اور مائیکروفون مہیا کرتا ہے۔"
+  },
+  "about.built.2": {
+    "message": "اصل ریکارڈ فون پر ہے"
+  },
+  "about.built.2.body": {
+    "message": "فون پر موجود SQLite ڈیٹابیس میں ہر ریکارڈنگ ہوتی ہے، اس لیے لائبریری آف لائن چلتی ہے، اور فون کی کوئی کاپی ہم وقت ہونے اور اس کے چیک سم کی تصدیق سے پہلے نہیں ہٹتی۔"
+  },
+  "about.built.3": {
+    "message": "نجی فائلیں، مالک تک محدود قطاریں"
+  },
+  "about.built.3.body": {
+    "message": "بیک اپ کی گئی آڈیو نجی فائلوں کے طور پر محفوظ ہوتی ہے، جن تک صرف سائن ان والے سرور فنکشنز سے پہنچا جا سکتا ہے۔ ہر ریکارڈنگ اسی اکاؤنٹ کی ہے جس نے اسے بنایا۔"
+  },
+  "about.built.4": {
+    "message": "دستاویزات جو حدیں بتاتی ہیں"
+  },
+  "about.built.4.body": {
+    "message": "یہ صفحات بتاتے ہیں کہ ریکارڈنگ کہاں فون پر منحصر ہے، کہ اینڈ ٹو اینڈ انکرپشن نہیں ہے، اور یہ کہ منتظم بیک اپ کی گئی آڈیو تک پہنچ سکتا ہے۔"
+  },
+  "about.built.5": {
+    "message": "کسی اور کمپنی کے اشتہار نہیں"
+  },
+  "about.built.5.body": {
+    "message": "تجزیاتی سروسز اسکرینیں اور فیچر گنتی ہیں اور انہیں ریکارڈنگز، نوٹس، نمبر یا نام کبھی نہیں ملتے۔"
+  },
+  "about.built.6": {
+    "message": "Google Play سے باہر جاری"
+  },
+  "about.built.6.body": {
+    "message": "SHA256SUMS فائل کے ساتھ دستخط شدہ APK، اور ایسا اپ ڈیٹر جو Android کے کچھ بھی انسٹال کرنے سے پہلے دستخطی سرٹیفکیٹ جانچتا ہے۔"
+  },
+  "about.more.1": {
+    "message": "Zaions کی مزید پیشکشیں"
+  },
+  "about.more.1.line": {
+    "message": "ان کی بنائی ہوئی دوسری پروڈکٹس، ہر ایک ایک سطر میں۔"
+  },
+  "about.more.2": {
+    "message": "aoneahsan.com پر ان کے پروجیکٹس"
+  },
+  "about.more.2.line": {
+    "message": "ہر پروڈکٹ اپنے صفحے کے ساتھ۔"
+  },
+  "about.more.3": {
+    "message": "CallVault کا پروجیکٹ صفحہ"
+  },
+  "about.more.3.line": {
+    "message": "ان کے پورٹ فولیو پر CallVault۔"
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "جہاں ان کی پروڈکٹس شائع ہوتی ہیں۔"
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "جس میں اس سائٹ کا سورس اور APK ریلیز شامل ہیں۔"
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "ان کا پروفائل۔"
+  },
+  "about.title": {
+    "message": "CallVault کے ڈویلپر Ahsan Mahmood کے بارے میں"
+  },
+  "about.description": {
+    "message": "CallVault اور یہ دستاویزات کون لکھتا ہے: Zaions کے Ahsan Mahmood۔ انہوں نے اسے کیوں بنایا، جون 2026 سے اب تک کے سنگِ میل اور ہر ایک کے صفحات، اور یہ کیسے بنا ہے۔"
+  },
+  "docs.name": {
+    "message": "CallVault کی دستاویزات"
+  },
+  "about.kicker": {
+    "message": "ڈویلپر کے بارے میں"
+  },
+  "about.heading": {
+    "message": "Ahsan Mahmood نے بنایا"
+  },
+  "about.p1": {
+    "message": "CallVault اور یہ دستاویزات Ahsan Mahmood (aoneahsan) لکھتے ہیں، جو اپنی پروڈکٹس Zaions کے تحت شائع کرتے ہیں۔ انہوں نے CallVault اس لیے بنایا کہ لوگ اپنی فون کالیں ایسے فون پر سنبھال کر رکھ سکیں جو سچ سچ بتائے کہ وہ کیا سن سکتا ہے۔"
+  },
+  "about.p2": {
+    "message": "اگر سوال یہ ہے کہ اپنی کالیں کسی ایپ کے حوالے کی جائیں یا نہیں، تو یہ صفحہ بتاتا ہے کہ اسے کس نے بنایا، کیوں، اور کس دن کیا بدلا۔"
+  },
+  "about.visit": {
+    "message": "Ahsan کا پورٹ فولیو دیکھیں"
+  },
+  "about.zaions": {
+    "message": "Zaions، جہاں ان کی پروڈکٹس شائع ہوتی ہیں"
+  },
+  "about.vision": {
+    "message": "CallVault کیوں بنا"
+  },
+  "about.p3": {
+    "message": "لوگ اپنی اپنی وجہ سے فون کالیں ریکارڈ کرتے ہیں۔ کسی کو تحفظ کے لیے ریکارڈ چاہیے۔ کسی کو بس ایک کال اپنے پاس رکھنی ہے، جیسے ابو کے ساتھ ہوئی کوئی پیاری سی کال۔ Ahsan کو ایک ایسی ایپ چاہیے تھی جو ان میں سے ہر وجہ کے لیے یہ کام کرے، اور انہوں نے مقصد ایک جملے میں لکھا: ”مقصد یہ ہے کہ صارفین کو ایسی پروڈکٹ ملے جو کام کرے۔“"
+  },
+  "about.p4": {
+    "message": "اسی لیے یہ دستاویزات اتنی تفصیل سے بتاتی ہیں کہ آپ کا فون کیا سن سکتا ہے اور کیا نہیں، اسی لیے {link1} ایک آزمائشی کال پر ختم ہوتا ہے، اور اسی لیے ریکارڈنگز فون پر رہتی ہیں جب تک آپ {link2} آن نہ کریں۔"
+  },
+  "about.p4.link1": {
+    "message": "آغاز"
+  },
+  "about.p4.link2": {
+    "message": "نجی کلاؤڈ بیک اپ"
+  },
+  "about.p5": {
+    "message": "کس کی کال ریکارڈ کرنی ہے اور کس کی رضامندی چاہیے، یہ ریکارڈ کرنے والے کو طے کرنا ہے، اس جگہ کے قانون کے تحت جہاں وہ موجود ہے۔ CallVault دوسرے شخص کے سامنے ریکارڈنگ کا اعلان نہیں کرتا۔ یہ عمومی معلومات ہیں، قانونی مشورہ نہیں؛ {link1} دیکھیں۔"
+  },
+  "about.p5.link1": {
+    "message": "کال ریکارڈنگ کا قانون"
+  },
+  "about.journey": {
+    "message": "اب تک کا سفر"
+  },
+  "about.p6": {
+    "message": "تاریخیں CallVault کی ریپوزٹریز کی ہسٹری، {link1} اور {link2} سے پڑھی گئی ہیں۔ جس بات کی تاریخ نہیں مل سکی، وہ چھوڑ دی گئی ہے۔"
+  },
+  "about.p6.link1": {
+    "message": "چینج لاگ"
+  },
+  "about.p6.link2": {
+    "message": "GitHub ریلیز ↗"
+  },
+  "about.built": {
+    "message": "CallVault کیسے بنا ہے"
+  },
+  "about.p7": {
+    "message": "آڈیو کہاں رہتی ہے اور اس تک کون پہنچ سکتا ہے، یہ {link1} پر ہے، اور بیک اپ جن حالتوں سے گزرتا ہے وہ {link2} پر ہیں۔"
+  },
+  "about.p7.link1": {
+    "message": "سیکیورٹی اور رازداری"
+  },
+  "about.p7.link2": {
+    "message": "ہم وقت سازی کی پائپ لائن"
+  },
+  "about.more": {
+    "message": "Ahsan اور Zaions کا مزید کام"
+  },
+  "about.contact": {
+    "message": "رابطہ"
+  },
+  "about.p8": {
+    "message": "خرابی بتانے یا فیچر مانگنے کے لیے {link1} استعمال کریں۔ رازداری کے سوال اور ڈیٹا کی درخواستیں {link2} میں درج پتے پر جاتی ہیں، اور ریکارڈنگ اور بیک اپ کے زیادہ تر مسئلوں کا جواب پہلے {link3} میں مل جاتا ہے۔"
+  },
+  "about.p8.link1": {
+    "message": "aoneahsan.com پر درخواست کا صفحہ ↗"
+  },
+  "about.p8.link2": {
+    "message": "پرائیویسی پالیسی ↗"
+  },
+  "about.p8.link3": {
+    "message": "مسائل کا حل"
+  },
+  "about.p9": {
+    "message": "آخری اپ ڈیٹ {date}"
+  },
+  "apps.apk.name": {
+    "message": "Android ایپ (دستخط شدہ APK)"
+  },
+  "apps.apk.title": {
+    "message": "آپ کے Android فون پر"
+  },
+  "apps.apk.text": {
+    "message": "آپ کی اپنی کالیں ریکارڈ کر کے فون پر رکھتا ہے۔ ریلیز صفحے سے دستخط شدہ APK (ابتدائی ریلیز)، Google Play سے نہیں۔"
+  },
+  "apps.apk.cta": {
+    "message": "APK ڈاؤن لوڈ کریں"
+  },
+  "apps.web.name": {
+    "message": "CallVault کی ویب سائٹ"
+  },
+  "apps.web.title": {
+    "message": "آپ کے براؤزر میں"
+  },
+  "apps.web.text": {
+    "message": "آپ کی ویب لائبریری: صرف وہ ریکارڈنگز جن کا بیک اپ آپ نے خود چنا، اور کچھ نہیں۔"
+  },
+  "apps.web.cta": {
+    "message": "ویب سائٹ کھولیں"
+  },
+  "apps.docs.name": {
+    "message": "دستاویزات"
+  },
+  "apps.docs.title": {
+    "message": "یہ دستاویزات"
+  },
+  "apps.docs.text": {
+    "message": "ریکارڈنگ، بیک اپ، رازداری، اور وہ جواب جو لوگ سب سے پہلے پوچھتے ہیں۔"
+  },
+  "apps.docs.cta": {
+    "message": "دستاویزات پڑھیں"
+  },
+  "apps.title": {
+    "message": "CallVault حاصل کریں"
+  },
+  "apps.description": {
+    "message": "ہر وہ جگہ جہاں CallVault جاری ہے: Android ایپ دستخط شدہ APK کی صورت میں جسے آپ خود انسٹال کریں، ویب سائٹ اپنی سائن ان والی ویب لائبریری کے ساتھ، اور یہ دستاویزات۔"
+  },
+  "apps.lead": {
+    "message": "اپنے Android فون پر ریکارڈ کریں، ویب لائبریری میں پیچھے مڑ کر دیکھیں، اور یہ دستاویزات ساتھ والے ٹیب میں کھلی رکھیں۔"
+  },
+  "apps.here": {
+    "message": "آپ یہیں ہیں"
+  },
+  "ecosystem.view.grid": {
+    "message": "کارڈز"
+  },
+  "ecosystem.view.list": {
+    "message": "فہرست"
+  },
+  "ecosystem.view.table": {
+    "message": "جدول"
+  },
+  "ecosystem.details": {
+    "message": "تفصیل"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "{name} کے بارے میں"
+  },
+  "ecosystem.column.product": {
+    "message": "پروڈکٹ"
+  },
+  "ecosystem.column.line": {
+    "message": "کہاں کام آتی ہے"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "کہاں چلتی ہے"
+  },
+  "ecosystem.column.links": {
+    "message": "لنکس"
+  },
+  "ecosystem.page.title": {
+    "message": "Zaions کی مزید پیشکشیں: Ahsan Mahmood کی ایپس"
+  },
+  "ecosystem.page.description": {
+    "message": "Ahsan Mahmood کی Zaions کے تحت بنائی {others} دوسری پروڈکٹس: Android ٹولز، ویب ایپس اور ڈویلپر پیکجز، ہر ایک اس مسئلے کے ساتھ جس سے وہ شروع ہوئی، اور ایک لنک۔"
+  },
+  "ecosystem.title": {
+    "message": "Zaions کی مزید پیشکشیں"
+  },
+  "ecosystem.page.lede": {
+    "message": "یہ دستاویزات CallVault کی ہیں، جو ان {count} پروڈکٹس میں سے ایک ہے جو Ahsan Mahmood بناتے اور Zaions کے تحت شائع کرتے ہیں۔ باقی {others} نیچے ہیں، ہر ایک اس مسئلے کے ساتھ جس سے وہ شروع ہوئی۔ یہ الگ ایپس ہیں اور ان کے اکاؤنٹ بھی الگ ہیں؛ ان میں سے کوئی آپ کی CallVault ریکارڈنگز نہیں پڑھ سکتی۔"
+  },
+  "ecosystem.views": {
+    "message": "پروڈکٹس کیسے دکھائیں"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "{ahsan} نے بنایا اور {zaions} نے شائع کیا۔ آخری اپ ڈیٹ {date}۔"
+  },
+  "feed.title": {
+    "message": "CallVault اپ ڈیٹس کی فیڈ"
+  },
+  "feed.description": {
+    "message": "CallVault کے تمام ریلیز نوٹس اور اعلانات، تازہ ترین پہلے، ساتھ RSS اور Atom فیڈز جنہیں فیڈ ریڈر فالو کر کے نئے ورژن کی خبر دے سکتا ہے۔"
+  },
+  "feed.heading": {
+    "message": "فیڈ"
+  },
+  "sitemap.updates": {
+    "message": "اپ ڈیٹس"
+  },
+  "sitemap.title": {
+    "message": "CallVault دستاویزات کا سائٹ میپ"
+  },
+  "sitemap.description": {
+    "message": "CallVault کی دستاویزات کا ہر صفحہ اور اپ ڈیٹ ایک فہرست میں: آغاز، صارف اور ایڈمن گائیڈز، اندرونی ساخت، ڈویلپرز، موازنے اور ریلیز۔"
+  },
+  "sitemap.heading": {
+    "message": "سائٹ میپ"
+  },
+  "sitemap.filter": {
+    "message": "صفحات چھانٹیں"
+  },
+  "sitemap.none": {
+    "message": "”{query}“ سے ملتا کوئی صفحہ نہیں۔"
+  },
+  "ecosystem.docs": {
+    "message": "اس کی دستاویزات پڑھیں"
+  },
+  "ecosystem.newTab": {
+    "message": "(نئے ٹیب میں کھلے گا)"
+  },
+  "ecosystem.checked": {
+    "message": "یہاں چلتا ہے: {runsOn}۔ {date} کو اس کے اپنے صفحات سے جانچا گیا۔"
+  },
+  "ecosystem.backToAll": {
+    "message": "Zaions کی تمام پروڈکٹس"
+  },
+  "ecosystem.nextProduct": {
+    "message": "اگلی: {name}"
+  },
+  "ecosystem.play": {
+    "message": "پروڈکٹس کو چلنے دیں"
+  },
+  "ecosystem.pause": {
+    "message": "پروڈکٹس کو چلنے سے روکیں"
+  },
+  "ecosystem.note": {
+    "message": "Ahsan Mahmood کی دوسری ایپس۔ ہر ایک الگ پروڈکٹ ہے اور اس کا اکاؤنٹ بھی الگ ہے؛ ان میں سے کوئی آپ کی CallVault ریکارڈنگز نہیں پڑھ سکتی۔"
+  },
+  "ecosystem.position": {
+    "message": "{total} میں سے {n}"
+  },
+  "ecosystem.previous": {
+    "message": "پچھلی پروڈکٹ"
+  },
+  "ecosystem.next": {
+    "message": "اگلی پروڈکٹ"
+  },
+  "ecosystem.all": {
+    "message": "Zaions کی تمام پروڈکٹس دیکھیں"
+  },
+  "ecosystem.visit": {
+    "message": "{name} دیکھیں"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "یہ صفحہ کریش ہو گیا۔"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "واپس اوپر جائیں"
+  },
+  "theme.blog.archive.title": {
+    "message": "محفوظ شدہ پوسٹس"
+  },
+  "theme.blog.archive.description": {
+    "message": "محفوظ شدہ پوسٹس"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "بلاگ فہرست کی نیویگیشن"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "نئے اندراجات"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "پرانے اندراجات"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "بلاگ پوسٹ کی نیویگیشن"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "نئی پوسٹ"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "پرانی پوسٹ"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "تمام ٹیگز دیکھیں"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "سسٹم موڈ"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "روشن موڈ"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "تاریک موڈ"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "تاریک اور روشن موڈ بدلیں (ابھی {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "بریڈ کرمبز"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "دستاویزات کے صفحات"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "پچھلا"
+  },
+  "theme.docs.paginator.next": {
+    "message": "اگلا"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "ایک صفحہ|{count} صفحات"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "”{tagName}“ ٹیگ والے {nDocsTagged}"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "ورژن: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "یہ {siteTitle} کے ورژن {versionLabel} کی غیر جاری شدہ دستاویزات ہیں۔"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "یہ {siteTitle} {versionLabel} کی دستاویزات ہیں، جن کی اب باقاعدہ دیکھ بھال نہیں ہوتی۔"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "تازہ ترین دستاویزات کے لیے {latestVersionLink} ({versionLabel}) دیکھیں۔"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "تازہ ترین ورژن"
+  },
+  "theme.common.editThisPage": {
+    "message": "اس صفحے میں ترمیم کریں"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date} کو"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " {user} کی طرف سے"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخری اپ ڈیٹ{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} کا براہِ راست لنک"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "ورژن"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحہ نہیں ملا"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "ٹیگز:"
+  },
+  "theme.admonition.caution": {
+    "message": "احتیاط"
+  },
+  "theme.admonition.danger": {
+    "message": "خطرہ"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات"
+  },
+  "theme.admonition.note": {
+    "message": "نوٹ"
+  },
+  "theme.admonition.tip": {
+    "message": "مشورہ"
+  },
+  "theme.admonition.warning": {
+    "message": "انتباہ"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "بند کریں"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "بلاگ کی حالیہ پوسٹس کی نیویگیشن"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "سائیڈ بار کا زمرہ ”{label}“ کھولیں"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "سائیڈ بار کا زمرہ ”{label}“ سمیٹیں"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(نئے ٹیب میں کھلے گا)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "مرکزی"
+  },
+  "theme.NotFound.p1": {
+    "message": "آپ کی مطلوبہ چیز ہمیں نہیں ملی۔"
+  },
+  "theme.NotFound.p2": {
+    "message": "براہ کرم اس سائٹ کے مالک سے رابطہ کریں جس کے لنک سے آپ یہاں پہنچے، اور انہیں بتائیں کہ ان کا لنک ٹوٹا ہوا ہے۔"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبانیں"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "اس صفحے پر"
+  },
+  "theme.blog.post.readMore": {
+    "message": "مزید پڑھیں"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} کے بارے میں مزید پڑھیں"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "ایک منٹ کا مطالعہ|{readingTime} منٹ کا مطالعہ"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "صفحۂ اول"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "کاپی کریں"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "کاپی ہو گیا"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "کوڈ کلپ بورڈ پر کاپی کریں"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "سطریں موڑنا آن یا بند کریں"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "سائیڈ بار سمیٹیں"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "سائیڈ بار سمیٹیں"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "دستاویزات کا سائیڈ بار"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "نیویگیشن بار بند کریں"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "→ واپس مرکزی مینو پر"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "نیویگیشن بار کھولیں یا بند کریں"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "ڈراپ ڈاؤن کھولیں"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "ڈراپ ڈاؤن سمیٹیں"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "سائیڈ بار کھولیں"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "سائیڈ بار کھولیں"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "کوئی نتیجہ نہیں"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "”{context}“ سے باہر کے تمام نتائج دیکھیں"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "”{context}“ کے اندر کے تمام نتائج دیکھیں"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "تمام نتائج دیکھیں"
+  },
+  "theme.SearchBar.label": {
+    "message": "تلاش"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "”{query}“ کے لیے تلاش کے نتائج"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "دستاویزات میں تلاش کریں"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "ہر جگہ"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 صفحہ ملا|{count} صفحات ملے"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "کوئی صفحہ نہیں ملا"
+  },
+  "theme.blog.post.plurals": {
+    "message": "ایک پوسٹ|{count} پوسٹس"
+  },
+  "theme.blog.tagTitle": {
+    "message": "”{tagName}“ ٹیگ والی {nPosts}"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "مصنفین"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "تمام مصنفین دیکھیں"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "اس مصنف نے ابھی کوئی پوسٹ نہیں لکھی۔"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "غیر فہرست شدہ صفحہ"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "یہ صفحہ فہرست میں شامل نہیں۔ سرچ انجن اسے انڈیکس نہیں کریں گے، اور صرف براہِ راست لنک رکھنے والے صارفین اس تک پہنچ سکتے ہیں۔"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "مسودہ صفحہ"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "یہ صفحہ مسودہ ہے۔ یہ صرف ڈیویلپمنٹ میں دکھائی دے گا اور پروڈکشن بلڈ میں شامل نہیں ہوگا۔"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 آئٹم|{count} آئٹمز"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "دوبارہ کوشش کریں"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "سیدھے مرکزی مواد پر جائیں"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ٹیگز"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "کھیل کی شام بیچ میں روکنی پڑے تو یہ جائیداد والا گیم رک جاتا ہے اور ہر کاغذ اپنی جگہ رہتا ہے۔"
+  },
+  "ecosystem.line.lifewell": {
+    "message": "اپنے لوگوں نے کیا بتایا اور انہیں کیا پسند ہے، یہ یاد رکھنا ہو تو ہر ایک کا اپنا صفحہ ہوتا ہے۔"
+  },
+  "ecosystem.line.native-update": {
+    "message": "جب Capacitor ایپ کی درستی اسٹور کی جانچ کا انتظار نہ کر سکے تو یہ نیا بنڈل اوور دی ایئر بھیجتا ہے۔"
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "جب کسی خیال کو بنانے والا چاہیے، وہ ایک ہی React کوڈ سے ویب ایپ، Android ایپ اور براؤزر ایکسٹینشن بناتے ہیں۔"
+  },
+  "ecosystem.line.labflow": {
+    "message": "جب تشخیصی لیبارٹری کاغذ اور اسپریڈ شیٹ پر چلتی ہو، یہ آرڈر، نمونے اور نتائج جاری ہونے تک سنبھالتا ہے۔"
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "جب ویب ویڈیو کو آہستہ کرنا، دہرانا یا وقت کے ساتھ نوٹ لگانا ہو، اور صفحہ نہ چھوڑنا ہو۔"
+  },
+  "ecosystem.line.ztools": {
+    "message": "جب کچھ جلدی فارمیٹ، تبدیل یا انکوڈ کرنا ہو، اور جاننا ہو کہ وہ براؤزر سے باہر جاتا ہے یا نہیں۔"
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "جب Windows کی ڈسک کیش اور اپ ڈیٹس کی باقیات سے بھر جائے، یہ ہٹانے سے پہلے ہر پاتھ کا نام بتاتا ہے۔"
+  },
+  "ecosystem.line.achat": {
+    "message": "جب چنے ہوئے لوگوں سے فون نمبر دیے بغیر بات کرنی ہو، یا اکاؤنٹ کے بغیر روم کھولنا ہو۔"
+  },
+  "ecosystem.line.clearhire": {
+    "message": "جب سی وی کو پرکھا جانا ہو، سابقہ آجر اسی سطر کے ساتھ کمپنی، عہدے اور تاریخوں کی تصدیق کر سکتا ہے۔"
+  },
+  "ecosystem.line.netcage": {
+    "message": "جب ایک Android ایپ کو آف لائن رہنا ہو، NetCage اس کا Wi-Fi، موبائل ڈیٹا یا دونوں روکتا ہے، چاہیں تو مقررہ وقت پر۔"
+  },
+  "ecosystem.line.habitforge": {
+    "message": "جب دنوں کی گنتی کافی نہ ہو، آپ کی حاضریاں ایک رسی بنتی ہیں جو وہاں ادھڑتی ہے جہاں آپ رکے۔"
+  },
+  "ecosystem.line.empora": {
+    "message": "جب WooCommerce کی دکان کو کئی اضافی سہولتیں چاہییں، ایک ہی WordPress پلگ اِن میں سب ہیں، اور آپ کام کی آن کرتے ہیں۔"
+  },
+  "ecosystem.line.trizlink": {
+    "message": "جب لنک کو خود بدلے بغیر کہیں اور لے جانا ہو، ساتھ میں QR کوڈ اور بائیو پیج بھی۔"
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "جب حمل کے ہفتوں کا ریکارڈ چاہیے، یہ بلڈ پریشر، علامات، بچے کی حرکت اور معائنے لکھتا ہے۔"
+  },
+  "ecosystem.line.tilawah": {
+    "message": "جب قرآن کی تلاوت سیکھنی ہو، تجوید اور تفسیر کے ریکارڈ شدہ اسباق براہِ راست انفرادی نشستوں کے ساتھ ملتے ہیں۔"
+  },
+  "ecosystem.line.macleanup": {
+    "message": "جب Mac کو صفائی چاہیے، 28 نمبر والے حصے آپ کو چلانے سے پہلے دیکھنے دیتے ہیں۔"
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "جب Linux کی ڈسک کیش سے بھر جائے، یہ ہر پاتھ دکھاتا ہے اور کچھ حذف کرنے سے پہلے آزمائشی رن کرتا ہے۔"
+  },
+  "ecosystem.line.waylock": {
+    "message": "جب دن میں کئی اسٹاپ ہوں، یہ انہیں ترتیب دیتا ہے اور راستہ Google Maps میں کھولتا ہے۔ اندرونی آزمائش میں ہے، ابھی سب کے لیے انسٹال نہیں۔"
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "جب Capacitor ایپ کو ویب، Android اور iOS پر ایک ہی کال سے Google سائن اِن چاہیے، Firebase کے بغیر۔"
+  },
+  "ecosystem.line.eatthis": {
+    "message": "جب غذائی جز معلوم ہو مگر کھانا نہیں، یہ غذائی جز، آپ کی طبیعت یا دن کے وقت سے تلاش کرتا ہے۔"
+  },
+  "ecosystem.line.slackvault": {
+    "message": "جب Slack کے پیغام کو اس پلان سے زیادہ دیر رہنا ہو جس پر بھیجا گیا تھا، اس کی کاپی آپ کی ٹیم کے Firebase میں رہتی ہے۔"
+  },
+  "ecosystem.line.smsapp": {
+    "message": "جب ایک پیغام کئی پاکستانی نمبروں تک پہنچانا ہو، یہ آپ کے اپنے Android فون اور SIM سے بھیجتا ہے، اور آپ کے شروع کرنے تک کچھ نہیں جاتا۔"
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "جب ایپ کئی جگہ ڈیٹا رکھتی ہو، ایک ہی API میں localStorage، IndexedDB، کوکیز اور نیٹو اسٹوریج سب آ جاتے ہیں۔"
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "ویب اور Android"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "npm، pub.dev اور ویب"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "براؤزر ایکسٹینشن"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "ویب، Android اور Chrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "ویب"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "Android، آزمائش میں"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "ویب اور براؤزر"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "Android اور ویب"
+  }
+}

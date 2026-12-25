@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "अगला"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "शुरुआत"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "शुरुआत"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "CallVault को उसके साइन किए हुए APK से इंस्टॉल करें, कैप्चर सेटअप में मांगी गई अनुमतियां दें, और पहली कॉल से पहले कॉल रिकॉर्डिंग के कानून वाली सूचना पढ़ें।"
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "यूज़र गाइड"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "यूज़र गाइड: रिकॉर्डिंग, बैकअप और बाकी सब"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "फ़ोन पर और वेब ऐप में CallVault से जो कुछ किया जा सकता है: रिकॉर्ड करना, चलाना, खोज और पसंदीदा, निजी बैकअप, प्लान, प्रोफ़ाइल और मिटाना।"
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "एडमिन गाइड"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "एडमिन गाइड: डैशबोर्ड, भूमिकाएं और यूज़र"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "एडमिन के तौर पर CallVault कैसे चलाएं: वेब एडमिन डैशबोर्ड, भूमिकाएं कैसे दी जाती हैं, प्लान और रिलीज़, और यूज़र और उनके डेटा का प्रबंधन।"
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "आर्किटेक्चर"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "CallVault कैसे बना है"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "CallVault कैसे बना है: हर ट्रैक का बैकअप लेने वाली सिंक पाइपलाइन, फ़ोन का अपना डेटाबेस, सुरक्षा और निजता की सीमाएं, और वेब और नेटिव का बंटवारा।"
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "डेवलपर"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "CallVault पर आना"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "व्हाइट-लेबल और लाइसेंस"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "संदर्भ और सवाल-जवाब"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "संदर्भ और सवाल-जवाब"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "छूटी हुई रिकॉर्डिंग, दूसरे पक्ष की धीमी आवाज़, बैकअप और साइन इन की समस्याओं का हल, साथ में उन सवालों के सीधे जवाब जो लोग CallVault के बारे में सबसे ज़्यादा पूछते हैं।"
+  }
+}

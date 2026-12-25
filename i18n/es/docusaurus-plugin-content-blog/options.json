@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "Novedades de CallVault"
+  },
+  "description": {
+    "message": "Notas de versión y anuncios de CallVault, lo más reciente primero: qué cambió en la app para Android, la biblioteca web y la documentación, y el día en que salió cada cosa."
+  },
+  "sidebar.title": {
+    "message": "Novedades recientes"
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "Начало работы. В первый день появляются приложение на Flutter, серверная часть и первый нативный модуль записи, который записывает через микрофон и импортирует файлы из папки другого приложения."
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "Запись звонков"
+  },
+  "about.journey.2026-06-23": {
+    "message": "Роли, которые проверяет сервер, серверные функции с журналом аудита и первая веб-панель администратора."
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "Роли и доступ"
+  },
+  "about.journey.2026-07-22": {
+    "message": "Версия 1.2.0, и эта документация выходит в сеть."
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "Журнал изменений"
+  },
+  "about.journey.2026-09-17": {
+    "message": "Запускается серверная часть с копиями в виде личных файлов и тарифами Free, Pro и Family."
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "Тарифы и Family"
+  },
+  "about.journey.2026-09-23": {
+    "message": "На странице релизов появляется первый подписанный APK: v1.3.0, предварительный релиз для проверки на устройствах, с файлом SHA256SUMS."
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "Установка CallVault"
+  },
+  "about.journey.2026-09-26": {
+    "message": "В v1.4.0 появляется монограмма CallVault, буква C, внутри которой V, с коралловой точкой записи; этот предварительный релиз заменяет 1.3.0."
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "Журнал изменений"
+  },
+  "about.journey.2026-10-29": {
+    "message": "Платные тарифы по запросу: администратор подтверждает оплату, и каждая выдача тарифа попадает в журнал аудита."
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "Тарифы и релизы"
+  },
+  "about.journey.2026-11-07": {
+    "message": "Открываются руководства по переходу, по одному для каждого из 11 других приложений для записи."
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "Переход с другого приложения"
+  },
+  "about.journey.2026-11-13": {
+    "message": "Компании могут получить лицензию на CallVault под собственным именем."
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "White-label"
+  },
+  "about.journey.2026-11-22": {
+    "message": "Запускается открытая платформа: API только для чтения, подключение ИИ-ассистентов, вебхуки и двухэтапный вход."
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "CallVault для разработчиков"
+  },
+  "about.journey.2026-12-18": {
+    "message": "Главная страница документации написана заново: на ней есть раздел «Начните здесь», популярные руководства и другие продукты Zaions."
+  },
+  "about.built.1": {
+    "message": "Одна кодовая база, нативная запись"
+  },
+  "about.built.1.body": {
+    "message": "Из одной кодовой базы на Flutter собираются приложение для Android и веб-библиотека. Сама запись написана на нативном Kotlin, потому что там Android открывает доступ к состоянию звонка и микрофону."
+  },
+  "about.built.2": {
+    "message": "Главный источник — телефон"
+  },
+  "about.built.2.body": {
+    "message": "Все записи хранит база данных SQLite на телефоне, поэтому библиотека работает без сети, а копия на телефоне не удаляется, пока запись не синхронизирована и её контрольная сумма не проверена."
+  },
+  "about.built.3": {
+    "message": "Личные файлы, строки только для владельца"
+  },
+  "about.built.3.body": {
+    "message": "Скопированное аудио хранится в виде личных файлов, доступных только через серверные функции после входа. Каждая запись принадлежит аккаунту, в котором она сделана."
+  },
+  "about.built.4": {
+    "message": "Документация, которая говорит об ограничениях"
+  },
+  "about.built.4.body": {
+    "message": "На этих страницах сказано, где запись зависит от телефона, что сквозного шифрования нет и что администратор может получить доступ к скопированному аудио."
+  },
+  "about.built.5": {
+    "message": "Без сторонней рекламы"
+  },
+  "about.built.5.body": {
+    "message": "Сервисы аналитики считают экраны и функции и никогда не получают записи, заметки, номера или имена."
+  },
+  "about.built.6": {
+    "message": "Выпускается вне Google Play"
+  },
+  "about.built.6.body": {
+    "message": "Подписанный APK с файлом SHA256SUMS и программа обновления, которая проверяет сертификат подписи, прежде чем Android что-либо установит."
+  },
+  "about.more.1": {
+    "message": "Другие продукты Zaions"
+  },
+  "about.more.1.line": {
+    "message": "что ещё он создаёт, по одной строке о каждом."
+  },
+  "about.more.2": {
+    "message": "Его проекты на aoneahsan.com"
+  },
+  "about.more.2.line": {
+    "message": "у каждого продукта своя страница."
+  },
+  "about.more.3": {
+    "message": "Страница проекта CallVault"
+  },
+  "about.more.3.line": {
+    "message": "CallVault в его портфолио."
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "где выходят его продукты."
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "в том числе исходный код этого сайта и релизы APK."
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "его профиль."
+  },
+  "about.title": {
+    "message": "О разработчике CallVault: Ahsan Mahmood"
+  },
+  "about.description": {
+    "message": "Кто пишет CallVault и эту документацию: Ahsan Mahmood из Zaions. Зачем он создал приложение, вехи с июня 2026 года со ссылками на страницы и как всё устроено."
+  },
+  "docs.name": {
+    "message": "Документация CallVault"
+  },
+  "about.kicker": {
+    "message": "О разработчике"
+  },
+  "about.heading": {
+    "message": "Создатель: Ahsan Mahmood"
+  },
+  "about.p1": {
+    "message": "CallVault и эту документацию пишет Ahsan Mahmood (aoneahsan), который издаёт свои продукты под именем Zaions. Он создал CallVault, чтобы люди могли хранить собственные телефонные звонки на телефоне, который честно говорит, что он может услышать."
+  },
+  "about.p2": {
+    "message": "Если вы решаете, можно ли доверить приложению свои звонки, на этой странице сказано, кто его сделал, зачем и что в какой день изменилось."
+  },
+  "about.visit": {
+    "message": "Открыть портфолио Ahsan"
+  },
+  "about.zaions": {
+    "message": "Zaions, где выходят его продукты"
+  },
+  "about.vision": {
+    "message": "Зачем появился CallVault"
+  },
+  "about.p3": {
+    "message": "Люди записывают телефонные звонки по своим причинам. Кому-то запись нужна для безопасности. Кто-то просто хочет сохранить разговор, как сохраняют чудесный звонок с папой. Ahsan хотел одно приложение, которое подойдёт для любой из этих причин, и выразил цель одной фразой: «цель — дать людям работающий продукт»."
+  },
+  "about.p4": {
+    "message": "Поэтому в документации так подробно сказано, что ваш телефон может услышать, а что нет, поэтому раздел {link1} заканчивается одним пробным звонком и поэтому записи остаются на телефоне, пока вы не включите {link2}."
+  },
+  "about.p4.link1": {
+    "message": "«Начало работы»"
+  },
+  "about.p4.link2": {
+    "message": "личную копию в облаке"
+  },
+  "about.p5": {
+    "message": "Кого записывать и чьё согласие нужно, решает тот, кто записывает, по закону там, где он находится. CallVault не объявляет о записи собеседнику. Это общая информация, а не юридическая консультация; подробнее на странице {link1}."
+  },
+  "about.p5.link1": {
+    "message": "«Закон о записи звонков»"
+  },
+  "about.journey": {
+    "message": "Путь до сегодняшнего дня"
+  },
+  "about.p6": {
+    "message": "Даты взяты из истории репозиториев CallVault, из {link1} и со страницы {link2}. Всё, что не удалось датировать, пропущено."
+  },
+  "about.p6.link1": {
+    "message": "журнала изменений"
+  },
+  "about.p6.link2": {
+    "message": "релизов на GitHub ↗"
+  },
+  "about.built": {
+    "message": "Как устроен CallVault"
+  },
+  "about.p7": {
+    "message": "Где хранится аудио и кто может получить к нему доступ, сказано на странице {link1}, а состояния, через которые проходит копия, описаны на странице {link2}."
+  },
+  "about.p7.link1": {
+    "message": "«Безопасность и конфиденциальность»"
+  },
+  "about.p7.link2": {
+    "message": "«Путь синхронизации»"
+  },
+  "about.more": {
+    "message": "Другие продукты Ahsan и Zaions"
+  },
+  "about.contact": {
+    "message": "Контакты"
+  },
+  "about.p8": {
+    "message": "Чтобы сообщить об ошибке или попросить новую функцию, откройте {link1}. Вопросы о конфиденциальности и запросы о данных отправляйте по адресу, который указан здесь: {link2}. На большинство вопросов о записи и копировании сначала ответит {link3}."
+  },
+  "about.p8.link1": {
+    "message": "страницу запросов на aoneahsan.com ↗"
+  },
+  "about.p8.link2": {
+    "message": "Политика конфиденциальности ↗"
+  },
+  "about.p8.link3": {
+    "message": "страница «Решение проблем»"
+  },
+  "about.p9": {
+    "message": "Последнее обновление: {date}"
+  },
+  "apps.apk.name": {
+    "message": "Приложение для Android (подписанный APK)"
+  },
+  "apps.apk.title": {
+    "message": "На вашем телефоне Android"
+  },
+  "apps.apk.text": {
+    "message": "Записывает ваши собственные звонки и хранит их на телефоне. Подписанный APK со страницы релизов (ранний выпуск), не из Google Play."
+  },
+  "apps.apk.cta": {
+    "message": "Скачать APK"
+  },
+  "apps.web.name": {
+    "message": "Сайт CallVault"
+  },
+  "apps.web.title": {
+    "message": "В вашем браузере"
+  },
+  "apps.web.text": {
+    "message": "Ваша веб-библиотека: только те записи, копии которых вы решили сохранить, и ничего больше."
+  },
+  "apps.web.cta": {
+    "message": "Открыть сайт"
+  },
+  "apps.docs.name": {
+    "message": "Документация"
+  },
+  "apps.docs.title": {
+    "message": "Эта документация"
+  },
+  "apps.docs.text": {
+    "message": "Запись, копирование, конфиденциальность и ответы на вопросы, которые задают первыми."
+  },
+  "apps.docs.cta": {
+    "message": "Читать документацию"
+  },
+  "apps.title": {
+    "message": "Установить CallVault"
+  },
+  "apps.description": {
+    "message": "Всё, где выпускается CallVault: приложение для Android как подписанный APK, который вы устанавливаете сами, сайт с веб-библиотекой после входа и эта документация."
+  },
+  "apps.lead": {
+    "message": "Записывайте на телефоне Android, слушайте в веб-библиотеке и держите эту документацию в соседней вкладке."
+  },
+  "apps.here": {
+    "message": "Вы её сейчас читаете"
+  },
+  "ecosystem.view.grid": {
+    "message": "Карточки"
+  },
+  "ecosystem.view.list": {
+    "message": "Список"
+  },
+  "ecosystem.view.table": {
+    "message": "Таблица"
+  },
+  "ecosystem.details": {
+    "message": "Подробнее"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "о продукте {name}"
+  },
+  "ecosystem.column.product": {
+    "message": "Продукт"
+  },
+  "ecosystem.column.line": {
+    "message": "Где помогает"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "Где работает"
+  },
+  "ecosystem.column.links": {
+    "message": "Ссылки"
+  },
+  "ecosystem.page.title": {
+    "message": "Другие продукты Zaions от Ahsan Mahmood"
+  },
+  "ecosystem.page.description": {
+    "message": "Другие продукты, которые Ahsan Mahmood создаёт под именем Zaions (всего {others}): инструменты для Android, веб-приложения и пакеты для разработчиков. О каждом сказано, какую задачу он решает, и дана ссылка."
+  },
+  "ecosystem.title": {
+    "message": "Другие продукты Zaions"
+  },
+  "ecosystem.page.lede": {
+    "message": "Эта документация посвящена CallVault. Всего продуктов, которые Ahsan Mahmood создаёт и издаёт под именем Zaions, {count}. Ниже показаны остальные ({others}), и о каждом сказано, с какой задачи он начинался. Это отдельные приложения со своими аккаунтами; ни одно из них не может читать ваши записи CallVault."
+  },
+  "ecosystem.views": {
+    "message": "Как показать продукты"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "Создатель: {ahsan}, издатель: {zaions}. Последнее обновление: {date}"
+  },
+  "feed.title": {
+    "message": "Лента обновлений CallVault"
+  },
+  "feed.description": {
+    "message": "Все примечания к выпускам и объявления CallVault, сначала новые, с лентами RSS и Atom, по которым ваш ридер сообщит о выходе новой версии."
+  },
+  "feed.heading": {
+    "message": "Лента"
+  },
+  "sitemap.updates": {
+    "message": "Обновления"
+  },
+  "sitemap.title": {
+    "message": "Карта сайта документации CallVault"
+  },
+  "sitemap.description": {
+    "message": "Все страницы документации и обновления CallVault одним списком: начало работы, руководства для пользователей и администраторов, архитектура, разработчикам, сравнения и релизы."
+  },
+  "sitemap.heading": {
+    "message": "Карта сайта"
+  },
+  "sitemap.filter": {
+    "message": "Фильтр страниц"
+  },
+  "sitemap.none": {
+    "message": "Нет страниц по запросу «{query}»."
+  },
+  "ecosystem.docs": {
+    "message": "Читать документацию"
+  },
+  "ecosystem.newTab": {
+    "message": "(откроется в новой вкладке)"
+  },
+  "ecosystem.checked": {
+    "message": "Где работает: {runsOn}. Сверено с его собственными страницами: {date}"
+  },
+  "ecosystem.backToAll": {
+    "message": "Все продукты Zaions"
+  },
+  "ecosystem.nextProduct": {
+    "message": "Далее: {name}"
+  },
+  "ecosystem.play": {
+    "message": "Включить прокрутку продуктов"
+  },
+  "ecosystem.pause": {
+    "message": "Остановить прокрутку продуктов"
+  },
+  "ecosystem.note": {
+    "message": "Другие приложения Ahsan Mahmood. Каждое из них — отдельный продукт со своим аккаунтом; ни одно не может читать ваши записи CallVault."
+  },
+  "ecosystem.position": {
+    "message": "{n} из {total}"
+  },
+  "ecosystem.previous": {
+    "message": "Предыдущий продукт"
+  },
+  "ecosystem.next": {
+    "message": "Следующий продукт"
+  },
+  "ecosystem.all": {
+    "message": "Посмотреть все продукты Zaions"
+  },
+  "ecosystem.visit": {
+    "message": "Открыть {name}"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "На этой странице произошёл сбой."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Прокрутить к началу"
+  },
+  "theme.blog.archive.title": {
+    "message": "Архив"
+  },
+  "theme.blog.archive.description": {
+    "message": "Архив"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Навигация по списку записей блога"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Более новые"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Более старые"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Навигация по записям блога"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Следующая публикация"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Предыдущая публикация"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Все теги"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "как в системе"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "светлая тема"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "тёмная тема"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Переключить тёмную и светлую тему (сейчас: {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Навигационная цепочка"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Страницы документации"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Назад"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Далее"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} страница с тегом|{count} страницы с тегом|{count} страниц с тегом|{count} страницы с тегом"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} «{tagName}»"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Версия: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Это документация {siteTitle} для ещё не вышедшей версии {versionLabel}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Это документация {siteTitle} для версии {versionLabel}, которая больше не поддерживается."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Актуальная документация: {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "последняя версия"
+  },
+  "theme.common.editThisPage": {
+    "message": "Изменить эту страницу"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " ({user})"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Последнее обновление:{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Прямая ссылка на раздел «{heading}»"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Версии"
+  },
+  "theme.NotFound.title": {
+    "message": "Страница не найдена"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Теги:"
+  },
+  "theme.admonition.caution": {
+    "message": "осторожно"
+  },
+  "theme.admonition.danger": {
+    "message": "опасно"
+  },
+  "theme.admonition.info": {
+    "message": "информация"
+  },
+  "theme.admonition.note": {
+    "message": "примечание"
+  },
+  "theme.admonition.tip": {
+    "message": "совет"
+  },
+  "theme.admonition.warning": {
+    "message": "внимание"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Закрыть"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Навигация по недавним публикациям"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Развернуть раздел «{label}» в боковом меню"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Свернуть раздел «{label}» в боковом меню"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(откроется в новой вкладке)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Основное меню"
+  },
+  "theme.NotFound.p1": {
+    "message": "Мы не нашли то, что вы искали."
+  },
+  "theme.NotFound.p2": {
+    "message": "Пожалуйста, свяжитесь с владельцем сайта, с которого вы перешли, и сообщите ему, что ссылка не работает."
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Языки"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "На этой странице"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Читать дальше"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Читать дальше: {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "{readingTime} минута чтения|{readingTime} минуты чтения|{readingTime} минут чтения|{readingTime} минуты чтения"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Главная страница"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Копировать"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Скопировано"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Скопировать код в буфер обмена"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Включить или выключить перенос строк"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Свернуть боковое меню"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Свернуть боковое меню"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Боковое меню документации"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Закрыть меню навигации"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Назад в главное меню"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Открыть или закрыть меню навигации"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Развернуть список"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Свернуть список"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Развернуть боковое меню"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Развернуть боковое меню"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Ничего не найдено"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Все результаты вне раздела «{context}»"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Все результаты в разделе «{context}»"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Все результаты"
+  },
+  "theme.SearchBar.label": {
+    "message": "Поиск"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Результаты поиска по запросу «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Поиск по документации"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Везде"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Найдена {count} страница|Найдено {count} страницы|Найдено {count} страниц|Найдено {count} страницы"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Страниц не найдено"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} публикация|{count} публикации|{count} публикаций|{count} публикации"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} с тегом «{tagName}»"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} — {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Авторы"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Все авторы"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "У этого автора пока нет публикаций."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Страница не в списке"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Этой страницы нет в списках. Поисковые системы её не индексируют, а открыть её можно только по прямой ссылке."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Черновик"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Эта страница — черновик. Она видна только при разработке и не войдёт в опубликованную сборку."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} страница|{count} страницы|{count} страниц|{count} страницы"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Попробовать снова"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Перейти к основному содержимому"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Теги"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "Когда игровой вечер приходится прервать на середине, игра в недвижимость встаёт на паузу и хранит каждый документ на месте."
+  },
+  "ecosystem.line.lifewell": {
+    "message": "Когда хочется помнить, что вам рассказали близкие и что они любят, у каждого человека есть своя страница."
+  },
+  "ecosystem.line.native-update": {
+    "message": "Когда исправление в приложении на Capacitor не может ждать проверки магазина, новая сборка уходит по воздуху."
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "Когда идее нужен разработчик, он делает из одного кода на React веб-приложение, приложение для Android и расширение для браузера."
+  },
+  "ecosystem.line.labflow": {
+    "message": "Когда лаборатория работает на бумаге и в таблицах, система ведёт заказы, образцы и результаты до выдачи."
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "Когда видео в браузере нужно замедлить, зациклить или снабдить заметкой с отметкой времени, не уходя со страницы."
+  },
+  "ecosystem.line.ztools": {
+    "message": "Когда нужно быстро отформатировать, преобразовать или закодировать что-то и знать, покидает ли это браузер."
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "Когда диск Windows забит кешем и остатками обновлений, программа называет каждый путь, прежде чем его удалить."
+  },
+  "ecosystem.line.achat": {
+    "message": "Когда хочется общаться с выбранными людьми, не раздавая номер телефона, или открыть комнату без аккаунта."
+  },
+  "ecosystem.line.clearhire": {
+    "message": "Когда резюме должно выдержать проверку, прежний работодатель может подтвердить компанию, должность и даты рядом со строкой."
+  },
+  "ecosystem.line.netcage": {
+    "message": "Когда одно приложение на Android должно оставаться без сети, NetCage закрывает ему Wi-Fi, мобильные данные или всё сразу, при желании по расписанию."
+  },
+  "ecosystem.line.habitforge": {
+    "message": "Когда счётчика дней мало, отметки сплетаются в верёвку, которая лохматится там, где вы остановились."
+  },
+  "ecosystem.line.empora": {
+    "message": "Когда магазину на WooCommerce нужно несколько дополнений, их собирает один плагин WordPress, а вы включаете нужные."
+  },
+  "ecosystem.line.trizlink": {
+    "message": "Когда ссылка должна вести в другое место, но сама не меняться, рядом есть QR-код и страница со ссылками."
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "Когда неделям беременности нужен дневник, приложение записывает давление, симптомы, шевеления и визиты."
+  },
+  "ecosystem.line.tilawah": {
+    "message": "Когда учишься читать Коран, записанные уроки таджвида и тафсира стоят рядом с живыми занятиями один на один."
+  },
+  "ecosystem.line.macleanup": {
+    "message": "Когда Mac пора почистить, 28 пронумерованных разделов дают посмотреть, прежде чем запускать."
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "Когда диск Linux забит кешем, программа показывает каждый путь и делает пробный запуск, прежде чем что-то удалить."
+  },
+  "ecosystem.line.waylock": {
+    "message": "Когда в дне много остановок, приложение ставит их по порядку и открывает маршрут в Google Maps. Идёт внутреннее тестирование, для всех установки пока нет."
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "Когда приложению на Capacitor нужен вход через Google в вебе, на Android и iOS одним вызовом, без Firebase."
+  },
+  "ecosystem.line.eatthis": {
+    "message": "Когда известно, какого вещества не хватает, но не в какой оно еде, поиск идёт по веществу, самочувствию или времени суток."
+  },
+  "ecosystem.line.slackvault": {
+    "message": "Когда сообщение в Slack должно пережить тариф, на котором его отправили, копия ждёт в Firebase вашей команды."
+  },
+  "ecosystem.line.smsapp": {
+    "message": "Когда одно сообщение должно дойти до многих пакистанских номеров, оно уходит с вашего телефона Android и вашей SIM-карты, и только после вашей команды."
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "Когда приложение хранит данные в нескольких местах, один API охватывает localStorage, IndexedDB, cookie и нативное хранилище."
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "Веб и Android"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "npm, pub.dev и веб"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "Aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "Расширение для браузера"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "Веб, Android и Chrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "Веб"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "Android, в тестировании"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "Веб и браузер"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "Android и веб"
+  }
+}

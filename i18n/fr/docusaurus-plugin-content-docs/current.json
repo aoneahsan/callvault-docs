@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "Suivante"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "Premiers pas"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "Premiers pas"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "Installez CallVault depuis son APK signé, accordez les autorisations que demande Configuration de la capture et lisez la mise en garde sur la loi avant votre premier appel."
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "Guide de l’utilisateur"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "Guide de l’utilisateur : enregistrement, sauvegarde et plus"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "Tout ce que vous pouvez faire avec CallVault sur le téléphone et dans l’appli web : enregistrement, écoute, recherche et favoris, sauvegarde privée, formules, profil et suppression."
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "Guide de l’administrateur"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "Guide de l’administrateur : tableau de bord, rôles et utilisateurs"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "Comment administrer CallVault : le tableau de bord web d’administration, l’attribution des rôles, les formules et les versions, et la gestion des utilisateurs et de leurs données."
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "Architecture"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "Comment CallVault est construit"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "Comment CallVault est construit : la chaîne de synchronisation qui sauvegarde chaque piste, la base de données du téléphone, les limites de sécurité et de confidentialité, et le partage entre web et natif."
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "Développeurs"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "Passer à CallVault"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "Marque blanche et licences"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "Référence et FAQ"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "Référence et FAQ"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "Dépannage pour les appels non enregistrés, un correspondant à peine audible, les sauvegardes et la connexion, et des réponses franches aux questions les plus posées sur CallVault."
+  }
+}

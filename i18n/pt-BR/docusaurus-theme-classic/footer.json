@@ -1,0 +1,77 @@
+{
+  "link.title.Get CallVault": {
+    "message": "Obter o CallVault"
+  },
+  "link.title.Docs": {
+    "message": "Documentação"
+  },
+  "link.title.CallVault": {
+    "message": "CallVault"
+  },
+  "link.title.More": {
+    "message": "Mais"
+  },
+  "link.item.label.Android app (signed APK)": {
+    "message": "App Android (APK assinado)"
+  },
+  "link.item.label.CallVault website": {
+    "message": "Site do CallVault"
+  },
+  "link.item.label.All apps": {
+    "message": "Todos os apps"
+  },
+  "link.item.label.Getting started": {
+    "message": "Primeiros passos"
+  },
+  "link.item.label.User guide": {
+    "message": "Guia do usuário"
+  },
+  "link.item.label.Architecture": {
+    "message": "Arquitetura"
+  },
+  "link.item.label.Developers": {
+    "message": "Desenvolvedores"
+  },
+  "link.item.label.FAQ": {
+    "message": "Perguntas frequentes"
+  },
+  "link.item.label.Pricing": {
+    "message": "Preços"
+  },
+  "link.item.label.Download the APK": {
+    "message": "Baixar o APK"
+  },
+  "link.item.label.Privacy policy": {
+    "message": "Política de Privacidade"
+  },
+  "link.item.label.Terms": {
+    "message": "Termos"
+  },
+  "link.item.label.Data deletion": {
+    "message": "Exclusão de dados"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Updates": {
+    "message": "Novidades"
+  },
+  "link.item.label.Feed": {
+    "message": "Feed"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Mapa do site"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Mais da Zaions"
+  },
+  "link.item.label.About the developer": {
+    "message": "Sobre o desenvolvedor"
+  },
+  "link.item.label.The CallVault project page": {
+    "message": "A página do projeto CallVault"
+  },
+  "copyright": {
+    "message": "CallVault — desenvolvido com amor pela equipe da Zaions · © 2026 CallVault"
+  }
+}

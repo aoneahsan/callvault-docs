@@ -1,0 +1,77 @@
+{
+  "link.title.Get CallVault": {
+    "message": "CallVault حاصل کریں"
+  },
+  "link.title.Docs": {
+    "message": "دستاویزات"
+  },
+  "link.title.CallVault": {
+    "message": "CallVault"
+  },
+  "link.title.More": {
+    "message": "مزید"
+  },
+  "link.item.label.Android app (signed APK)": {
+    "message": "Android ایپ (دستخط شدہ APK)"
+  },
+  "link.item.label.CallVault website": {
+    "message": "CallVault کی ویب سائٹ"
+  },
+  "link.item.label.All apps": {
+    "message": "تمام ایپس"
+  },
+  "link.item.label.Getting started": {
+    "message": "آغاز"
+  },
+  "link.item.label.User guide": {
+    "message": "صارف گائیڈ"
+  },
+  "link.item.label.Architecture": {
+    "message": "اندرونی ساخت"
+  },
+  "link.item.label.Developers": {
+    "message": "ڈویلپرز"
+  },
+  "link.item.label.FAQ": {
+    "message": "سوال و جواب"
+  },
+  "link.item.label.Pricing": {
+    "message": "قیمتیں"
+  },
+  "link.item.label.Download the APK": {
+    "message": "APK ڈاؤن لوڈ کریں"
+  },
+  "link.item.label.Privacy policy": {
+    "message": "پرائیویسی پالیسی"
+  },
+  "link.item.label.Terms": {
+    "message": "سروس کی شرائط"
+  },
+  "link.item.label.Data deletion": {
+    "message": "ڈیٹا حذف کرنا"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Updates": {
+    "message": "اپ ڈیٹس"
+  },
+  "link.item.label.Feed": {
+    "message": "فیڈ"
+  },
+  "link.item.label.Sitemap": {
+    "message": "سائٹ میپ"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions کی مزید پیشکشیں"
+  },
+  "link.item.label.About the developer": {
+    "message": "ڈویلپر کے بارے میں"
+  },
+  "link.item.label.The CallVault project page": {
+    "message": "CallVault کا پروجیکٹ صفحہ"
+  },
+  "copyright": {
+    "message": "CallVault — Zaions ٹیم نے محبت سے بنایا · ⁨© 2026 CallVault⁩"
+  }
+}

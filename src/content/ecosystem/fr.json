@@ -1,0 +1,458 @@
+{
+  "rentparty": {
+    "title": "Rent Party : à savoir avant le premier tour",
+    "description": "Préparer une partie de Rent Party : qui joue sur un seul téléphone, comment un ami éloigné vous rejoint, ce que le jeu calcule, comment s’arrêter et reprendre.",
+    "intro": "À lire avant d’appeler tout le monde à table. Une partie de Rent Party se prépare plus vite qu’un enregistreur d’appels.",
+    "sections": [
+      [
+        "Que prépare-t-on d’abord ?",
+        "Les places. Faites passer un téléphone, ou donnez quelques places à des personnages CPU. Pour commencer dans un navigateur, aucun compte n’est nécessaire."
+      ],
+      [
+        "Qui tient les comptes ?",
+        "Le jeu. Il mène les enchères et calcule loyers, constructions et hypothèques."
+      ],
+      [
+        "Et si la soirée est trop courte ?",
+        "Mettez en pause. Titres de propriété et argent sont là où vous les avez laissés quand vous rouvrez le jeu, même des jours plus tard."
+      ]
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell : par où commencer, et quoi laisser de côté",
+    "description": "Une entrée rapide dans LifeWell : la page d’une personne d’abord, l’arbre généalogique ensuite, la santé laissée de côté, et l’export de ce que vous gardez.",
+    "intro": "LifeWell a plus de pièces qu’il ne vous en faut le premier jour. Ouvrez-en une et oubliez les autres.",
+    "sections": [
+      [
+        "Quelle page créer en premier ?",
+        "Celle de quelqu’un à qui vous avez parlé cette semaine. Notez ce que cette personne a dit, et ajoutez une photo si vous en avez une."
+      ],
+      [
+        "Faut-il remplir des données de santé ?",
+        "Non. Santé, moral et étapes de la vie restent à l’écart tant que vous n’en voulez pas."
+      ],
+      [
+        "Peut-on repartir avec ses notes ?",
+        "Oui. Il y a un export, et le même compte s’ouvre sur le web et sur Android."
+      ]
+    ]
+  },
+  "native-update": {
+    "title": "Native Update : dans quel ordre le mettre en place",
+    "description": "Une première version avec Native Update : choisir le SDK de votre framework, l’envoyer à un petit pourcentage, observer, et savoir revenir en arrière.",
+    "intro": "Si vous publiez une appli mobile, voici la page à lire avant votre premier correctif à distance.",
+    "sections": [
+      [
+        "Quel SDK est le vôtre ?",
+        "Il y en a quatre : Capacitor, React Native, Flutter et Android. Avec Flutter, il met à jour à distance les images et la configuration, sur Android."
+      ],
+      [
+        "Quelle prudence pour la première version ?",
+        "Beaucoup. Commencez par un petit pourcentage de personnes, et regardez le résultat avant de l’augmenter."
+      ],
+      [
+        "Comment revenir en arrière ?",
+        "En annulant la version. Repérez ce bouton avant d’en avoir besoin. Il est dans l’offre Free, comme toutes les fonctions."
+      ]
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood : engager l’auteur de ces pages",
+    "description": "Quoi apporter au premier appel avec Ahsan Mahmood, qui a développé CallVault et écrit cette documentation, ce qu’il réalise et ce qui vous reste ensuite.",
+    "intro": "La personne qui a écrit cette documentation développe aussi des logiciels pour d’autres. Voici comment cela commence.",
+    "sections": [
+      [
+        "Qu’apporter au premier appel ?",
+        "Le problème, et qui le rencontre. Il cadre le travail pendant cet appel et chiffre ensuite."
+      ],
+      [
+        "Quel genre de travail accepte-t-il ?",
+        "Des applis web, des applis Android et des extensions de navigateur, pour des clients de tous pays. C’est un développeur full-stack installé à Lahore."
+      ],
+      [
+        "Qu’est-ce qui est à vous quand il a fini ?",
+        "Le dépôt, historique compris. Pendant les trente jours qui suivent, il corrige les bugs sans facturer."
+      ]
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow : les règles qu’il impose à un laboratoire",
+    "description": "Ce que LabFlow vérifie avant qu’un résultat sorte : seconde validation, escalade consignée, versions conservées et comptes rendus qui peuvent expirer.",
+    "intro": "On juge un logiciel de laboratoire à ce qu’il refuse de faire. LabFlow refuse certaines choses exprès.",
+    "sections": [
+      [
+        "Que ne peut-on pas faire seul ?",
+        "Diffuser un résultat. Quelqu’un d’autre doit d’abord le valider."
+      ],
+      [
+        "Qu’est-ce qui bloque un résultat critique ?",
+        "Une escalade manquante. Tant qu’elle n’est pas consignée, la diffusion reste bloquée."
+      ],
+      [
+        "À quoi ressemble une correction plus tard ?",
+        "À une seconde version. La première reste archivée telle qu’elle a été diffusée. Les comptes rendus partent en copies figées avec une date de fin, et vous pouvez en retirer un."
+      ]
+    ]
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus : trois commandes pour débuter",
+    "description": "Commencez par la vitesse, la boucle entre deux points et le volume de Video Controls Plus, puis les notes et raccourcis. Sur Chrome, Firefox et Edge.",
+    "intro": "L’extension a plus de quarante raccourcis. Trois commandes suffisent pour en tirer un vrai profit.",
+    "sections": [
+      [
+        "Quelle commande vient en premier ?",
+        "La vitesse. De 0,1 pour un passage difficile à 16 pour un long silence."
+      ],
+      [
+        "Comment étudier un passage ?",
+        "Marquez son début et sa fin. La vidéo répète cette partie jusqu’à ce que vous la laissiez continuer."
+      ],
+      [
+        "Et si la personne parle trop bas ?",
+        "Montez le son, jusqu’à 400 pour cent. Quand vous entendez la partie voulue, écrivez une note : elle retient l’instant pour vous."
+      ]
+    ]
+  },
+  "ztools": {
+    "title": "ZTools : savoir ce que devient votre fichier",
+    "description": "Avant de confier un fichier à un outil en ligne, sachez où il va. ZTools dit lesquels de ses plus de 500 outils utilisent un serveur, et lesquels non.",
+    "intro": "Un manuel devrait vous dire ce qu’un outil fait de votre fichier. ZTools l’écrit sur l’outil lui-même.",
+    "sections": [
+      [
+        "Où regarder ?",
+        "Sur la page de l’outil. Si un serveur intervient, c’est écrit là."
+      ],
+      [
+        "Et s’il ne parle d’aucun serveur ?",
+        "Alors c’est l’une des nombreuses tâches que fait le navigateur que vous avez ouvert."
+      ],
+      [
+        "Quels genres de tâches ?",
+        "Mettre en forme, convertir, encoder et générer, plus de petites choses comme un tirage au sort. Le même ensemble existe sur Google Play et en extension Chrome."
+      ]
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep : lire la simulation avant le nettoyage",
+    "description": "Un premier essai prudent de windowsweep sur un ordinateur Windows : ce qu’affiche la simulation, les dossiers toujours refusés et les deux façons de le lancer.",
+    "intro": "Les outils de nettoyage méritent la méfiance. Avec windowsweep, le bon premier pas est un essai qui ne change rien.",
+    "sections": [
+      [
+        "Que vous apprend la simulation ?",
+        "Quels chemins un vrai passage toucherait : caches de paquets, de compilation, de navigateur et d’applis, et ce que les mises à jour de Windows ont laissé."
+      ],
+      [
+        "Quels dossiers sont hors d’atteinte ?",
+        "Vos documents, vos identifiants enregistrés et vos profils de navigateur."
+      ],
+      [
+        "Comment le lancer ?",
+        "Avec npx dans un terminal, ou depuis l’appli de bureau si vous préférez cliquer. Vos propres fichiers volumineux ou anciens, c’est à vous de les choisir."
+      ]
+    ]
+  },
+  "achat": {
+    "title": "AchatAI : choisir comment on peut vous joindre",
+    "description": "Les trois façons de vous trouver sur AchatAI, quand un salon anonyme vaut mieux, et ce que devient un message envoyé pendant que vous êtes hors ligne.",
+    "intro": "Installer une messagerie commence par une décision : qui peut vous écrire, et comment on vous trouve.",
+    "sections": [
+      [
+        "Quelle entrée partager ?",
+        "Un pseudo pour les gens que vous reverrez, un lien d’invitation pour une seule personne, un QR code quand vous êtes face à face."
+      ],
+      [
+        "Quand un salon anonyme vaut-il mieux ?",
+        "Quand personne ne veut s’inscrire. Il s’ouvre sans compte."
+      ],
+      [
+        "Et si vous étiez hors ligne ?",
+        "Les messages sont gardés jusqu’à votre retour. Conversations privées, groupes et communautés sont dans la même liste."
+      ]
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire : ce qui est public et ce qui ne l’est pas",
+    "description": "Utiliser ClearHire sans en montrer plus que prévu : ce qui reste caché, ce qu’un employeur confirme, et les fichiers à emporter vers d’autres sites.",
+    "intro": "La première question à poser à un site de carrière : qui peut lire votre page ? Sur ClearHire, au départ, personne.",
+    "sections": [
+      [
+        "Quand quelque chose devient-il public ?",
+        "Quand vous publiez un profil ou un lien vers votre CV, et pas avant."
+      ],
+      [
+        "Que couvre la confirmation d’un employeur ?",
+        "L’entreprise, le poste et les dates d’un emploi. Elle apparaît à côté de cet emploi."
+      ],
+      [
+        "Peut-on utiliser le CV ailleurs ?",
+        "Oui. Exportez-le en PDF ou en DOCX. Les outils gratuits, comme le calculateur de salaire, marchent que vous publiiez ou non."
+      ]
+    ]
+  },
+  "netcage": {
+    "title": "NetCage : votre première règle, et ses limites",
+    "description": "Créez une première règle NetCage pour une appli Android, donnez-lui des horaires avec un profil, et voyez ses limites : ni blocage de pubs, ni inspection.",
+    "intro": "NetCage fait une seule chose sur Android, et son manuel peut donc être court.",
+    "sections": [
+      [
+        "Quelle est une bonne première règle ?",
+        "Une appli dont vous n’avez jamais besoin en ligne. Choisissez le Wi-Fi, les données mobiles ou les deux, et vérifiez que tout le reste se charge encore."
+      ],
+      [
+        "Quand créer un profil ?",
+        "Quand la règle a des horaires. Un profil peut réunir plusieurs applis et s’activer selon le jour et l’heure."
+      ],
+      [
+        "Que ne fait-il pas ?",
+        "Bloquer les publicités ou regarder dans le trafic. Il connaît l’adresse et le port, et c’est tout."
+      ]
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge : lire la corde qu’il dessine pour vous",
+    "description": "Ce que veut dire la corde de HabitForge : ce qu’un pointage y change, à quoi ressemble un trou, et la place des défis et du classement si vous voulez de la compagnie.",
+    "intro": "La plupart des applis d’habitudes affichent un nombre. HabitForge affiche une corde : autant savoir la lire.",
+    "sections": [
+      [
+        "Que veut dire une partie épaisse ?",
+        "Des pointages, l’un après l’autre. Chacun ajoute un peu."
+      ],
+      [
+        "Que veut dire une partie effilochée ?",
+        "Une pause à cet endroit, pendant un moment. Ce que vous aviez construit avant est toujours dans la corde."
+      ],
+      [
+        "Les autres la voient-ils ?",
+        "Vous pouvez inviter des amis dans un défi, et il y a un classement que vous pouvez quitter. Le même compte fonctionne sur le web et sur Android."
+      ]
+    ]
+  },
+  "empora": {
+    "title": "Empora : quels modules activer en premier",
+    "description": "Une première heure avec l’extension Empora pour WooCommerce : commencez par les modules gratuits, laissez le reste éteint, et voyez à quoi sert le tableau de bord.",
+    "intro": "Une extension aux nombreux modules, c’est parfois trop d’un coup. Activez-en deux et regardez votre boutique.",
+    "sections": [
+      [
+        "Lesquels ?",
+        "Les filtres et la comparaison de produits vont bien ensemble, et sont gratuits. Les listes d’envies aussi."
+      ],
+      [
+        "Et les modules que vous n’utilisez pas ?",
+        "Laissez-les éteints. Chacun a son propre interrupteur."
+      ],
+      [
+        "Quand a-t-on besoin du tableau de bord ?",
+        "Quand vous avez une licence à gérer ou une boutique à connecter. Sans licence, les modules gratuits continuent de fonctionner."
+      ]
+    ]
+  },
+  "trizlink": {
+    "title": "Trizlink : des liens à changer après impression",
+    "description": "Utiliser un lien court Trizlink sur papier : choisir la fin, imprimer le QR code, changer la destination plus tard et lire le nombre de clics avec prudence.",
+    "intro": "Un lien imprimé, on ne peut plus y toucher. Avec Trizlink, seule son adresse est figée.",
+    "sections": [
+      [
+        "Que décider avant d’imprimer ?",
+        "Les mots de la fin. L’adresse reste : choisissez-en qui vous plairont encore."
+      ],
+      [
+        "Qu’est-ce qui peut changer après ?",
+        "La destination du lien. Le QR code de l’affiche n’a pas besoin d’être réimprimé."
+      ],
+      [
+        "Le nombre de clics est-il exact ?",
+        "Il est aussi juste que possible : lisez-le comme une tendance. Pour plusieurs liens à la fois, réunissez-les sur une page bio. L’utilisation est gratuite."
+      ]
+    ]
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal : préparer une consultation",
+    "description": "Préparez un rendez-vous avec PregnancyPal : notez les questions quand elles viennent, gardez visites et médicaments réunis, choisissez ce que voit votre partenaire.",
+    "intro": "Une consultation est courte. Écrire un peu avant la rend plus longue.",
+    "sections": [
+      [
+        "Que noter entre deux visites ?",
+        "Chaque question, dès qu’elle vous vient. Il y a une liste pour le médecin."
+      ],
+      [
+        "Que voudrez-vous d’autre sous la main ?",
+        "Les médicaments et les visites passées, puis les coups de pied quand ils commencent. Tout est dans un seul suivi, qui continue après la naissance."
+      ],
+      [
+        "Peut-il remplacer la consultation ?",
+        "Non. Il fait des suggestions, et le conseil vient de votre médecin. Votre partenaire ne voit que ce que vous partagez."
+      ]
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah : cours et séances en direct, ensemble",
+    "description": "Comment on apprend sur Tilawah : cours enregistrés de Tajweed et de Tafseer pour étudier seul, récitation individuelle avec un professeur, profils pour enfants.",
+    "intro": "Tilawah a deux moitiés, et il est plus facile de commencer quand vous savez laquelle vous voulez.",
+    "sections": [
+      [
+        "Que pouvez-vous faire de votre côté ?",
+        "Suivre un cours enregistré de Tajweed ou de Tafseer. Il se souvient d’où vous en êtes."
+      ],
+      [
+        "Quand faut-il un professeur ?",
+        "Quand vous voulez que quelqu’un vous écoute réciter. Vous réservez une séance individuelle, et l’heure affichée est la vôtre."
+      ],
+      [
+        "Comment un enfant s’inscrit-il ?",
+        "Par un parent, qui s’occupe du profil."
+      ]
+    ]
+  },
+  "macleanup": {
+    "title": "macleanup : choisir une section parmi 28",
+    "description": "Lancez une section de macleanup à la fois sur votre Mac : lisez ce qu’elle retire, simulez, et voyez lesquelles passent par la corbeille ou effacent pour de bon.",
+    "intro": "Personne ne devrait lancer 28 nettoyages d’un coup. macleanup les numérote pour que vous puissiez en lancer un.",
+    "sections": [
+      [
+        "Comment choisir ?",
+        "Lisez la description de la section, puis lancez-la en simulation. Dans ce mode, rien n’est supprimé."
+      ],
+      [
+        "Peut-on annuler ?",
+        "Parfois. Certaines sections utilisent la corbeille, d’autres effacent les fichiers pour de bon. La description dit lesquelles."
+      ],
+      [
+        "Aurez-vous de mauvaises surprises ?",
+        "Il demande avant de supprimer, sauf si vous lui dites de ne pas le faire. La ligne de commande est ouverte, sous licence MIT."
+      ]
+    ]
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup : analyser d’abord, lire le reçu ensuite",
+    "description": "L’ordre sûr pour linux-cleanup : analyse, simulation, vrai passage, puis son reçu. Avec les trois façons de l’installer, et ce qu’il garde privé.",
+    "intro": "Il y a quatre étapes, et une seule supprime quelque chose.",
+    "sections": [
+      [
+        "Quelles étapes sont sans risque ?",
+        "L’analyse et la simulation. Toutes deux listent les chemins de cache sans y toucher."
+      ],
+      [
+        "Que vous laisse la troisième étape ?",
+        "Un reçu, si vous utilisez l’appli de bureau. Gardez-le le temps de vérifier que rien ne manque."
+      ],
+      [
+        "Comment l’installer ?",
+        "Prenez l’AppImage, le .deb ou la commande npx. Dans tous les cas, les noms de vos fichiers restent sur l’ordinateur."
+      ]
+    ]
+  },
+  "waylock": {
+    "title": "Waylock : ce qui marche et ce qui est prévu",
+    "description": "Où en est Waylock, qui planifie vos arrêts sur Android, encore en test interne : ce qu’il fait, ce qui est seulement prévu et les guides à lire en ligne.",
+    "intro": "Le manuel d’une appli inachevée doit faire attention aux temps. Celui-ci en utilise deux.",
+    "sections": [
+      [
+        "Qu’est-ce qui marche aujourd’hui ?",
+        "Mettre en ordre les arrêts d’une journée et ouvrir le résultat comme trajet dans Google Maps."
+      ],
+      [
+        "Qu’est-ce qui est prévu ?",
+        "De quoi fixer un arrêt à sa place, et de l’aide après une mauvaise direction : revenir à votre trajet ou en prendre un nouveau."
+      ],
+      [
+        "Qui peut l’utiliser ?",
+        "Les participants au test interne. Tous les autres peuvent lire les guides."
+      ]
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager : à vérifier avant d’installer",
+    "description": "Trois points à vérifier avant d’ajouter Capacitor Auth Manager à une appli : vos plateformes, le fournisseur qu’il vous faut et l’usage ou non de Firebase.",
+    "intro": "Cinq minutes de lecture peuvent vous éviter d’installer le mauvais paquet de connexion. Vérifiez trois choses.",
+    "sections": [
+      [
+        "Où fonctionne votre appli ?",
+        "Le même appel couvre le web, Android et iOS."
+      ],
+      [
+        "De quel fournisseur avez-vous besoin ?",
+        "Si c’est Google, allez-y. La version 4 n’en active aucun autre."
+      ],
+      [
+        "Utilisez-vous Firebase ?",
+        "Vous pouvez, mais le paquet ne vous demande pas de l’ajouter."
+      ]
+    ]
+  },
+  "eatthis": {
+    "title": "Eat This : trois façons de chercher quoi manger",
+    "description": "Les trois recherches d’Eat This, par nutriment, par ressenti et par moment de la journée, comment lire une portion et quand l’appli vous renvoie au médecin.",
+    "intro": "On peut poser la même question à Eat This de trois façons. La bonne dépend de ce que vous savez.",
+    "sections": [
+      [
+        "Vous connaissez le nutriment ?",
+        "Cherchez par son nom. Chaque aliment montre ce qu’une portion vous apporte."
+      ],
+      [
+        "Vous savez seulement ce que vous ressentez ?",
+        "Cherchez ainsi, ou par moment de la journée. Regardez le choix bon marché si le budget est serré."
+      ],
+      [
+        "La question est médicale ?",
+        "L’appli le dit et vous renvoie à un médecin."
+      ]
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault : ce qu’il lui faut et où va la copie",
+    "description": "À préparer avant d’installer SlackVault : un projet Firebase qui appartient à l’équipe, un accès Slack en lecture seule et un navigateur qui reste ouvert.",
+    "intro": "SlackVault copie un espace de travail que vous avez vers un endroit qui est à vous. Préparez d’abord l’endroit.",
+    "sections": [
+      [
+        "De quoi avez-vous besoin ?",
+        "D’un projet Firebase qui appartient à l’équipe. L’archive y est écrite."
+      ],
+      [
+        "Que demande-t-il à Slack ?",
+        "L’autorisation de lire. Il ne demande rien qui permettrait de modifier un message."
+      ],
+      [
+        "Comment reste-t-il à jour ?",
+        "Il se synchronise toutes les 15 minutes tant qu’un navigateur le garde ouvert. Un export officiel de Slack peut aussi être importé, et l’archive s’exporte en quatre formats."
+      ]
+    ]
+  },
+  "smsapp": {
+    "title": "SMS App : préparer, vérifier, puis lancer l’envoi",
+    "description": "Un envoi groupé avec SMS App : ajoutez des numéros depuis les contacts, un CSV ou à la main, vérifiez, lancez, et mettez le téléphone en pause au besoin.",
+    "intro": "Un SMS envoyé à des centaines de personnes ne se rattrape pas. Ce sont les étapes d’avant qui comptent.",
+    "sections": [
+      [
+        "Que contient un envoi ?",
+        "Un message et une liste de numéros mobiles pakistanais. Prenez-les dans vos contacts, chargez un fichier CSV ou saisissez-les."
+      ],
+      [
+        "Quand commence-t-il ?",
+        "Quand vous le lancez. Jusque-là, vous pouvez le relire."
+      ],
+      [
+        "Et pendant l’envoi ?",
+        "Votre téléphone envoie avec des pauses entre les messages. Vous pouvez suspendre, reprendre ou annuler, et il y a un tableau de bord web."
+      ]
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage : que garder dans quelle couche",
+    "description": "Choisir une couche dans Strata Storage : le navigateur pour les réglages, Keychain ou Keystore pour les secrets, et une seule interface dans votre code.",
+    "intro": "Cette documentation utilise le stockage du navigateur, comme la plupart des sites. Une appli a souvent besoin de plusieurs sortes, et c’est là qu’un paquet aide.",
+    "sections": [
+      [
+        "Où vont les réglages ?",
+        "Dans localStorage, IndexedDB ou un cookie. Vous appelez la même interface pour chacun."
+      ],
+      [
+        "Où vont les secrets ?",
+        "Dans le Keychain sur iOS. Sur Android, ils sont chiffrés avec une clé du Keystore."
+      ],
+      [
+        "Qu’est-ce qui vient avec ?",
+        "Aucun autre paquet. Il fonctionne sur le web, iOS et Android."
+      ]
+    ]
+  }
+}

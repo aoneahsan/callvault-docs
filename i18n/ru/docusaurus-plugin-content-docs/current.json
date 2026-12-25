@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "Следующая"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "Начало работы"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "Начало работы"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "Установите CallVault из подписанного APK, дайте разрешения, которые просит «Настройка записи», и прочитайте о законе о записи звонков до первого звонка."
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "Руководство пользователя"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "Руководство: запись, копии и другое"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "Всё, что можно делать в CallVault на телефоне и в веб-приложении: запись, воспроизведение, поиск и избранное, личная копия, тарифы, профиль и удаление."
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "Руководство администратора"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "Администратору: панель, роли, люди"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "Как управлять CallVault в роли администратора: веб-панель, выдача ролей, тарифы и релизы, управление пользователями и их данными."
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "Архитектура"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "Как устроен CallVault"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "Как устроен CallVault: путь синхронизации, который копирует каждую дорожку, база данных телефона, границы безопасности и конфиденциальности, веб- и нативная сборки."
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "Разработчикам"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "Переход на CallVault"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "White-label и лицензии"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "Справка и вопросы"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "Справка и вопросы"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "Решения, если звонок не записался, собеседника плохо слышно, не идёт копирование или не получается войти, и прямые ответы на самые частые вопросы о CallVault."
+  }
+}

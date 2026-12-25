@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "اگلا"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "آغاز"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "آغاز"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "CallVault کو اس کے دستخط شدہ APK سے انسٹال کریں، کیپچر سیٹ اپ جو اجازتیں مانگے وہ دیں، اور اپنی پہلی کال سے پہلے کال ریکارڈنگ کے قانون کا نوٹ پڑھ لیں۔"
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "صارف گائیڈ"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "صارف گائیڈ: ریکارڈنگ، بیک اپ اور مزید"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "CallVault فون پر اور ویب ایپ میں جو کچھ کرتا ہے: ریکارڈنگ، پلے بیک، تلاش اور پسندیدہ، نجی بیک اپ، پلان، پروفائل اور حذف کرنا۔"
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "ایڈمن گائیڈ"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "ایڈمن گائیڈ: ڈیش بورڈ، کردار اور صارفین"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "منتظم کے طور پر CallVault کیسے چلائیں: ویب ایڈمن ڈیش بورڈ، کردار کیسے دیے جاتے ہیں، پلان اور ریلیز، اور صارفین اور ان کے ڈیٹا کا انتظام۔"
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "اندرونی ساخت"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "CallVault کیسے بنا ہے"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "CallVault کیسے بنا ہے: ہر ٹریک کا بیک اپ لینے والی ہم وقت سازی کی پائپ لائن، فون کا اپنا ڈیٹابیس، سیکیورٹی اور رازداری کی حدیں، اور ویب اور نیٹو کی تقسیم۔"
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "ڈویلپرز"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "CallVault پر منتقلی"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "وائٹ لیبل اور لائسنسنگ"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "حوالہ اور سوال و جواب"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "حوالہ اور سوال و جواب"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "چھوٹی ہوئی ریکارڈنگز، دوسرے شخص کی مدھم آواز، بیک اپ اور سائن ان کے مسائل کا حل، اور CallVault کے بارے میں سب سے زیادہ پوچھے جانے والے سوالوں کے سیدھے جواب۔"
+  }
+}

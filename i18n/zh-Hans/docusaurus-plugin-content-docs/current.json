@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "下一版"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "入门指南"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "入门指南"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "用已签名的 APK 安装 CallVault，授予录音设置请求的权限，并在第一次录制通话之前阅读通话录音法律说明。"
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "用户指南"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "用户指南：录音、备份等"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "在手机和网页应用上可以用 CallVault 做的所有事情：录音、播放、搜索和收藏、私有备份、套餐、个人资料和删除。"
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "管理员指南"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "管理员指南：管理后台、角色和用户"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "如何以管理员身份运行 CallVault：网页管理后台、角色如何授予、套餐与版本发布，以及管理用户及其数据。"
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "架构"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "CallVault 是怎样做成的"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "CallVault 是怎样做成的：备份每条音轨的同步流程、手机自己的数据库、安全和隐私方面的限制，以及网页版与原生版的划分。"
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "开发者"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "迁移到 CallVault"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "白标与许可"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "参考与常见问题"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "参考与常见问题"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "没有录上的通话、对方声音太小、备份和登录方面的故障排查，以及对 CallVault 最常见问题的直接回答。"
+  }
+}

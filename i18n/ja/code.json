@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "開発開始。初日には、Flutterアプリ、ホスト型バックエンド、最初のネイティブ録音エンジンが入っています。マイク経由で録音し、ほかの録音アプリのフォルダーから取り込むものでした。"
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "通話を録音する"
+  },
+  "about.journey.2026-06-23": {
+    "message": "サーバーが確認する権限、監査記録の残るサーバー関数、最初のウェブ管理ダッシュボード。"
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "役割とアクセス権"
+  },
+  "about.journey.2026-07-22": {
+    "message": "バージョン1.2.0を公開し、このドキュメントもオンラインに。"
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "変更履歴"
+  },
+  "about.journey.2026-09-17": {
+    "message": "バックエンドが稼働開始。非公開ファイルとしてのバックアップと、Free、Pro、Familyのプランが加わりました。"
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "プランとファミリー"
+  },
+  "about.journey.2026-09-23": {
+    "message": "最初の署名済みAPKをリリースページで公開。実機テスト用のプレリリースv1.3.0で、SHA256SUMSファイル付きです。"
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "CallVaultをインストールする"
+  },
+  "about.journey.2026-09-26": {
+    "message": "v1.4.0で、CがVを抱え、珊瑚色の録音ドットが付いたCallVaultのモノグラムが登場。1.3.0に代わるプレリリースになりました。"
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "変更履歴"
+  },
+  "about.journey.2026-10-29": {
+    "message": "有料プランを申し込み制で開始。管理者が支払いを確認し、付与はすべて監査ログに残ります。"
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "プランとリリース"
+  },
+  "about.journey.2026-11-07": {
+    "message": "比較ガイドを公開。11のほかの録音アプリそれぞれについて、乗り換え方を説明しています。"
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "ほかの録音アプリからの乗り換え"
+  },
+  "about.journey.2026-11-13": {
+    "message": "企業が自社の名前でCallVaultのライセンスを受けられるようになりました。"
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "ホワイトラベル"
+  },
+  "about.journey.2026-11-22": {
+    "message": "オープンプラットフォームを公開。読み取り専用のAPI、AIアシスタントとの接続、Webhook、2段階ログインです。"
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "開発者向けCallVault"
+  },
+  "about.journey.2026-12-18": {
+    "message": "このドキュメントのホームを書き直し、「ここから始める」の手順とよく読まれるガイドを、「Zaionsのほかのアプリ」と並べて載せました。"
+  },
+  "about.built.1": {
+    "message": "1つのコードベース、ネイティブの録音機能"
+  },
+  "about.built.1.body": {
+    "message": "Androidアプリとウェブのライブラリは、Flutterの1つのコードベースからビルドしています。録音機能そのものはネイティブのKotlinです。Androidが通話の状態とマイクを提供しているのが、そこだからです。"
+  },
+  "about.built.2": {
+    "message": "基準になるのはスマートフォン"
+  },
+  "about.built.2.body": {
+    "message": "スマートフォンのSQLiteデータベースがすべての録音を管理しているので、ライブラリはオフラインで動きます。同期とチェックサムの確認が済むまで、スマートフォンのコピーが削除されることはありません。"
+  },
+  "about.built.3": {
+    "message": "非公開のファイル、持ち主ごとのデータ"
+  },
+  "about.built.3.body": {
+    "message": "バックアップした音声は、ログイン済みのサーバー関数を通してのみアクセスできる非公開ファイルとして保存されます。各録音は、録音したアカウントのものです。"
+  },
+  "about.built.4": {
+    "message": "制限を明記したドキュメント"
+  },
+  "about.built.4.body": {
+    "message": "録音がスマートフォンに左右される点、エンドツーエンドの暗号化がないこと、管理者がバックアップ済みの音声にアクセスできることを、各ページに書いています。"
+  },
+  "about.built.5": {
+    "message": "第三者の広告なし"
+  },
+  "about.built.5.body": {
+    "message": "分析で数えるのは画面と機能の利用で、録音、メモ、番号、名前を受け取ることはありません。"
+  },
+  "about.built.6": {
+    "message": "Google Playの外で公開"
+  },
+  "about.built.6.body": {
+    "message": "SHA256SUMSファイルを添えた署名済みAPKと、Androidが何かをインストールする前に署名証明書を確認するアップデーターで届けています。"
+  },
+  "about.more.1": {
+    "message": "Zaionsのほかのアプリ"
+  },
+  "about.more.1.line": {
+    "message": "彼が開発しているほかの製品を、1行ずつ紹介しています。"
+  },
+  "about.more.2": {
+    "message": "aoneahsan.comにある彼のプロジェクト"
+  },
+  "about.more.2.line": {
+    "message": "すべての製品に、それぞれのページがあります。"
+  },
+  "about.more.3": {
+    "message": "CallVaultのプロジェクトページ"
+  },
+  "about.more.3.line": {
+    "message": "彼のポートフォリオにあるCallVaultのページです。"
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "彼の製品を公開しているサイトです。"
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "このサイトのソースとAPKのリリースもあります。"
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "彼のプロフィールです。"
+  },
+  "about.title": {
+    "message": "CallVaultの開発者、Ahsan Mahmoodについて"
+  },
+  "about.description": {
+    "message": "CallVaultとこのドキュメントを書いているのは、ZaionsのAhsan Mahmoodです。作った理由、2026年6月からの節目と各ページへのリンク、アプリの作りを紹介します。"
+  },
+  "docs.name": {
+    "message": "CallVaultのドキュメント"
+  },
+  "about.kicker": {
+    "message": "開発者について"
+  },
+  "about.heading": {
+    "message": "開発: Ahsan Mahmood"
+  },
+  "about.p1": {
+    "message": "CallVaultとこのドキュメントを書いているのは、Ahsan Mahmood（aoneahsan）です。製品はZaionsの名前で公開しています。何が聞こえるのかを正直に伝えるスマートフォンに、自分の通話を残せるように。そのためにCallVaultを作りました。"
+  },
+  "about.p2": {
+    "message": "このアプリに通話を任せてよいか迷っている方のために、誰が、なぜ作ったのか、いつ何が変わったのかをこのページにまとめています。"
+  },
+  "about.visit": {
+    "message": "Ahsanのポートフォリオを見る"
+  },
+  "about.zaions": {
+    "message": "製品を公開しているZaions"
+  },
+  "about.vision": {
+    "message": "CallVaultが生まれた理由"
+  },
+  "about.p3": {
+    "message": "人はそれぞれの理由で通話を録音します。安全のために記録を残したい人もいます。ただ通話を取っておきたい人もいます。お父さんとの素敵な通話を取っておくように。Ahsanが欲しかったのは、どの理由にも応える1つのアプリでした。彼は目標を1行で表しました。「目標は、実際に動く製品をエンドユーザーに届けること」。"
+  },
+  "about.p4": {
+    "message": "このドキュメントが、スマートフォンに聞こえるものと聞こえないものの説明に多くを割いているのは、そのためです。{link1}が1回のテスト通話で終わるのも、{link2}をオンにするまで録音がスマートフォンに残るのも、同じ理由です。"
+  },
+  "about.p4.link1": {
+    "message": "使い始め方"
+  },
+  "about.p4.link2": {
+    "message": "非公開クラウドバックアップ"
+  },
+  "about.p5": {
+    "message": "誰の通話を録音し、誰の同意が必要なのかは、録音する人が、その地域の法律に従って判断することです。CallVaultは、録音していることを相手に知らせません。これは一般的な情報であり、法的助言ではありません。{link1}をご覧ください。"
+  },
+  "about.p5.link1": {
+    "message": "通話録音の法律"
+  },
+  "about.journey": {
+    "message": "これまでの歩み"
+  },
+  "about.p6": {
+    "message": "日付は、CallVaultのリポジトリの履歴、{link1}、{link2}から取っています。日付を確認できなかったものは載せていません。"
+  },
+  "about.p6.link1": {
+    "message": "変更履歴"
+  },
+  "about.p6.link2": {
+    "message": "GitHubのリリース ↗"
+  },
+  "about.built": {
+    "message": "CallVaultの作り"
+  },
+  "about.p7": {
+    "message": "音声がどこにあり、誰がアクセスできるかは{link1}に、バックアップがたどる状態は{link2}にあります。"
+  },
+  "about.p7.link1": {
+    "message": "セキュリティとプライバシー"
+  },
+  "about.p7.link2": {
+    "message": "同期パイプライン"
+  },
+  "about.more": {
+    "message": "AhsanとZaionsのほかの仕事"
+  },
+  "about.contact": {
+    "message": "お問い合わせ"
+  },
+  "about.p8": {
+    "message": "不具合の報告や機能の要望には、{link1}をお使いください。プライバシーに関する質問やデータについての依頼は、{link2}に記載のアドレスまでお送りください。録音とバックアップの問題の多くは、まず{link3}で解決できます。"
+  },
+  "about.p8.link1": {
+    "message": "aoneahsan.comのリクエストページ ↗"
+  },
+  "about.p8.link2": {
+    "message": "プライバシーポリシー ↗"
+  },
+  "about.p8.link3": {
+    "message": "トラブルシューティング"
+  },
+  "about.p9": {
+    "message": "最終更新日: {date}"
+  },
+  "apps.apk.name": {
+    "message": "Androidアプリ（署名済みAPK）"
+  },
+  "apps.apk.title": {
+    "message": "Androidスマートフォンで"
+  },
+  "apps.apk.text": {
+    "message": "ご自分の通話を録音し、スマートフォンに保存します。Google Playではなく、リリースページの署名済みAPK（早期リリース）です。"
+  },
+  "apps.apk.cta": {
+    "message": "APKをダウンロード"
+  },
+  "apps.web.name": {
+    "message": "CallVaultのウェブサイト"
+  },
+  "apps.web.title": {
+    "message": "ブラウザーで"
+  },
+  "apps.web.text": {
+    "message": "あなたのウェブのライブラリ。表示されるのは、バックアップすると決めた録音だけです。"
+  },
+  "apps.web.cta": {
+    "message": "ウェブサイトを開く"
+  },
+  "apps.docs.name": {
+    "message": "ドキュメント"
+  },
+  "apps.docs.title": {
+    "message": "このドキュメント"
+  },
+  "apps.docs.text": {
+    "message": "録音、バックアップ、プライバシー、そして最初によく聞かれる質問への答え。"
+  },
+  "apps.docs.cta": {
+    "message": "ドキュメントを読む"
+  },
+  "apps.title": {
+    "message": "CallVaultを入手"
+  },
+  "apps.description": {
+    "message": "CallVaultを公開しているすべての場所。自分でインストールする署名済みAPKのAndroidアプリ、ログインして使うウェブのライブラリがあるウェブサイト、そしてこのドキュメントです。"
+  },
+  "apps.lead": {
+    "message": "Androidスマートフォンで録音し、ウェブのライブラリで振り返り、このドキュメントは隣のタブに。"
+  },
+  "apps.here": {
+    "message": "今ご覧のページです"
+  },
+  "ecosystem.view.grid": {
+    "message": "カード"
+  },
+  "ecosystem.view.list": {
+    "message": "リスト"
+  },
+  "ecosystem.view.table": {
+    "message": "表"
+  },
+  "ecosystem.details": {
+    "message": "詳細"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "（{name}）"
+  },
+  "ecosystem.column.product": {
+    "message": "製品"
+  },
+  "ecosystem.column.line": {
+    "message": "役立つ場面"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "対応環境"
+  },
+  "ecosystem.column.links": {
+    "message": "リンク"
+  },
+  "ecosystem.page.title": {
+    "message": "Zaionsのほかのアプリ: Ahsan Mahmoodの製品"
+  },
+  "ecosystem.page.description": {
+    "message": "Ahsan MahmoodがZaionsで開発しているほかの{others}製品。Androidのツールやウェブアプリから開発者向けパッケージまで、それぞれの出発点となった問題とリンクを紹介します。"
+  },
+  "ecosystem.title": {
+    "message": "Zaionsのほかのアプリ"
+  },
+  "ecosystem.page.lede": {
+    "message": "このドキュメントで扱うCallVaultは、Ahsan MahmoodがZaionsで開発、公開している{count}製品の1つです。下に、ほかの{others}製品を、それぞれの出発点となった問題とともに紹介します。どれも独立したアプリで、アカウントも別です。CallVaultの録音を読み取れるものはありません。"
+  },
+  "ecosystem.views": {
+    "message": "製品の表示方法"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "開発: {ahsan}、公開: {zaions}。最終更新日: {date}。"
+  },
+  "feed.title": {
+    "message": "CallVault更新情報フィード"
+  },
+  "feed.description": {
+    "message": "CallVaultのすべてのリリースノートとお知らせを、新しい順に。フィードリーダーで購読できるRSSとAtomのフィードで、新しいバージョンの公開がわかります。"
+  },
+  "feed.heading": {
+    "message": "フィード"
+  },
+  "sitemap.updates": {
+    "message": "更新情報"
+  },
+  "sitemap.title": {
+    "message": "CallVaultドキュメントのサイトマップ"
+  },
+  "sitemap.description": {
+    "message": "CallVaultのドキュメントのページと更新情報を、すべて1つの一覧に。使い始め方、ユーザーと管理者向けのガイド、アーキテクチャ、開発者向け、比較、リリースがあります。"
+  },
+  "sitemap.heading": {
+    "message": "サイトマップ"
+  },
+  "sitemap.filter": {
+    "message": "ページを絞り込む"
+  },
+  "sitemap.none": {
+    "message": "「{query}」に一致するページはありません。"
+  },
+  "ecosystem.docs": {
+    "message": "ドキュメントを読む"
+  },
+  "ecosystem.newTab": {
+    "message": "（新しいタブで開きます）"
+  },
+  "ecosystem.checked": {
+    "message": "対応環境: {runsOn}。{date}に公式ページで確認しました。"
+  },
+  "ecosystem.backToAll": {
+    "message": "Zaionsの全製品"
+  },
+  "ecosystem.nextProduct": {
+    "message": "次: {name}"
+  },
+  "ecosystem.play": {
+    "message": "自動で切り替える"
+  },
+  "ecosystem.pause": {
+    "message": "自動切り替えを止める"
+  },
+  "ecosystem.note": {
+    "message": "Ahsan Mahmoodのほかのアプリです。それぞれ独立した製品で、アカウントも別です。CallVaultの録音を読み取れるものはありません。"
+  },
+  "ecosystem.position": {
+    "message": "{n} / {total}"
+  },
+  "ecosystem.previous": {
+    "message": "前の製品"
+  },
+  "ecosystem.next": {
+    "message": "次の製品"
+  },
+  "ecosystem.all": {
+    "message": "Zaionsの全製品を見る"
+  },
+  "ecosystem.visit": {
+    "message": "{name}を開く"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "このページでエラーが発生しました。"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "ページの先頭に戻る"
+  },
+  "theme.blog.archive.title": {
+    "message": "アーカイブ"
+  },
+  "theme.blog.archive.description": {
+    "message": "アーカイブ"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ブログ一覧のページ移動"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "新しい記事"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "過去の記事"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ブログ記事のページ移動"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "次の新しい記事"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "前の古い記事"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "すべてのタグを見る"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "システムに合わせる"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ライトモード"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ダークモード"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ダークモードとライトモードを切り替える（現在: {mode}）"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "パンくずリスト"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "ドキュメントのページ"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "前へ"
+  },
+  "theme.docs.paginator.next": {
+    "message": "次へ"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count}件のドキュメント"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "「{tagName}」のタグが付いた{nDocsTagged}"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "バージョン: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "これは、{siteTitle}のリリース前のバージョン{versionLabel}のドキュメントです。"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "これは、{siteTitle} {versionLabel}のドキュメントで、現在は積極的に保守されていません。"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新のドキュメントは{latestVersionLink}（{versionLabel}）をご覧ください。"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新バージョン"
+  },
+  "theme.common.editThisPage": {
+    "message": "このページを編集"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "（{user}）"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "最終更新:{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading}への直接リンク"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "バージョン"
+  },
+  "theme.NotFound.title": {
+    "message": "ページが見つかりません"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "タグ:"
+  },
+  "theme.admonition.caution": {
+    "message": "注意"
+  },
+  "theme.admonition.danger": {
+    "message": "危険"
+  },
+  "theme.admonition.info": {
+    "message": "情報"
+  },
+  "theme.admonition.note": {
+    "message": "補足"
+  },
+  "theme.admonition.tip": {
+    "message": "ヒント"
+  },
+  "theme.admonition.warning": {
+    "message": "警告"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "閉じる"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近のブログ記事のナビゲーション"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "サイドバーのカテゴリー「{label}」を開く"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "サイドバーのカテゴリー「{label}」を閉じる"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（新しいタブで開きます）"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "メイン"
+  },
+  "theme.NotFound.p1": {
+    "message": "お探しのページは見つかりませんでした。"
+  },
+  "theme.NotFound.p2": {
+    "message": "このリンクを載せていたサイトの管理者に、リンクが切れていることをお知らせください。"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "言語"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "このページの内容"
+  },
+  "theme.blog.post.readMore": {
+    "message": "続きを読む"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title}の続きを読む"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "約{readingTime}分で読めます"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ホームページ"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "コピー"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "コピーしました"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "コードをクリップボードにコピー"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "折り返しを切り替える"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "サイドバーを隠す"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "サイドバーを隠す"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "ドキュメントのサイドバー"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "ナビゲーションバーを閉じる"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← メインメニューに戻る"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "ナビゲーションバーを開閉する"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "メニューを開く"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "メニューを閉じる"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "サイドバーを表示する"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "サイドバーを表示する"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "結果はありません"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "「{context}」以外の結果をすべて見る"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "「{context}」内の結果をすべて見る"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "すべての結果を見る"
+  },
+  "theme.SearchBar.label": {
+    "message": "検索"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」の検索結果"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "ドキュメントを検索"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "すべて"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count}件のドキュメントが見つかりました"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "ドキュメントは見つかりませんでした"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count}件の記事"
+  },
+  "theme.blog.tagTitle": {
+    "message": "「{tagName}」のタグが付いた{nPosts}"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "執筆者"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "すべての執筆者を見る"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "この執筆者の記事はまだありません。"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "限定公開のページ"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "このページは一覧に載っていません。検索エンジンには登録されず、直接のリンクを知っている人だけが開けます。"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "下書きのページ"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "このページは下書きです。開発環境でのみ表示され、本番ビルドには含まれません。"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count}件"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "もう一度試す"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "本文へ移動"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "タグ"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "ゲームの夜を途中で切り上げることになっても、不動産ゲームは一時停止し、権利書は一枚残らずそのままです。"
+  },
+  "ecosystem.line.lifewell": {
+    "message": "大切な人が話してくれたことや好きなものを覚えておきたいとき、一人ひとりに1ページ作れます。"
+  },
+  "ecosystem.line.native-update": {
+    "message": "Capacitorアプリの修正がストアの審査を待てないとき、新しいバンドルを無線で届けます。"
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "アイデアに作り手が必要なとき、1つのReactコードからウェブアプリ、Androidアプリ、ブラウザ拡張機能を作ります。"
+  },
+  "ecosystem.line.labflow": {
+    "message": "検査室が紙と表計算で回っているとき、依頼、検体、結果を報告までまとめて追えます。"
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "ウェブ動画をゆっくり流す、繰り返す、時刻つきのメモを残す。どれもページを離れずにできます。"
+  },
+  "ecosystem.line.ztools": {
+    "message": "すばやく整形、変換、エンコードしたいとき、そしてデータがブラウザの外に出るのかを知りたいときに。"
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "Windowsのディスクがキャッシュや更新の残りで埋まったとき、消す前にパスを1つずつ示します。"
+  },
+  "ecosystem.line.achat": {
+    "message": "電話番号を教えずに選んだ相手と話したいとき、またはアカウントなしでルームを開きたいときに。"
+  },
+  "ecosystem.line.clearhire": {
+    "message": "履歴書に裏づけが必要なとき、以前の勤め先が会社名、役職、期間をその行の横で確認できます。"
+  },
+  "ecosystem.line.netcage": {
+    "message": "Androidのアプリを1つだけオフラインにしたいとき、NetCageがWi-Fi、モバイルデータ、またはその両方を止めます。時間も決められます。"
+  },
+  "ecosystem.line.habitforge": {
+    "message": "連続日数の数字だけでは物足りないとき、チェックインがロープになり、止まったところはほつれて残ります。"
+  },
+  "ecosystem.line.empora": {
+    "message": "WooCommerceのお店にいくつも追加機能が必要なとき、WordPressプラグイン1つにまとまっていて、使うものだけオンにできます。"
+  },
+  "ecosystem.line.trizlink": {
+    "message": "リンク自体は変えずに行き先だけ変えたいときに。QRコードとプロフィールページも用意できます。"
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "妊娠中の週ごとの記録が必要なとき、血圧、症状、胎動、健診を残せます。"
+  },
+  "ecosystem.line.tilawah": {
+    "message": "クルアーンの朗誦を学ぶとき、録画のタジュウィードとタフスィールの講座と、1対1のライブレッスンが並んでいます。"
+  },
+  "ecosystem.line.macleanup": {
+    "message": "Macを掃除したいとき、番号のついた28の項目を、実行する前に確かめられます。"
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "Linuxのディスクがキャッシュで埋まったとき、パスを1つずつ見せ、何かを消す前に予行できます。"
+  },
+  "ecosystem.line.waylock": {
+    "message": "立ち寄り先が多い日に、順番を整えてGoogle マップでルートを開きます。内部テスト中で、一般公開はまだです。"
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "Capacitorアプリで、ウェブ、Android、iOSのGoogleログインを1つの呼び出しで済ませたいときに。Firebaseは使いません。"
+  },
+  "ecosystem.line.eatthis": {
+    "message": "必要な栄養素はわかるのに食べ物がわからないとき、栄養素、体調、時間帯から探せます。"
+  },
+  "ecosystem.line.slackvault": {
+    "message": "Slackのメッセージを、送ったときのプランより長く残したいとき、チームのFirebaseに写しが残ります。"
+  },
+  "ecosystem.line.smsapp": {
+    "message": "1つのメッセージをパキスタンの多くの番号に届けたいとき、自分のAndroidとSIMから送ります。開始するまで何も送られません。"
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "アプリがデータをあちこちに保存するとき、1つのAPIでlocalStorage、IndexedDB、Cookie、ネイティブの保存領域を扱えます。"
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "ウェブとAndroid"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "npm、pub.dev、ウェブ"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "ブラウザ拡張機能"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "ウェブ、Android、Chrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "ウェブ"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "Android（テスト中）"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "ウェブとブラウザ"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "Androidとウェブ"
+  }
+}

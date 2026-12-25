@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "Empieza el trabajo. El primer día contiene la app de Flutter, el backend alojado y el primer motor de captura nativo, que graba por la vía del micrófono e importa desde la carpeta de otra grabadora."
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "Grabar tus llamadas"
+  },
+  "about.journey.2026-06-23": {
+    "message": "Roles que comprueba el servidor, funciones de servidor auditadas y el primer panel web de administración."
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "Roles y acceso"
+  },
+  "about.journey.2026-07-22": {
+    "message": "Versión 1.2.0, y esta documentación se pone en línea."
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "Registro de cambios"
+  },
+  "about.journey.2026-09-17": {
+    "message": "El backend entra en funcionamiento: la copia como archivos privados y los planes Free, Pro y Family."
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "Planes y Family"
+  },
+  "about.journey.2026-09-23": {
+    "message": "El primer APK firmado llega a la página de versiones: v1.3.0, una versión preliminar para pruebas en dispositivos, con su archivo SHA256SUMS."
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "Instalar CallVault"
+  },
+  "about.journey.2026-09-26": {
+    "message": "v1.4.0 lleva el monograma de CallVault, una C que sostiene una V con un punto de grabación color coral, y reemplaza a la 1.3.0 como versión preliminar."
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "Registro de cambios"
+  },
+  "about.journey.2026-10-29": {
+    "message": "Planes de pago por solicitud, con un administrador que confirma el pago y cada asignación en el registro de auditoría."
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "Planes y versiones"
+  },
+  "about.journey.2026-11-07": {
+    "message": "Se abren las guías de comparación, una para cambiarte desde cada una de otras 11 grabadoras."
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "Cambiarte desde otra grabadora"
+  },
+  "about.journey.2026-11-13": {
+    "message": "Las empresas pueden obtener una licencia de CallVault con su propio nombre."
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "Marca blanca"
+  },
+  "about.journey.2026-11-22": {
+    "message": "Se abre la plataforma para otras apps: una API de solo lectura, una conexión para asistentes de IA, webhooks e inicio de sesión en dos pasos."
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "CallVault para desarrolladores"
+  },
+  "about.journey.2026-12-18": {
+    "message": "Esta página de inicio de la documentación se reescribe con una ruta Empieza aquí y las guías más leídas, junto a Más de Zaions."
+  },
+  "about.built.1": {
+    "message": "Un solo código, una grabadora nativa"
+  },
+  "about.built.1.body": {
+    "message": "Flutter genera la app de Android y la biblioteca web a partir de un único código. La grabadora en sí es Kotlin nativo, donde Android da acceso al estado de la llamada y al micrófono."
+  },
+  "about.built.2": {
+    "message": "El teléfono es la fuente de verdad"
+  },
+  "about.built.2.body": {
+    "message": "Una base de datos SQLite en el teléfono contiene todas las grabaciones, así que la biblioteca funciona sin conexión, y ninguna copia del teléfono se quita antes de sincronizarla y verificar su suma de verificación."
+  },
+  "about.built.3": {
+    "message": "Archivos privados, filas limitadas a su dueño"
+  },
+  "about.built.3.body": {
+    "message": "El audio con copia se almacena como archivos privados a los que solo se llega mediante funciones del servidor con la sesión iniciada. Cada grabación pertenece a la cuenta que la hizo."
+  },
+  "about.built.4": {
+    "message": "Una documentación que dice los límites"
+  },
+  "about.built.4.body": {
+    "message": "Estas páginas dicen dónde la captura depende del teléfono, que no hay cifrado de extremo a extremo y que un administrador puede acceder al audio con copia."
+  },
+  "about.built.5": {
+    "message": "Sin anuncios de terceros"
+  },
+  "about.built.5.body": {
+    "message": "La analítica cuenta pantallas y funciones, y nunca recibe grabaciones, notas, números ni nombres."
+  },
+  "about.built.6": {
+    "message": "Publicado fuera de Google Play"
+  },
+  "about.built.6.body": {
+    "message": "Un APK firmado con un archivo SHA256SUMS, y un actualizador que comprueba el certificado de firma antes de que Android instale nada."
+  },
+  "about.more.1": {
+    "message": "Más de Zaions"
+  },
+  "about.more.1.line": {
+    "message": "los otros productos que crea, con una línea cada uno."
+  },
+  "about.more.2": {
+    "message": "Sus proyectos en aoneahsan.com"
+  },
+  "about.more.2.line": {
+    "message": "cada producto con su propia página."
+  },
+  "about.more.3": {
+    "message": "La página del proyecto CallVault"
+  },
+  "about.more.3.line": {
+    "message": "CallVault en su portafolio."
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "donde se publican sus productos."
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "con el código fuente de este sitio y las versiones del APK."
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "su perfil."
+  },
+  "about.title": {
+    "message": "Sobre el desarrollador de CallVault, Ahsan Mahmood"
+  },
+  "about.description": {
+    "message": "Quién escribe CallVault y esta documentación: Ahsan Mahmood, de Zaions. Por qué lo creó, sus hitos desde junio de 2026 con las páginas de cada uno, y cómo está hecho."
+  },
+  "docs.name": {
+    "message": "Documentación de CallVault"
+  },
+  "about.kicker": {
+    "message": "Sobre el desarrollador"
+  },
+  "about.heading": {
+    "message": "Creado por Ahsan Mahmood"
+  },
+  "about.p1": {
+    "message": "CallVault y esta documentación son obra de Ahsan Mahmood (aoneahsan), que publica sus productos bajo el nombre Zaions. Creó CallVault para que la gente pueda conservar sus propias llamadas en un teléfono que dice con honestidad lo que puede oír."
+  },
+  "about.p2": {
+    "message": "Si estás decidiendo si confiarle tus llamadas a una app, esta página dice quién la hizo, por qué, y qué cambió en qué día."
+  },
+  "about.visit": {
+    "message": "Visitar el portafolio de Ahsan"
+  },
+  "about.zaions": {
+    "message": "Zaions, donde se publican sus productos"
+  },
+  "about.vision": {
+    "message": "Por qué existe CallVault"
+  },
+  "about.p3": {
+    "message": "La gente graba sus llamadas por sus propias razones. Hay quien quiere un registro por seguridad. Hay quien solo quiere conservar una llamada, como quien guarda una llamada maravillosa con su papá. Ahsan quería una sola app que hiciera eso por cualquiera de esas razones, y resumió la meta en una frase: “la meta es dar a los usuarios finales un producto que funcione”."
+  },
+  "about.p4": {
+    "message": "Por eso esta documentación dedica tanto espacio a lo que tu teléfono puede oír y lo que no, por eso {link1} terminan con una llamada de prueba y por eso las grabaciones se quedan en el teléfono hasta que actives la {link2}."
+  },
+  "about.p4.link1": {
+    "message": "los primeros pasos"
+  },
+  "about.p4.link2": {
+    "message": "copia privada en la nube"
+  },
+  "about.p5": {
+    "message": "A quién grabas y qué consentimiento necesitas le corresponde resolverlo a la persona que graba, según la ley del lugar donde esté. CallVault no anuncia la grabación a la otra persona. Esto es información general, no asesoría legal; consulta {link1}."
+  },
+  "about.p5.link1": {
+    "message": "Leyes sobre grabación de llamadas"
+  },
+  "about.journey": {
+    "message": "La historia hasta ahora"
+  },
+  "about.p6": {
+    "message": "Las fechas salen del historial de los repositorios de CallVault, del {link1} y de las {link2}. Lo que no se pudo fechar no aparece."
+  },
+  "about.p6.link1": {
+    "message": "registro de cambios"
+  },
+  "about.p6.link2": {
+    "message": "versiones en GitHub ↗"
+  },
+  "about.built": {
+    "message": "Cómo está hecho CallVault"
+  },
+  "about.p7": {
+    "message": "Dónde vive el audio y quién puede acceder a él está en {link1}, y los estados por los que pasa una copia están en {link2}."
+  },
+  "about.p7.link1": {
+    "message": "Seguridad y privacidad"
+  },
+  "about.p7.link2": {
+    "message": "el proceso de sincronización"
+  },
+  "about.more": {
+    "message": "Más de Ahsan y Zaions"
+  },
+  "about.contact": {
+    "message": "Contacto"
+  },
+  "about.p8": {
+    "message": "Para reportar un error o pedir una función, usa {link1}. Las preguntas de privacidad y las solicitudes de datos van a la dirección que aparece en la {link2}, y {link3} ya responde a la mayoría de los problemas de grabación y de copia."
+  },
+  "about.p8.link1": {
+    "message": "la página de solicitudes en aoneahsan.com ↗"
+  },
+  "about.p8.link2": {
+    "message": "Política de privacidad ↗"
+  },
+  "about.p8.link3": {
+    "message": "Solución de problemas"
+  },
+  "about.p9": {
+    "message": "Última actualización: {date}"
+  },
+  "apps.apk.name": {
+    "message": "App para Android (APK firmado)"
+  },
+  "apps.apk.title": {
+    "message": "En tu teléfono Android"
+  },
+  "apps.apk.text": {
+    "message": "Graba tus propias llamadas y las guarda en el teléfono. Un APK firmado de la página de versiones (una versión temprana), no de Google Play."
+  },
+  "apps.apk.cta": {
+    "message": "Descargar el APK"
+  },
+  "apps.web.name": {
+    "message": "Sitio web de CallVault"
+  },
+  "apps.web.title": {
+    "message": "En tu navegador"
+  },
+  "apps.web.text": {
+    "message": "Tu biblioteca web: solo las grabaciones de las que decidiste hacer copia, y nada más."
+  },
+  "apps.web.cta": {
+    "message": "Abrir el sitio web"
+  },
+  "apps.docs.name": {
+    "message": "Documentación"
+  },
+  "apps.docs.title": {
+    "message": "Esta documentación"
+  },
+  "apps.docs.text": {
+    "message": "La grabación, la copia, la privacidad y las respuestas a lo primero que pregunta la gente."
+  },
+  "apps.docs.cta": {
+    "message": "Leer la documentación"
+  },
+  "apps.title": {
+    "message": "Obtén CallVault"
+  },
+  "apps.description": {
+    "message": "Todos los lugares donde se publica CallVault: la app para Android como un APK firmado que instalas tú, el sitio web con su biblioteca web con sesión y esta documentación."
+  },
+  "apps.lead": {
+    "message": "Graba en tu teléfono Android, revisa después en la biblioteca web y ten esta documentación a una pestaña de distancia."
+  },
+  "apps.here": {
+    "message": "La estás leyendo"
+  },
+  "ecosystem.view.grid": {
+    "message": "Tarjetas"
+  },
+  "ecosystem.view.list": {
+    "message": "Lista"
+  },
+  "ecosystem.view.table": {
+    "message": "Tabla"
+  },
+  "ecosystem.details": {
+    "message": "Detalles"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "sobre {name}"
+  },
+  "ecosystem.column.product": {
+    "message": "Producto"
+  },
+  "ecosystem.column.line": {
+    "message": "Para qué ayuda"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "Funciona en"
+  },
+  "ecosystem.column.links": {
+    "message": "Enlaces"
+  },
+  "ecosystem.page.title": {
+    "message": "Más de Zaions: apps de Ahsan Mahmood"
+  },
+  "ecosystem.page.description": {
+    "message": "Los otros {others} productos que Ahsan Mahmood crea bajo el nombre Zaions, desde herramientas para Android y apps web hasta paquetes para desarrolladores, cada uno con el problema del que parte y un enlace."
+  },
+  "ecosystem.title": {
+    "message": "Más de Zaions"
+  },
+  "ecosystem.page.lede": {
+    "message": "Esta documentación trata sobre CallVault, uno de los {count} productos que Ahsan Mahmood crea y publica bajo el nombre Zaions. Abajo están los otros {others}, cada uno descrito por el problema del que parte. Son apps aparte, con sus propias cuentas; ninguna puede leer tus grabaciones de CallVault."
+  },
+  "ecosystem.views": {
+    "message": "Cómo mostrar los productos"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "Creado por {ahsan} y publicado por {zaions}. Última actualización: {date}."
+  },
+  "feed.title": {
+    "message": "Canal de novedades de CallVault"
+  },
+  "feed.description": {
+    "message": "Todas las notas de versión y los anuncios de CallVault, lo más reciente primero, con los canales RSS y Atom que un lector puede seguir para enterarse de cada versión nueva."
+  },
+  "feed.heading": {
+    "message": "Canal"
+  },
+  "sitemap.updates": {
+    "message": "Novedades"
+  },
+  "sitemap.title": {
+    "message": "Mapa del sitio de la documentación de CallVault"
+  },
+  "sitemap.description": {
+    "message": "Todas las páginas y novedades de la documentación de CallVault en una lista: primeros pasos, guías de uso y de administración, arquitectura, desarrolladores, comparaciones y versiones."
+  },
+  "sitemap.heading": {
+    "message": "Mapa del sitio"
+  },
+  "sitemap.filter": {
+    "message": "Filtrar páginas"
+  },
+  "sitemap.none": {
+    "message": "Ninguna página coincide con “{query}”."
+  },
+  "ecosystem.docs": {
+    "message": "Leer su documentación"
+  },
+  "ecosystem.newTab": {
+    "message": "(se abre en una pestaña nueva)"
+  },
+  "ecosystem.checked": {
+    "message": "Funciona en: {runsOn}. Comprobado en sus propias páginas el {date}."
+  },
+  "ecosystem.backToAll": {
+    "message": "Todos los productos de Zaions"
+  },
+  "ecosystem.nextProduct": {
+    "message": "Siguiente: {name}"
+  },
+  "ecosystem.play": {
+    "message": "Dejar que los productos se muevan"
+  },
+  "ecosystem.pause": {
+    "message": "Detener el movimiento de los productos"
+  },
+  "ecosystem.note": {
+    "message": "Otras apps de Ahsan Mahmood. Cada una es un producto aparte con su propia cuenta; ninguna puede leer tus grabaciones de CallVault."
+  },
+  "ecosystem.position": {
+    "message": "{n} de {total}"
+  },
+  "ecosystem.previous": {
+    "message": "Producto anterior"
+  },
+  "ecosystem.next": {
+    "message": "Producto siguiente"
+  },
+  "ecosystem.all": {
+    "message": "Ver todos los productos de Zaions"
+  },
+  "ecosystem.visit": {
+    "message": "Visitar {name}"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Esta página falló."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Volver arriba"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archivo"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archivo"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Navegación por la lista de publicaciones"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Publicaciones más recientes"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Publicaciones anteriores"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Navegación entre publicaciones"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Publicación más reciente"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Publicación anterior"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas las etiquetas"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo del sistema"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo oscuro"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Cambiar entre modo oscuro y claro (ahora: {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Ruta de navegación"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Páginas de la documentación"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Siguiente"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Un documento etiquetado|{count} de documentos etiquetados|{count} documentos etiquetados"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} con “{tagName}”"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versión: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta es documentación sin publicar de {siteTitle}, versión {versionLabel}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta es la documentación de {siteTitle} {versionLabel}, que ya no recibe mantenimiento activo."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para ver la documentación actualizada, consulta la {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "versión más reciente"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " el {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " por {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última actualización{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Enlace directo a {heading}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versiones"
+  },
+  "theme.NotFound.title": {
+    "message": "Página no encontrada"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiquetas:"
+  },
+  "theme.admonition.caution": {
+    "message": "precaución"
+  },
+  "theme.admonition.danger": {
+    "message": "peligro"
+  },
+  "theme.admonition.info": {
+    "message": "información"
+  },
+  "theme.admonition.note": {
+    "message": "nota"
+  },
+  "theme.admonition.tip": {
+    "message": "consejo"
+  },
+  "theme.admonition.warning": {
+    "message": "advertencia"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Cerrar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegación por las publicaciones recientes"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expandir la categoría “{label}” de la barra lateral"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Contraer la categoría “{label}” de la barra lateral"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(se abre en una pestaña nueva)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Principal"
+  },
+  "theme.NotFound.p1": {
+    "message": "No encontramos lo que buscabas."
+  },
+  "theme.NotFound.p2": {
+    "message": "Avisa a quien administra el sitio que te trajo a la URL original de que su enlace no funciona."
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Idiomas"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "En esta página"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Leer más"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Leer más sobre {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Lectura de un minuto|Lectura de {readingTime} de minutos|Lectura de {readingTime} minutos"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página de inicio"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar código al portapapeles"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Activar o desactivar el ajuste de línea"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Contraer la barra lateral"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Contraer la barra lateral"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Barra lateral de la documentación"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Cerrar la barra de navegación"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Volver al menú principal"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Mostrar u ocultar la barra de navegación"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir el menú"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Contraer el menú"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir la barra lateral"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir la barra lateral"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sin resultados"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos los resultados fuera de “{context}”"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos los resultados dentro de “{context}”"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos los resultados"
+  },
+  "theme.SearchBar.label": {
+    "message": "Buscar"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados de búsqueda de “{query}”"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar en la documentación"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "En todas partes"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Se encontró 1 documento|Se encontraron {count} de documentos|Se encontraron {count} documentos"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No se encontraron documentos"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Una publicación|{count} de publicaciones|{count} publicaciones"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} con la etiqueta “{tagName}”"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos los autores"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Todavía no hay publicaciones de esta persona."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página no listada"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página no está listada. Los buscadores no la indexarán, y solo pueden acceder a ella quienes tengan el enlace directo."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página en borrador"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página es un borrador. Solo será visible en desarrollo y se excluirá de la versión de producción."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 elemento|{count} de elementos|{count} elementos"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Reintentar"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Ir al contenido principal"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Etiquetas"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "Cuando la noche de juegos se corta a la mitad, el juego de propiedades queda en pausa y guarda cada escritura en su lugar."
+  },
+  "ecosystem.line.lifewell": {
+    "message": "Cuando quieres recordar lo que te contó la gente de tu vida y lo que le gusta, cada persona tiene su página."
+  },
+  "ecosystem.line.native-update": {
+    "message": "Cuando un arreglo en una app de Capacitor no puede esperar la revisión de la tienda, envía el paquete nuevo por aire."
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "Cuando una idea necesita quien la construya, convierte una sola base de código React en app web, app de Android y extensión de navegador."
+  },
+  "ecosystem.line.labflow": {
+    "message": "Cuando un laboratorio de diagnóstico trabaja con papel y hojas de cálculo, sigue órdenes, muestras y resultados hasta la entrega."
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "Cuando un video de la web pide ir más lento, repetirse o llevar una nota con su minuto, sin salir de la página."
+  },
+  "ecosystem.line.ztools": {
+    "message": "Cuando necesitas dar formato, convertir o codificar algo rápido y quieres saber si sale de tu navegador."
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "Cuando un disco de Windows se llena de cachés y restos de actualizaciones, nombra cada ruta antes de borrarla."
+  },
+  "ecosystem.line.achat": {
+    "message": "Cuando quieres hablar con personas elegidas sin dar tu número de teléfono, o abrir una sala sin cuenta."
+  },
+  "ecosystem.line.clearhire": {
+    "message": "Cuando un currículum tiene que sostenerse, una empresa anterior puede confirmar compañía, puesto y fechas junto a la línea."
+  },
+  "ecosystem.line.netcage": {
+    "message": "Cuando una app de Android debe quedarse sin conexión, NetCage le niega el Wi-Fi, los datos móviles o ambos, con horario si quieres."
+  },
+  "ecosystem.line.habitforge": {
+    "message": "Cuando un contador de rachas no alcanza, tus registros forman una cuerda que se deshilacha donde paraste."
+  },
+  "ecosystem.line.empora": {
+    "message": "Cuando una tienda WooCommerce necesita varios complementos, un solo plugin de WordPress los reúne y activas los que usas."
+  },
+  "ecosystem.line.trizlink": {
+    "message": "Cuando un enlace tiene que llevar a otro sitio sin cambiar él mismo, con un código QR y una página de enlaces al lado."
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "Cuando las semanas de un embarazo piden un registro, anota presión arterial, síntomas, pataditas y consultas."
+  },
+  "ecosystem.line.tilawah": {
+    "message": "Cuando aprendes a recitar el Corán, hay clases grabadas de Tajweed y Tafseer junto a sesiones individuales en vivo."
+  },
+  "ecosystem.line.macleanup": {
+    "message": "Cuando una Mac necesita limpieza, 28 secciones numeradas te dejan mirar antes de ejecutar una."
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "Cuando un disco de Linux se llena de cachés, muestra cada ruta y hace un simulacro antes de borrar nada."
+  },
+  "ecosystem.line.waylock": {
+    "message": "Cuando un día tiene muchas paradas, las ordena y abre la ruta en Google Maps. En prueba interna; aún no se puede instalar en público."
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "Cuando una app de Capacitor necesita el inicio de sesión de Google en web, Android e iOS con una sola llamada, sin Firebase."
+  },
+  "ecosystem.line.eatthis": {
+    "message": "Cuando sabes qué nutriente te falta pero no en qué alimento está, busca por nutriente, por cómo te sientes o por la hora del día."
+  },
+  "ecosystem.line.slackvault": {
+    "message": "Cuando un mensaje de Slack tiene que durar más que el plan con el que se envió, queda una copia en un Firebase de tu equipo."
+  },
+  "ecosystem.line.smsapp": {
+    "message": "Cuando un mensaje debe llegar a muchos números de Pakistán, lo envía desde tu propio teléfono Android y tu SIM, y nada sale hasta que tú lo inicias."
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "Cuando una app guarda datos en varios lugares, una sola API cubre localStorage, IndexedDB, cookies y el almacenamiento nativo."
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "Web y Android"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "npm, pub.dev y la web"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "Extensión de navegador"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "Web, Android y Chrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "Web"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "Android, en pruebas"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "Web y navegador"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "Android y web"
+  }
+}

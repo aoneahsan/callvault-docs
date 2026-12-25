@@ -1,0 +1,77 @@
+{
+  "link.title.Get CallVault": {
+    "message": "获取 CallVault"
+  },
+  "link.title.Docs": {
+    "message": "文档"
+  },
+  "link.title.CallVault": {
+    "message": "CallVault"
+  },
+  "link.title.More": {
+    "message": "更多"
+  },
+  "link.item.label.Android app (signed APK)": {
+    "message": "Android 应用（已签名的 APK）"
+  },
+  "link.item.label.CallVault website": {
+    "message": "CallVault 网站"
+  },
+  "link.item.label.All apps": {
+    "message": "所有应用"
+  },
+  "link.item.label.Getting started": {
+    "message": "入门指南"
+  },
+  "link.item.label.User guide": {
+    "message": "用户指南"
+  },
+  "link.item.label.Architecture": {
+    "message": "架构"
+  },
+  "link.item.label.Developers": {
+    "message": "开发者"
+  },
+  "link.item.label.FAQ": {
+    "message": "常见问题"
+  },
+  "link.item.label.Pricing": {
+    "message": "价格"
+  },
+  "link.item.label.Download the APK": {
+    "message": "下载 APK"
+  },
+  "link.item.label.Privacy policy": {
+    "message": "隐私政策"
+  },
+  "link.item.label.Terms": {
+    "message": "服务条款"
+  },
+  "link.item.label.Data deletion": {
+    "message": "数据删除"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Updates": {
+    "message": "更新动态"
+  },
+  "link.item.label.Feed": {
+    "message": "订阅源"
+  },
+  "link.item.label.Sitemap": {
+    "message": "网站地图"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions 的更多产品"
+  },
+  "link.item.label.About the developer": {
+    "message": "关于开发者"
+  },
+  "link.item.label.The CallVault project page": {
+    "message": "CallVault 项目页面"
+  },
+  "copyright": {
+    "message": "CallVault——由 Zaions 团队用心打造 · © 2026 CallVault"
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "rentparty": {
+    "title": "Rent Party: o que saber antes da primeira rodada",
+    "description": "Como montar uma partida de Rent Party: quem joga em um só celular, como entra um amigo que está longe, que contas o jogo faz e como parar e continuar.",
+    "intro": "Leia isto antes de chamar todo mundo para a mesa. Montar uma partida de Rent Party dá menos trabalho do que configurar um gravador de chamadas.",
+    "sections": [
+      [
+        "O que se prepara primeiro?",
+        "Os lugares. Passe um celular de mão em mão ou deixe alguns lugares com personagens da CPU. Para começar no navegador, não precisa de conta."
+      ],
+      [
+        "Quem faz as contas?",
+        "O jogo. Ele conduz os leilões e calcula aluguéis, construções e hipotecas."
+      ],
+      [
+        "E se a noite acabar antes?",
+        "Pause. As escrituras e o dinheiro estão onde você deixou quando abrir o jogo de novo, mesmo dias depois."
+      ]
+    ]
+  },
+  "lifewell": {
+    "title": "LifeWell: por onde começar e o que dá para pular",
+    "description": "Um jeito rápido de entrar no LifeWell: comece pela página de uma pessoa, some a árvore da família depois, deixe a saúde de fora e exporte o que guardar.",
+    "intro": "O LifeWell tem mais cômodos do que você precisa no primeiro dia. Abra um e esqueça os outros.",
+    "sections": [
+      [
+        "Que página fazer primeiro?",
+        "A de alguém com quem você falou esta semana. Anote o que a pessoa disse e junte uma foto, se tiver."
+      ],
+      [
+        "É preciso preencher dados de saúde?",
+        "Não. Saúde, mente e fases da vida ficam fora do caminho até você querer."
+      ],
+      [
+        "Dá para sair levando as anotações?",
+        "Dá. Existe uma exportação, e a mesma conta abre na web e no Android."
+      ]
+    ]
+  },
+  "native-update": {
+    "title": "Native Update: em que ordem configurar",
+    "description": "Como é a primeira versão com o Native Update: escolha o SDK do seu framework, envie a uma pequena porcentagem, observe e saiba como reverter se precisar.",
+    "intro": "Se você publica um app para celular, esta é a página para ler antes da sua primeira correção a distância.",
+    "sections": [
+      [
+        "Qual é o seu SDK?",
+        "São quatro: Capacitor, React Native, Flutter e Android. No Flutter, ele atualiza imagens e configuração a distância, no Android."
+      ],
+      [
+        "Quanto cuidado a primeira versão pede?",
+        "Muito. Comece com uma pequena porcentagem de pessoas e veja o resultado antes de aumentar."
+      ],
+      [
+        "Qual é o caminho de volta?",
+        "Reverter a versão. Descubra onde fica esse botão antes de precisar dele. Ele vem no plano Free, como todos os recursos."
+      ]
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "title": "Ahsan Mahmood: como contratar o autor deste guia",
+    "description": "O que levar à primeira chamada com Ahsan Mahmood, que desenvolveu o CallVault e escreveu esta documentação, o que ele faz e o que fica com você depois.",
+    "intro": "Quem escreveu esta documentação também faz software para outras pessoas. É assim que começa.",
+    "sections": [
+      [
+        "O que levar à primeira chamada?",
+        "O problema e quem passa por ele. Ele define o escopo nessa chamada e faz o orçamento depois."
+      ],
+      [
+        "Que tipo de trabalho ele aceita?",
+        "Apps web, apps para Android e extensões de navegador, para clientes de qualquer país. Ele é desenvolvedor full-stack e mora em Lahore."
+      ],
+      [
+        "O que é seu quando ele termina?",
+        "O repositório, com o histórico. Nos trinta dias seguintes, ele corrige bugs sem cobrar."
+      ]
+    ]
+  },
+  "labflow": {
+    "title": "LabFlow: as regras que ele cobra do laboratório",
+    "description": "O que o LabFlow confere antes de um resultado sair: uma segunda aprovação, o comunicado registrado, versões guardadas e laudos que podem expirar.",
+    "intro": "Um sistema de laboratório é julgado pelo que se recusa a fazer. O LabFlow recusa algumas coisas de propósito.",
+    "sections": [
+      [
+        "O que uma pessoa sozinha não pode fazer?",
+        "Liberar um resultado. Outra pessoa precisa aprovar antes."
+      ],
+      [
+        "O que segura um resultado crítico?",
+        "A falta do registro de escalonamento. Enquanto ele não é feito, a liberação continua bloqueada."
+      ],
+      [
+        "Como uma correção aparece depois?",
+        "Como uma segunda versão. A primeira fica arquivada como foi liberada. Os laudos saem como cópias congeladas com data de validade, e você pode retirar um deles."
+      ]
+    ]
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus: três controles para começar",
+    "description": "Comece pela velocidade, pela repetição entre dois pontos e pelo volume no Video Controls Plus; depois, notas e atalhos. No Chrome, Firefox e Edge.",
+    "intro": "A extensão tem mais de quarenta atalhos. Com três controles você já aproveita de verdade.",
+    "sections": [
+      [
+        "Qual controle vem primeiro?",
+        "A velocidade. De 0,1 para um trecho difícil a 16 para um silêncio longo."
+      ],
+      [
+        "Como estudar um trecho?",
+        "Marque onde ele começa e onde termina. O vídeo repete essa parte até você deixar seguir."
+      ],
+      [
+        "E se quem fala estiver baixo demais?",
+        "Aumente o som, até 400 por cento. Quando ouvir a parte que queria, escreva uma nota, e ela guarda o momento para você."
+      ]
+    ]
+  },
+  "ztools": {
+    "title": "ZTools: como saber o que acontece com seu arquivo",
+    "description": "Antes de pôr um arquivo em uma ferramenta on-line, saiba para onde ele vai. O ZTools diz quais das suas mais de 500 ferramentas usam servidor e quais não.",
+    "intro": "Um manual deveria dizer o que a ferramenta faz com o seu arquivo. O ZTools põe isso na própria ferramenta.",
+    "sections": [
+      [
+        "Onde olhar?",
+        "Na página da própria ferramenta. Se houver um servidor no meio, está escrito lá."
+      ],
+      [
+        "E se ela não falar em servidor?",
+        "Então é uma das muitas tarefas feitas pelo navegador que você tem aberto."
+      ],
+      [
+        "Que tipos de tarefa existem?",
+        "Formatar, converter, codificar e gerar, além de coisas pequenas como um sorteador. O mesmo conjunto está no Google Play e em uma extensão do Chrome."
+      ]
+    ]
+  },
+  "windowsweep": {
+    "title": "windowsweep: leia a simulação antes da limpeza",
+    "description": "Uma primeira execução cuidadosa do windowsweep em um computador com Windows: o que a simulação mostra, que pastas ele sempre recusa e os dois jeitos de abrir.",
+    "intro": "Ferramentas de limpeza merecem desconfiança. O primeiro passo certo com o windowsweep é uma execução que não muda nada.",
+    "sections": [
+      [
+        "O que a simulação conta?",
+        "Em que caminhos uma execução real mexeria: caches de pacotes, de build, do navegador e de apps, e o que as atualizações do Windows deixaram para trás."
+      ],
+      [
+        "Que pastas ficam fora do alcance?",
+        "Seus documentos, suas credenciais salvas e os perfis do navegador."
+      ],
+      [
+        "Como iniciar?",
+        "Com npx no terminal, ou pelo app para computador, se preferir clicar. Os seus arquivos grandes ou antigos, quem escolhe é você."
+      ]
+    ]
+  },
+  "achat": {
+    "title": "AchatAI: escolha como podem chegar até você",
+    "description": "Os três jeitos de alguém encontrar você no AchatAI, quando uma sala anônima é melhor e o que acontece com uma mensagem enviada enquanto você está off-line.",
+    "intro": "Configurar um app de mensagens começa por uma decisão: quem pode escrever para você e como essa pessoa encontra você.",
+    "sections": [
+      [
+        "Que entrada compartilhar?",
+        "Um nome de usuário para quem você vai ver de novo, um link de convite para uma pessoa só, um QR code quando estão cara a cara."
+      ],
+      [
+        "Quando uma sala anônima é melhor?",
+        "Quando ninguém quer se cadastrar. Ela abre sem conta."
+      ],
+      [
+        "E se você estava off-line?",
+        "As mensagens ficam guardadas até você voltar. Conversas privadas, grupos e comunidades estão na mesma lista."
+      ]
+    ]
+  },
+  "clearhire": {
+    "title": "ClearHire: o que é público e o que não é",
+    "description": "Como usar o ClearHire sem mostrar mais do que pretende: o que fica oculto, o que uma empresa confirma e os arquivos que você pode levar a outros sites.",
+    "intro": "A primeira pergunta a um site de carreira é quem pode ler a sua página. No ClearHire, no começo, ninguém.",
+    "sections": [
+      [
+        "Quando algo fica público?",
+        "Quando você publica um perfil ou um link do currículo, e não antes."
+      ],
+      [
+        "O que a confirmação de uma empresa cobre?",
+        "Empresa, cargo e datas de um emprego. Ela aparece ao lado desse emprego."
+      ],
+      [
+        "Dá para usar o currículo em outro lugar?",
+        "Dá. Exporte em PDF ou DOCX. As ferramentas gratuitas, como a calculadora de salário, funcionam mesmo que você não publique."
+      ]
+    ]
+  },
+  "netcage": {
+    "title": "NetCage: sua primeira regra e os limites do app",
+    "description": "Crie a primeira regra do NetCage para um app do Android, dê a ela um horário com um perfil e saiba o que ele não faz: bloquear anúncios nem ler o tráfego.",
+    "intro": "O NetCage faz uma coisa só no Android, e por isso o manual pode ser curto.",
+    "sections": [
+      [
+        "Qual é uma boa primeira regra?",
+        "Um app que você nunca precisa on-line. Escolha Wi-Fi, dados móveis ou os dois, e confira se todo o resto continua carregando."
+      ],
+      [
+        "Quando criar um perfil?",
+        "Quando a regra tem horário. Um perfil pode reunir vários apps e ligar por dia e hora."
+      ],
+      [
+        "O que ele não faz?",
+        "Bloquear anúncios nem olhar dentro do tráfego. Ele conhece o endereço e a porta, e só."
+      ]
+    ]
+  },
+  "habitforge": {
+    "title": "HabitForge: como ler a corda que ele desenha",
+    "description": "O que significa a corda do HabitForge: como um registro muda a corda, como é uma falha e onde entram os desafios e a classificação se você quiser companhia.",
+    "intro": "A maioria dos apps de hábitos mostra um número. O HabitForge mostra uma corda, então ajuda saber como se lê.",
+    "sections": [
+      [
+        "O que quer dizer uma parte grossa?",
+        "Registros, um depois do outro. Cada um acrescenta um pouco."
+      ],
+      [
+        "O que quer dizer uma parte desfiada?",
+        "Que você parou ali por um tempo. O que tinha construído antes continua na corda."
+      ],
+      [
+        "Outras pessoas veem?",
+        "Você pode convidar amigos para um desafio, e há uma classificação da qual dá para sair. A mesma conta funciona na web e no Android."
+      ]
+    ]
+  },
+  "empora": {
+    "title": "Empora: que módulos da loja ligar primeiro",
+    "description": "A primeira hora com o plugin Empora para WooCommerce: comece pelos módulos gratuitos, deixe o resto desligado e veja para que serve o painel na web.",
+    "intro": "Um plugin com muitos módulos pode ser demais de uma vez. Ligue dois e olhe para a sua loja.",
+    "sections": [
+      [
+        "Quais dois?",
+        "Filtros e comparação de produtos formam uma boa dupla, e são gratuitos. As listas de desejos também."
+      ],
+      [
+        "E os módulos que você não usa?",
+        "Deixe desligados. Cada um tem o próprio botão."
+      ],
+      [
+        "Quando o painel é necessário?",
+        "Quando você tem uma licença para administrar ou uma loja para conectar. Sem licença, os módulos gratuitos continuam funcionando."
+      ]
+    ]
+  },
+  "trizlink": {
+    "title": "Trizlink: links que mudam depois de impressos",
+    "description": "Como usar um link curto do Trizlink no papel: escolha o final, imprima o QR code, mude o destino depois e leia a contagem de cliques com cautela.",
+    "intro": "Imprima um link e não há mais volta. Com o Trizlink, a única coisa que não muda é o endereço.",
+    "sections": [
+      [
+        "O que decidir antes de imprimir?",
+        "As palavras do final. O endereço fica, então escolha algumas de que você ainda vai gostar."
+      ],
+      [
+        "O que pode mudar depois?",
+        "Para onde o link leva. O QR code do cartaz não precisa ser impresso de novo."
+      ],
+      [
+        "A contagem de cliques é exata?",
+        "Ela é aproximada, então leia como tendência. Para vários links de uma vez, junte tudo em uma página de bio. Usar é de graça."
+      ]
+    ]
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal: como se preparar para a consulta",
+    "description": "Use o PregnancyPal para se preparar para a consulta: junte perguntas quando surgirem, guarde consultas e remédios em um registro e escolha o que seu par vê.",
+    "intro": "A consulta é curta. Escrever um pouco antes faz ela render.",
+    "sections": [
+      [
+        "O que anotar entre uma consulta e outra?",
+        "Qualquer pergunta, na hora em que surgir. Há uma lista para o médico."
+      ],
+      [
+        "O que mais você vai querer à mão?",
+        "Os remédios e as consultas anteriores, e os chutes quando começarem. Tudo fica em um registro que continua depois do nascimento."
+      ],
+      [
+        "Ele substitui a consulta?",
+        "Não. Ele faz sugestões, e a orientação vem do seu médico. Seu par só vê o que você compartilha."
+      ]
+    ]
+  },
+  "tilawah": {
+    "title": "Tilawah: como se encaixam os cursos e as aulas",
+    "description": "Como é aprender no Tilawah: cursos gravados de Tajweed e Tafseer para estudar por conta própria, recitação individual com um professor e perfis para crianças.",
+    "intro": "O Tilawah tem duas metades, e fica mais fácil começar quando você sabe qual delas quer.",
+    "sections": [
+      [
+        "O que dá para fazer por conta própria?",
+        "Um curso gravado de Tajweed ou Tafseer. Ele lembra até onde você foi."
+      ],
+      [
+        "Quando é preciso um professor?",
+        "Quando você quer que alguém ouça a sua recitação. Você reserva uma sessão individual, e o horário que aparece é o seu."
+      ],
+      [
+        "Como uma criança entra?",
+        "Pela mãe ou pelo pai, que cuida do perfil."
+      ]
+    ]
+  },
+  "macleanup": {
+    "title": "macleanup: como escolher uma seção entre 28",
+    "description": "Rode uma seção do macleanup por vez no seu Mac: leia o que ela remove, teste a simulação e descubra quais usam o Lixo e quais apagam de vez.",
+    "intro": "Ninguém deveria fazer 28 limpezas de uma vez. O macleanup numera todas para você fazer uma.",
+    "sections": [
+      [
+        "Como escolher?",
+        "Leia a descrição da seção e depois inicie como simulação. Nesse modo nada é apagado."
+      ],
+      [
+        "Dá para desfazer?",
+        "Às vezes. Algumas seções usam o Lixo, e outras removem os arquivos de vez. A descrição diz qual é qual."
+      ],
+      [
+        "Ele vai pegar você de surpresa?",
+        "Ele pergunta antes de apagar, a não ser que você diga para não perguntar. A linha de comando é aberta, com licença MIT."
+      ]
+    ]
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup: primeiro a análise, depois o recibo",
+    "description": "A ordem segura para o linux-cleanup: análise, simulação, execução real e o recibo dela. Com os três jeitos de instalar e o que ele mantém em segredo.",
+    "intro": "São quatro passos, e só um deles apaga alguma coisa.",
+    "sections": [
+      [
+        "Que passos são seguros?",
+        "A análise e a simulação. As duas listam os caminhos de cache e não mexem neles."
+      ],
+      [
+        "O que o terceiro passo deixa com você?",
+        "Um recibo, se você usa o app para computador. Guarde até ter certeza de que nada faz falta."
+      ],
+      [
+        "Como instalar?",
+        "Pelo AppImage, pelo .deb ou pelo comando npx. Em qualquer um deles, os nomes dos seus arquivos ficam no computador."
+      ]
+    ]
+  },
+  "waylock": {
+    "title": "Waylock: o que funciona hoje e o que está previsto",
+    "description": "A situação do Waylock, um planejador de paradas para Android em teste interno: o que ele já faz, o que está só previsto e os guias que você já pode ler.",
+    "intro": "O manual de um app inacabado precisa ter cuidado com os tempos verbais. Este usa dois.",
+    "sections": [
+      [
+        "O que funciona agora?",
+        "Pôr as paradas do dia em ordem e abrir o resultado como rota no Google Maps."
+      ],
+      [
+        "O que está previsto?",
+        "Um jeito de fixar uma parada no lugar e ajuda depois de uma curva errada: voltar à sua rota ou pegar uma nova."
+      ],
+      [
+        "Quem pode usar?",
+        "Quem está no teste interno. Todos os outros podem ler os guias."
+      ]
+    ]
+  },
+  "capacitor-auth-manager": {
+    "title": "Capacitor Auth Manager: confira antes de instalar",
+    "description": "Três coisas para conferir antes de pôr o Capacitor Auth Manager em um app: as plataformas em que você publica, o provedor de que precisa e se usa Firebase.",
+    "intro": "Cinco minutos de leitura podem evitar que você instale o pacote de login errado. Confira três coisas.",
+    "sections": [
+      [
+        "Onde o seu app roda?",
+        "A mesma chamada cobre a web, o Android e o iOS."
+      ],
+      [
+        "De que provedor você precisa?",
+        "Se for o Google, siga em frente. A versão 4 não tem nenhum outro ligado."
+      ],
+      [
+        "Você usa Firebase?",
+        "Pode usar, mas o pacote não pede que você o adicione."
+      ]
+    ]
+  },
+  "eatthis": {
+    "title": "Eat This: três jeitos de procurar comida",
+    "description": "As três buscas do Eat This, por nutriente, por como você se sente e por hora do dia, como ler uma porção e quando o app manda você ao médico.",
+    "intro": "Dá para fazer a mesma pergunta ao Eat This de três jeitos. Qual funciona depende do que você sabe.",
+    "sections": [
+      [
+        "Você sabe o nutriente?",
+        "Procure pelo nome. Cada alimento mostra o que uma porção oferece."
+      ],
+      [
+        "Só sabe como está se sentindo?",
+        "Procure por isso, ou pela hora do dia. Olhe a opção barata se o dinheiro estiver curto."
+      ],
+      [
+        "A pergunta é médica?",
+        "O app avisa e manda você a um médico."
+      ]
+    ]
+  },
+  "slackvault": {
+    "title": "SlackVault: do que precisa e para onde vai a cópia",
+    "description": "O que ter pronto antes de configurar o SlackVault: um projeto do Firebase da sua equipe, acesso só de leitura ao Slack e um navegador que fique aberto.",
+    "intro": "O SlackVault copia um espaço de trabalho que você tem para um lugar que é seu. Prepare o lugar primeiro.",
+    "sections": [
+      [
+        "Do que você precisa?",
+        "De um projeto do Firebase que seja da equipe. O arquivo é gravado lá."
+      ],
+      [
+        "O que ele pede ao Slack?",
+        "Permissão para ler. Ele não pede nada que possa mudar uma mensagem."
+      ],
+      [
+        "Como ele se mantém em dia?",
+        "Ele sincroniza a cada 15 minutos enquanto um navegador o mantém aberto. Também dá para importar uma exportação oficial do Slack, e o arquivo pode ser exportado em quatro formatos."
+      ]
+    ]
+  },
+  "smsapp": {
+    "title": "SMS App: monte o envio, confira e libere",
+    "description": "Como sai um SMS em massa pelo SMS App: junte números dos contatos, de um CSV ou à mão, confira o envio, libere e pause o celular se precisar.",
+    "intro": "Uma mensagem para centenas de pessoas não tem volta. Os passos que importam são os de antes do envio.",
+    "sections": [
+      [
+        "O que vai em um envio?",
+        "Uma mensagem e uma lista de números de celular do Paquistão. Pegue dos contatos, carregue um arquivo CSV ou digite."
+      ],
+      [
+        "Quando ele começa?",
+        "Quando você libera. Até lá, dá para revisar."
+      ],
+      [
+        "E enquanto ele roda?",
+        "O seu celular envia com intervalos entre as mensagens. Você pode pausar, continuar ou cancelar, e há um painel na web."
+      ]
+    ]
+  },
+  "strata-storage": {
+    "title": "Strata Storage: o que guardar em cada camada",
+    "description": "Como escolher uma camada no Strata Storage: o navegador para as preferências, Keychain ou Keystore para os segredos e uma só interface no seu código.",
+    "intro": "Esta documentação usa o armazenamento do navegador, como a maioria dos sites. Um app costuma precisar de mais de um tipo, e é aí que um pacote ajuda.",
+    "sections": [
+      [
+        "Para onde vão as preferências?",
+        "Para o localStorage, o IndexedDB ou um cookie. Você chama a mesma interface para cada um."
+      ],
+      [
+        "Para onde vão os segredos?",
+        "Para o Keychain, no iOS. No Android, eles são criptografados com uma chave do Keystore."
+      ],
+      [
+        "O que vem junto?",
+        "Nenhum outro pacote. Ele roda na web, no iOS e no Android."
+      ]
+    ]
+  }
+}

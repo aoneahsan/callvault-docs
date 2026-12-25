@@ -1,0 +1,77 @@
+{
+  "link.title.Get CallVault": {
+    "message": "Установить CallVault"
+  },
+  "link.title.Docs": {
+    "message": "Документация"
+  },
+  "link.title.CallVault": {
+    "message": "CallVault"
+  },
+  "link.title.More": {
+    "message": "Ещё"
+  },
+  "link.item.label.Android app (signed APK)": {
+    "message": "Приложение для Android (подписанный APK)"
+  },
+  "link.item.label.CallVault website": {
+    "message": "Сайт CallVault"
+  },
+  "link.item.label.All apps": {
+    "message": "Все приложения"
+  },
+  "link.item.label.Getting started": {
+    "message": "Начало работы"
+  },
+  "link.item.label.User guide": {
+    "message": "Руководство пользователя"
+  },
+  "link.item.label.Architecture": {
+    "message": "Архитектура"
+  },
+  "link.item.label.Developers": {
+    "message": "Разработчикам"
+  },
+  "link.item.label.FAQ": {
+    "message": "Вопросы и ответы"
+  },
+  "link.item.label.Pricing": {
+    "message": "Цены"
+  },
+  "link.item.label.Download the APK": {
+    "message": "Скачать APK"
+  },
+  "link.item.label.Privacy policy": {
+    "message": "Политика конфиденциальности"
+  },
+  "link.item.label.Terms": {
+    "message": "Условия"
+  },
+  "link.item.label.Data deletion": {
+    "message": "Удаление данных"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Updates": {
+    "message": "Обновления"
+  },
+  "link.item.label.Feed": {
+    "message": "Лента"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Карта сайта"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Другие продукты Zaions"
+  },
+  "link.item.label.About the developer": {
+    "message": "О разработчике"
+  },
+  "link.item.label.The CallVault project page": {
+    "message": "Страница проекта CallVault"
+  },
+  "copyright": {
+    "message": "CallVault — сделано с любовью командой Zaions · © 2026 CallVault"
+  }
+}

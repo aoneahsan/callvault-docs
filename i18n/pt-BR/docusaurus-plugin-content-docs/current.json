@@ -1,0 +1,59 @@
+{
+  "version.label": {
+    "message": "Próxima"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "Primeiros passos"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.title": {
+    "message": "Primeiros passos"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "Instale o CallVault com o APK assinado, conceda as permissões que a Configuração de captura pede e leia o aviso sobre a lei de gravação de chamadas antes da primeira chamada."
+  },
+  "sidebar.docsSidebar.category.User guide": {
+    "message": "Guia do usuário"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.title": {
+    "message": "Guia do usuário: gravação, backup e mais"
+  },
+  "sidebar.docsSidebar.category.User guide.link.generated-index.description": {
+    "message": "Tudo o que você pode fazer com o CallVault no celular e no app web: gravação, reprodução, busca e favoritos, backup privado, planos, perfil e exclusão."
+  },
+  "sidebar.docsSidebar.category.Admin guide": {
+    "message": "Guia de administração"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.title": {
+    "message": "Guia de administração: painel, funções e usuários"
+  },
+  "sidebar.docsSidebar.category.Admin guide.link.generated-index.description": {
+    "message": "Como administrar o CallVault: o painel web de administração, como as funções são concedidas, planos e versões, e como gerenciar os usuários e os dados deles."
+  },
+  "sidebar.docsSidebar.category.Architecture": {
+    "message": "Arquitetura"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.title": {
+    "message": "Como o CallVault é feito"
+  },
+  "sidebar.docsSidebar.category.Architecture.link.generated-index.description": {
+    "message": "Como o CallVault é feito: o pipeline de sincronização que faz o backup de cada faixa, o banco de dados do próprio celular, os limites de segurança e privacidade e a divisão entre web e nativo."
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "Desenvolvedores"
+  },
+  "sidebar.docsSidebar.category.Moving to CallVault": {
+    "message": "Migrar para o CallVault"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "White-label e licenciamento"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ": {
+    "message": "Referência e perguntas frequentes"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.title": {
+    "message": "Referência e perguntas frequentes"
+  },
+  "sidebar.docsSidebar.category.Reference & FAQ.link.generated-index.description": {
+    "message": "Solução de problemas com gravações perdidas, a outra pessoa muito baixa, backups e login, além de respostas diretas às perguntas mais comuns sobre o CallVault."
+  }
+}

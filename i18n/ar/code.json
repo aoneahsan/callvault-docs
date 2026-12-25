@@ -1,0 +1,782 @@
+{
+  "about.journey.2026-06-22": {
+    "message": "يبدأ العمل. يضم اليوم الأول تطبيق Flutter والخلفية المستضافة وأول محرك التقاط أصلي، يسجّل عبر مسار الميكروفون ويستورد من مجلد مسجّل آخر."
+  },
+  "about.journey.2026-06-22.link": {
+    "message": "تسجيل مكالماتك"
+  },
+  "about.journey.2026-06-23": {
+    "message": "أدوار يتحقق منها الخادم، ووظائف خادم مدقَّقة، وأول لوحة إدارة على الويب."
+  },
+  "about.journey.2026-06-23.link": {
+    "message": "الأدوار والوصول"
+  },
+  "about.journey.2026-07-22": {
+    "message": "الإصدار 1.2.0، وافتتاح هذه الوثائق على الإنترنت."
+  },
+  "about.journey.2026-07-22.link": {
+    "message": "سجل التغييرات"
+  },
+  "about.journey.2026-09-17": {
+    "message": "تنطلق الخلفية: النسخ الاحتياطي كملفات خاصة، وخطط Free وPro وFamily."
+  },
+  "about.journey.2026-09-17.link": {
+    "message": "الخطط وFamily"
+  },
+  "about.journey.2026-09-23": {
+    "message": "يصل أول ملف APK موقّع إلى صفحة الإصدارات: v1.3.0، وهو إصدار تجريبي لاختبار الأجهزة، مع ملف SHA256SUMS الخاص به."
+  },
+  "about.journey.2026-09-23.link": {
+    "message": "تثبيت CallVault"
+  },
+  "about.journey.2026-09-26": {
+    "message": "يحمل v1.4.0 شعار CallVault الحرفي، حرف C يحتضن حرف V مع نقطة تسجيل مرجانية، ويحل محل 1.3.0 كإصدار تجريبي."
+  },
+  "about.journey.2026-09-26.link": {
+    "message": "سجل التغييرات"
+  },
+  "about.journey.2026-10-29": {
+    "message": "خطط مدفوعة عند الطلب، مع مسؤول يؤكد الدفع وتسجيل كل منح في سجل التدقيق."
+  },
+  "about.journey.2026-10-29.link": {
+    "message": "الخطط والإصدارات"
+  },
+  "about.journey.2026-11-07": {
+    "message": "افتتاح أدلة المقارنة، دليل للانتقال من كل واحد من 11 مسجّلًا آخر."
+  },
+  "about.journey.2026-11-07.link": {
+    "message": "الانتقال من مسجّل آخر"
+  },
+  "about.journey.2026-11-13": {
+    "message": "يمكن للشركات ترخيص CallVault باسمها."
+  },
+  "about.journey.2026-11-13.link": {
+    "message": "العلامة البيضاء"
+  },
+  "about.journey.2026-11-22": {
+    "message": "تنطلق المنصة المفتوحة: واجهة API للقراءة فقط، وربط لمساعدي الذكاء الاصطناعي، وإشعارات Webhook، وتسجيل الدخول بخطوتين."
+  },
+  "about.journey.2026-11-22.link": {
+    "message": "CallVault للمطوّرين"
+  },
+  "about.journey.2026-12-18": {
+    "message": "إعادة كتابة الصفحة الرئيسية لهذه الوثائق مع مسار «ابدأ من هنا» والأدلة الأكثر قراءة، بجانب «المزيد من Zaions»."
+  },
+  "about.built.1": {
+    "message": "قاعدة شيفرة واحدة، ومسجّل أصلي"
+  },
+  "about.built.1.body": {
+    "message": "يبني Flutter تطبيق Android ومكتبة الويب من قاعدة شيفرة واحدة. أما المسجّل نفسه فمكتوب بلغة Kotlin الأصلية، حيث يتيح Android حالة المكالمة والميكروفون."
+  },
+  "about.built.2": {
+    "message": "الهاتف هو المرجع"
+  },
+  "about.built.2.body": {
+    "message": "تحفظ قاعدة بيانات SQLite على الهاتف كل تسجيل، فتعمل المكتبة دون اتصال، ولا تُزال أي نسخة من الهاتف قبل مزامنتها والتحقق من مجموعها الاختباري."
+  },
+  "about.built.3": {
+    "message": "ملفات خاصة، وصفوف محصورة بمالكها"
+  },
+  "about.built.3.body": {
+    "message": "يُخزَّن الصوت المنسوخ احتياطيًا كملفات خاصة لا يُوصل إليها إلا عبر وظائف خادم تتطلب تسجيل الدخول. وكل تسجيل ملك للحساب الذي أجراه."
+  },
+  "about.built.4": {
+    "message": "وثائق تذكر الحدود"
+  },
+  "about.built.4.body": {
+    "message": "تبيّن هذه الصفحات أين يتوقف الالتقاط على الهاتف، وأنه لا يوجد تشفير من طرف إلى طرف، وأن المسؤول يمكنه الوصول إلى الصوت المنسوخ احتياطيًا."
+  },
+  "about.built.5": {
+    "message": "لا إعلانات من جهات خارجية"
+  },
+  "about.built.5.body": {
+    "message": "تحصي التحليلات الشاشات والميزات ولا تتلقى أبدًا التسجيلات أو الملاحظات أو الأرقام أو الأسماء."
+  },
+  "about.built.6": {
+    "message": "يصدر خارج Google Play"
+  },
+  "about.built.6.body": {
+    "message": "ملف APK موقّع مع ملف SHA256SUMS، ومحدِّث يتحقق من شهادة التوقيع قبل أن يثبّت Android أي شيء."
+  },
+  "about.more.1": {
+    "message": "المزيد من Zaions"
+  },
+  "about.more.1.line": {
+    "message": "المنتجات الأخرى التي يطوّرها، سطر لكل منها."
+  },
+  "about.more.2": {
+    "message": "مشاريعه على ⁨aoneahsan.com⁩"
+  },
+  "about.more.2.line": {
+    "message": "كل منتج مع صفحته الخاصة."
+  },
+  "about.more.3": {
+    "message": "صفحة مشروع CallVault"
+  },
+  "about.more.3.line": {
+    "message": "CallVault في معرض أعماله."
+  },
+  "about.more.4": {
+    "message": "zaions.com"
+  },
+  "about.more.4.line": {
+    "message": "حيث تُنشر منتجاته."
+  },
+  "about.more.5": {
+    "message": "GitHub"
+  },
+  "about.more.5.line": {
+    "message": "بما في ذلك الشيفرة المصدرية لهذا الموقع وإصدارات APK."
+  },
+  "about.more.6": {
+    "message": "LinkedIn"
+  },
+  "about.more.6.line": {
+    "message": "ملفه الشخصي."
+  },
+  "about.title": {
+    "message": "عن مطوّر CallVault: ‏Ahsan Mahmood"
+  },
+  "about.description": {
+    "message": "من يكتب CallVault وهذه الوثائق: ‏Ahsan Mahmood في Zaions. لماذا طوّره، ومحطاته منذ يونيو 2026 مع صفحات كل منها، وكيف يُبنى."
+  },
+  "docs.name": {
+    "message": "وثائق CallVault"
+  },
+  "about.kicker": {
+    "message": "عن المطوّر"
+  },
+  "about.heading": {
+    "message": "من تطوير Ahsan Mahmood"
+  },
+  "about.p1": {
+    "message": "يكتب CallVault وهذه الوثائق Ahsan Mahmood (‏aoneahsan)، الذي ينشر منتجاته تحت اسم Zaions. طوّر CallVault ليتمكن الناس من الاحتفاظ بمكالماتهم الهاتفية على هاتف صادق بشأن ما يمكنه سماعه."
+  },
+  "about.p2": {
+    "message": "إذا كنت تقرر ما إذا كان يمكنك ائتمان تطبيق على مكالماتك، فهذه الصفحة تذكر من طوّره، ولماذا، وما الذي تغيّر وفي أي يوم."
+  },
+  "about.visit": {
+    "message": "زيارة معرض أعمال Ahsan"
+  },
+  "about.zaions": {
+    "message": "‏Zaions، حيث تُنشر منتجاته"
+  },
+  "about.vision": {
+    "message": "لماذا وُجد CallVault"
+  },
+  "about.p3": {
+    "message": "يسجّل الناس مكالماتهم الهاتفية لأسبابهم الخاصة. بعضهم يريد سجلًا للأمان. وآخرون يريدون فقط الاحتفاظ بمكالمة، كما قد تحتفظ بمكالمة رائعة مع والدك. أراد Ahsan تطبيقًا واحدًا يفعل ذلك لأي من هذه الأسباب، ولخّص الهدف في سطر واحد: «الهدف هو تقديم منتج يعمل للمستخدمين النهائيين»."
+  },
+  "about.p4": {
+    "message": "لهذا السبب تطيل هذه الوثائق الحديث عما يمكن أن يصل إلى هاتفك وما لا يمكن، ولهذا ينتهي قسم {link1} بمكالمة تجريبية واحدة، ولهذا تبقى التسجيلات على الهاتف إلى أن تفعّل {link2}."
+  },
+  "about.p4.link1": {
+    "message": "البدء"
+  },
+  "about.p4.link2": {
+    "message": "النسخ الاحتياطي السحابي الخاص"
+  },
+  "about.p5": {
+    "message": "مَن تسجّل مكالمته وموافقة مَن تحتاج إليها مسألتان يحسمهما الشخص الذي يسجّل، بموجب القانون حيث هو. لا يعلن CallVault التسجيل للشخص الآخر. هذه معلومات عامة وليست استشارة قانونية؛ راجع {link1}."
+  },
+  "about.p5.link1": {
+    "message": "قانون تسجيل المكالمات"
+  },
+  "about.journey": {
+    "message": "المسيرة حتى الآن"
+  },
+  "about.p6": {
+    "message": "التواريخ مقروءة من سجل مستودعات CallVault و{link1} و{link2}. وما تعذّر تحديد تاريخه لم يُذكر."
+  },
+  "about.p6.link1": {
+    "message": "سجل التغييرات"
+  },
+  "about.p6.link2": {
+    "message": "إصدارات GitHub ↗"
+  },
+  "about.built": {
+    "message": "كيف بُني CallVault"
+  },
+  "about.p7": {
+    "message": "مكان حفظ الصوت ومن يمكنه الوصول إليه في صفحة {link1}، والحالات التي تمر بها النسخة الاحتياطية في صفحة {link2}."
+  },
+  "about.p7.link1": {
+    "message": "الأمان والخصوصية"
+  },
+  "about.p7.link2": {
+    "message": "مسار المزامنة"
+  },
+  "about.more": {
+    "message": "المزيد من Ahsan وZaions"
+  },
+  "about.contact": {
+    "message": "التواصل"
+  },
+  "about.p8": {
+    "message": "للإبلاغ عن عطل أو طلب ميزة، تُستخدم {link1}. وتُرسل أسئلة الخصوصية وطلبات البيانات إلى العنوان الوارد في {link2}، وتجيب صفحة {link3} أولًا عن معظم مشكلات التسجيل والنسخ الاحتياطي."
+  },
+  "about.p8.link1": {
+    "message": "صفحة الطلبات على ⁨aoneahsan.com⁩ ↗"
+  },
+  "about.p8.link2": {
+    "message": "سياسة الخصوصية ↗"
+  },
+  "about.p8.link3": {
+    "message": "استكشاف المشكلات وحلها"
+  },
+  "about.p9": {
+    "message": "آخر تحديث {date}"
+  },
+  "apps.apk.name": {
+    "message": "تطبيق Android (ملف APK موقّع)"
+  },
+  "apps.apk.title": {
+    "message": "على هاتف Android لديك"
+  },
+  "apps.apk.text": {
+    "message": "يسجّل مكالماتك أنت ويحتفظ بها على الهاتف. ملف APK موقّع من صفحة الإصدارات (إصدار مبكر)، وليس من Google Play."
+  },
+  "apps.apk.cta": {
+    "message": "تنزيل ملف APK"
+  },
+  "apps.web.name": {
+    "message": "موقع CallVault"
+  },
+  "apps.web.title": {
+    "message": "في متصفحك"
+  },
+  "apps.web.text": {
+    "message": "مكتبة الويب الخاصة بك: التسجيلات التي اخترت نسخها احتياطيًا فقط، ولا شيء سواها."
+  },
+  "apps.web.cta": {
+    "message": "فتح الموقع"
+  },
+  "apps.docs.name": {
+    "message": "الوثائق"
+  },
+  "apps.docs.title": {
+    "message": "هذه الوثائق"
+  },
+  "apps.docs.text": {
+    "message": "التسجيل والنسخ الاحتياطي والخصوصية، والإجابات التي يسأل عنها الناس أولًا."
+  },
+  "apps.docs.cta": {
+    "message": "قراءة الوثائق"
+  },
+  "apps.title": {
+    "message": "الحصول على CallVault"
+  },
+  "apps.description": {
+    "message": "كل مكان يصدر فيه CallVault: تطبيق Android كملف APK موقّع تثبّته بنفسك، والموقع بمكتبة الويب التي تُفتح بعد تسجيل الدخول، وهذه الوثائق."
+  },
+  "apps.lead": {
+    "message": "التسجيل على هاتف Android، والرجوع إلى المكالمات من مكتبة الويب، وهذه الوثائق على بُعد علامة تبويب."
+  },
+  "apps.here": {
+    "message": "أنت تقرؤها الآن"
+  },
+  "ecosystem.view.grid": {
+    "message": "بطاقات"
+  },
+  "ecosystem.view.list": {
+    "message": "قائمة"
+  },
+  "ecosystem.view.table": {
+    "message": "جدول"
+  },
+  "ecosystem.details": {
+    "message": "التفاصيل"
+  },
+  "ecosystem.detailsAbout": {
+    "message": "عن ⁨{name}⁩"
+  },
+  "ecosystem.column.product": {
+    "message": "المنتج"
+  },
+  "ecosystem.column.line": {
+    "message": "أين يفيد"
+  },
+  "ecosystem.column.runsOn": {
+    "message": "يعمل على"
+  },
+  "ecosystem.column.links": {
+    "message": "الروابط"
+  },
+  "ecosystem.page.title": {
+    "message": "المزيد من Zaions: تطبيقات من Ahsan Mahmood"
+  },
+  "ecosystem.page.description": {
+    "message": "المنتجات الأخرى التي يطوّرها Ahsan Mahmood تحت اسم Zaions، وعددها {others}، من أدوات Android وتطبيقات الويب إلى حزم المطوّرين، كل منها مع المشكلة التي ينطلق منها ورابط."
+  },
+  "ecosystem.title": {
+    "message": "المزيد من Zaions"
+  },
+  "ecosystem.page.lede": {
+    "message": "تغطي هذه الوثائق CallVault، وهو واحد من منتجات عددها {count} يطوّرها Ahsan Mahmood وينشرها تحت اسم Zaions. وفيما يلي المنتجات الأخرى، وعددها {others}، يوصف كل منها بالمشكلة التي ينطلق منها. وهي تطبيقات مستقلة بحساباتها الخاصة، ولا يمكن لأي منها قراءة تسجيلاتك في CallVault."
+  },
+  "ecosystem.views": {
+    "message": "طريقة عرض المنتجات"
+  },
+  "ecosystem.page.builtBy": {
+    "message": "طوّرها {ahsan} وتنشرها {zaions}. آخر تحديث {date}."
+  },
+  "feed.title": {
+    "message": "خلاصة تحديثات CallVault"
+  },
+  "feed.description": {
+    "message": "كل ملاحظات إصدار وكل إعلان من CallVault، الأحدث أولًا، مع خلاصتي RSS وAtom اللتين يمكن لقارئ الخلاصات متابعتهما لمعرفة وقت صدور نسخة جديدة."
+  },
+  "feed.heading": {
+    "message": "الخلاصة"
+  },
+  "sitemap.updates": {
+    "message": "التحديثات"
+  },
+  "sitemap.title": {
+    "message": "خريطة موقع وثائق CallVault"
+  },
+  "sitemap.description": {
+    "message": "كل صفحة وتحديث في وثائق CallVault ضمن قائمة واحدة: البدء، ودليلا المستخدم والإدارة، والبنية، والمطوّرون، والمقارنات، والإصدارات."
+  },
+  "sitemap.heading": {
+    "message": "خريطة الموقع"
+  },
+  "sitemap.filter": {
+    "message": "تصفية الصفحات"
+  },
+  "sitemap.none": {
+    "message": "لا توجد صفحات تطابق «{query}»."
+  },
+  "ecosystem.docs": {
+    "message": "قراءة وثائقه"
+  },
+  "ecosystem.newTab": {
+    "message": "(يفتح في علامة تبويب جديدة)"
+  },
+  "ecosystem.checked": {
+    "message": "يعمل على: {runsOn}. تم التحقق من ذلك على صفحاته في {date}."
+  },
+  "ecosystem.backToAll": {
+    "message": "كل منتجات Zaions"
+  },
+  "ecosystem.nextProduct": {
+    "message": "التالي: ⁨{name}⁩"
+  },
+  "ecosystem.play": {
+    "message": "تحريك المنتجات"
+  },
+  "ecosystem.pause": {
+    "message": "إيقاف حركة المنتجات"
+  },
+  "ecosystem.note": {
+    "message": "تطبيقات أخرى من Ahsan Mahmood. كل منها منتج مستقل بحسابه الخاص، ولا يمكن لأي منها قراءة تسجيلاتك في CallVault."
+  },
+  "ecosystem.position": {
+    "message": "{n} من {total}"
+  },
+  "ecosystem.previous": {
+    "message": "المنتج السابق"
+  },
+  "ecosystem.next": {
+    "message": "المنتج التالي"
+  },
+  "ecosystem.all": {
+    "message": "عرض كل منتجات Zaions"
+  },
+  "ecosystem.visit": {
+    "message": "زيارة ⁨{name}⁩"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "تعطّلت هذه الصفحة."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "التمرير إلى الأعلى"
+  },
+  "theme.blog.archive.title": {
+    "message": "الأرشيف"
+  },
+  "theme.blog.archive.description": {
+    "message": "الأرشيف"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "التنقل في صفحات قائمة المدونة"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "منشورات أحدث"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "منشورات أقدم"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "التنقل بين منشورات المدونة"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "منشور أحدث"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "منشور أقدم"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "عرض كل الوسوم"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "وضع النظام"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "الوضع الفاتح"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "الوضع الداكن"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "التبديل بين الوضعين الداكن والفاتح (الحالي: {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسار التنقل"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "صفحات الوثائق"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "السابق"
+  },
+  "theme.docs.paginator.next": {
+    "message": "التالي"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "لا توجد صفحات موسومة|صفحة واحدة موسومة|صفحتان موسومتان|{count} صفحات موسومة|{count} صفحة موسومة|{count} صفحة موسومة"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} بالوسم «{tagName}»"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "الإصدار: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "هذه وثائق غير منشورة بعد للإصدار {versionLabel} من {siteTitle}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "هذه وثائق {siteTitle} للإصدار {versionLabel}، الذي لم يعد يخضع لصيانة نشطة."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "للاطلاع على أحدث الوثائق، راجع {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "أحدث إصدار"
+  },
+  "theme.common.editThisPage": {
+    "message": "تعديل هذه الصفحة"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " في {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " بواسطة {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخر تحديث{atDate}{byUser}"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "رابط مباشر إلى {heading}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "الإصدارات"
+  },
+  "theme.NotFound.title": {
+    "message": "لم يتم العثور على الصفحة"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "الوسوم:"
+  },
+  "theme.admonition.caution": {
+    "message": "تنبيه"
+  },
+  "theme.admonition.danger": {
+    "message": "خطر"
+  },
+  "theme.admonition.info": {
+    "message": "معلومة"
+  },
+  "theme.admonition.note": {
+    "message": "ملاحظة"
+  },
+  "theme.admonition.tip": {
+    "message": "نصيحة"
+  },
+  "theme.admonition.warning": {
+    "message": "تحذير"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "إغلاق"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "التنقل في أحدث منشورات المدونة"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "توسيع فئة الشريط الجانبي «{label}»"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "طي فئة الشريط الجانبي «{label}»"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(يفتح في علامة تبويب جديدة)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "الرئيسي"
+  },
+  "theme.NotFound.p1": {
+    "message": "لم نتمكن من العثور على ما تبحث عنه."
+  },
+  "theme.NotFound.p2": {
+    "message": "يُرجى التواصل مع مالك الموقع الذي أحالك إلى عنوان URL الأصلي وإبلاغه بأن الرابط لديه معطّل."
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "اللغات"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "في هذه الصفحة"
+  },
+  "theme.blog.post.readMore": {
+    "message": "قراءة المزيد"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "قراءة المزيد عن {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "قراءة في أقل من دقيقة|قراءة في دقيقة واحدة|قراءة في دقيقتين|قراءة في {readingTime} دقائق|قراءة في {readingTime} دقيقة|قراءة في {readingTime} دقيقة"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "الصفحة الرئيسية"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "نسخ"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "تم النسخ"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "نسخ الشيفرة إلى الحافظة"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "تبديل التفاف الأسطر"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "طي الشريط الجانبي"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "طي الشريط الجانبي"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "الشريط الجانبي للوثائق"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "إغلاق شريط التنقل"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "→ العودة إلى القائمة الرئيسية"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "إظهار شريط التنقل أو إخفاؤه"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "توسيع القائمة المنسدلة"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "طي القائمة المنسدلة"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "توسيع الشريط الجانبي"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "توسيع الشريط الجانبي"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "لا توجد نتائج"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "عرض كل النتائج خارج «{context}»"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "عرض كل النتائج ضمن «{context}»"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "عرض كل النتائج"
+  },
+  "theme.SearchBar.label": {
+    "message": "بحث"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتائج البحث عن «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "البحث في الوثائق"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "في كل مكان"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "لم يتم العثور على أي صفحة|تم العثور على صفحة واحدة|تم العثور على صفحتين|تم العثور على {count} صفحات|تم العثور على {count} صفحة|تم العثور على {count} صفحة"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "لم يتم العثور على أي صفحة"
+  },
+  "theme.blog.post.plurals": {
+    "message": "لا منشورات|منشور واحد|منشوران|{count} منشورات|{count} منشورًا|{count} منشور"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} بالوسم «{tagName}»"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "الكتّاب"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "عرض كل الكتّاب"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "لم يكتب هذا الكاتب أي منشورات بعد."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "صفحة غير مدرجة"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ولا يمكن الوصول إليها إلا لمن لديه رابط مباشر."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "صفحة مسودة"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "هذه الصفحة مسودة. لن تظهر إلا في بيئة التطوير، وستُستبعد من نسخة الإنتاج."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "لا عناصر|عنصر واحد|عنصران|{count} عناصر|{count} عنصرًا|{count} عنصر"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "إعادة المحاولة"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "التخطي إلى المحتوى الرئيسي"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "الوسوم"
+  },
+  "ecosystem.line.rentparty": {
+    "message": "حين تتوقف سهرة اللعب في منتصفها، تتوقف لعبة العقارات مؤقتًا ويبقى كل صك في مكانه."
+  },
+  "ecosystem.line.lifewell": {
+    "message": "حين تريد أن تتذكر ما حكاه لك من حولك وما يحبونه، يكون لكل شخص صفحة."
+  },
+  "ecosystem.line.native-update": {
+    "message": "حين لا يستطيع إصلاح في تطبيق Capacitor أن ينتظر مراجعة المتجر، يرسل الحزمة الجديدة عبر الشبكة."
+  },
+  "ecosystem.line.aoneahsan-portfolio": {
+    "message": "حين تحتاج الفكرة إلى من يبنيها، يصنع من شيفرة React واحدة تطبيق ويب وتطبيق Android وإضافة متصفح."
+  },
+  "ecosystem.line.labflow": {
+    "message": "حين يعمل مختبر التحاليل بالورق والجداول، يتابع الطلبات والعينات والنتائج حتى إصدارها."
+  },
+  "ecosystem.line.video-controls-plus": {
+    "message": "حين يحتاج فيديو على الويب إلى إبطاء أو تكرار أو ملاحظة مرتبطة بلحظة، دون مغادرة الصفحة."
+  },
+  "ecosystem.line.ztools": {
+    "message": "حين تحتاج إلى تنسيق شيء أو تحويله أو ترميزه بسرعة، وتريد أن تعرف هل يغادر متصفحك."
+  },
+  "ecosystem.line.windowsweep": {
+    "message": "حين يمتلئ قرص Windows بالملفات المؤقتة وبقايا التحديثات، يسمّي كل مسار قبل أن يحذفه."
+  },
+  "ecosystem.line.achat": {
+    "message": "حين تريد أن تحادث أشخاصًا تختارهم دون إعطاء رقم هاتفك، أو أن تفتح غرفة بلا حساب."
+  },
+  "ecosystem.line.clearhire": {
+    "message": "حين تحتاج السيرة الذاتية إلى ما يسندها، يمكن لجهة عمل سابقة أن تؤكد الشركة والمسمى والتواريخ بجانب السطر."
+  },
+  "ecosystem.line.netcage": {
+    "message": "حين ينبغي أن يبقى تطبيق Android واحد دون اتصال، يمنع عنه NetCage شبكة Wi-Fi أو بيانات الجوال أو كليهما، وفق جدول إن شئت."
+  },
+  "ecosystem.line.habitforge": {
+    "message": "حين لا يكفي عدّاد الأيام، تصبح تسجيلاتك حبلًا تتفكك خيوطه حيث توقفت."
+  },
+  "ecosystem.line.empora": {
+    "message": "حين يحتاج متجر WooCommerce إلى عدة إضافات، تجمعها إضافة WordPress واحدة وتشغّل منها ما تستخدمه."
+  },
+  "ecosystem.line.trizlink": {
+    "message": "حين يجب أن يتغير مقصد الرابط دون أن يتغير الرابط نفسه، ومعه رمز QR وصفحة تعريف."
+  },
+  "ecosystem.line.pregnancypal": {
+    "message": "حين تحتاج أسابيع الحمل إلى سجل، يدوّن ضغط الدم والأعراض والركلات والزيارات."
+  },
+  "ecosystem.line.tilawah": {
+    "message": "حين تتعلم تلاوة القرآن، تجد دروس التجويد والتفسير المسجلة إلى جانب جلسات فردية مباشرة."
+  },
+  "ecosystem.line.macleanup": {
+    "message": "حين يحتاج جهاز Mac إلى تنظيف، يتيح لك 28 قسمًا مرقّمًا أن تنظر قبل أن تشغّل واحدًا منها."
+  },
+  "ecosystem.line.linux-cleanup": {
+    "message": "حين يمتلئ قرص Linux بالملفات المؤقتة، يعرض كل مسار ويجري تشغيلًا تجريبيًا قبل أن يُحذف شيء."
+  },
+  "ecosystem.line.waylock": {
+    "message": "حين يكون في يومك محطات كثيرة، يرتبها ويفتح المسار في Google Maps. في اختبار داخلي، ولا تثبيت للعموم بعد."
+  },
+  "ecosystem.line.capacitor-auth-manager": {
+    "message": "حين يحتاج تطبيق Capacitor إلى تسجيل الدخول عبر Google على الويب وAndroid وiOS باستدعاء واحد، دون Firebase."
+  },
+  "ecosystem.line.eatthis": {
+    "message": "حين تعرف العنصر الغذائي الذي تحتاجه ولا تعرف الطعام، يبحث بالعنصر أو بما تشعر به أو بوقت اليوم."
+  },
+  "ecosystem.line.slackvault": {
+    "message": "حين يجب أن تبقى رسالة Slack أطول من الخطة التي أُرسلت عليها، تنتظر نسخة منها في Firebase يملكه فريقك."
+  },
+  "ecosystem.line.smsapp": {
+    "message": "حين يجب أن تصل رسالة واحدة إلى أرقام باكستانية كثيرة، يرسلها من هاتف Android الخاص بك وشريحتك، ولا يخرج شيء قبل أن تبدأ الإرسال."
+  },
+  "ecosystem.line.strata-storage": {
+    "message": "حين يخزّن التطبيق بياناته في أماكن عدة، تغطي واجهة برمجية واحدة localStorage وIndexedDB وملفات تعريف الارتباط والتخزين الأصلي."
+  },
+  "ecosystem.runsOn.Web and Android": {
+    "message": "الويب وAndroid"
+  },
+  "ecosystem.runsOn.npm, pub.dev and the web": {
+    "message": "‏⁨npm⁩ و⁨pub.dev⁩ والويب"
+  },
+  "ecosystem.runsOn.aoneahsan.com": {
+    "message": "aoneahsan.com"
+  },
+  "ecosystem.runsOn.Browser extension": {
+    "message": "إضافة متصفح"
+  },
+  "ecosystem.runsOn.Web, Android and Chrome": {
+    "message": "الويب وAndroid وChrome"
+  },
+  "ecosystem.runsOn.Windows": {
+    "message": "Windows"
+  },
+  "ecosystem.runsOn.Android": {
+    "message": "Android"
+  },
+  "ecosystem.runsOn.WordPress": {
+    "message": "WordPress"
+  },
+  "ecosystem.runsOn.Web": {
+    "message": "الويب"
+  },
+  "ecosystem.runsOn.Mac": {
+    "message": "Mac"
+  },
+  "ecosystem.runsOn.Linux": {
+    "message": "Linux"
+  },
+  "ecosystem.runsOn.Android, in testing": {
+    "message": "‏Android، قيد الاختبار"
+  },
+  "ecosystem.runsOn.npm": {
+    "message": "npm"
+  },
+  "ecosystem.runsOn.Web and browser": {
+    "message": "الويب والمتصفح"
+  },
+  "ecosystem.runsOn.Android and web": {
+    "message": "‏Android والويب"
+  }
+}

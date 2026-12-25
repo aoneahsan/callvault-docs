@@ -1,0 +1,29 @@
+{
+  "logo.alt": {
+    "message": "CallVault दस्तावेज़"
+  },
+  "item.label.Docs": {
+    "message": "दस्तावेज़"
+  },
+  "item.label.Changelog": {
+    "message": "बदलावों की सूची"
+  },
+  "item.label.Updates": {
+    "message": "अपडेट"
+  },
+  "item.label.Get CallVault": {
+    "message": "CallVault पाएं"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Android app (signed APK)": {
+    "message": "Android ऐप (साइन किया हुआ APK)"
+  },
+  "item.label.CallVault website": {
+    "message": "CallVault की वेबसाइट"
+  },
+  "item.label.All apps": {
+    "message": "सभी ऐप्स"
+  }
+}

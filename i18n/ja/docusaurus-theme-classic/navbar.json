@@ -1,0 +1,29 @@
+{
+  "logo.alt": {
+    "message": "CallVaultのドキュメント"
+  },
+  "item.label.Docs": {
+    "message": "ドキュメント"
+  },
+  "item.label.Changelog": {
+    "message": "変更履歴"
+  },
+  "item.label.Updates": {
+    "message": "更新情報"
+  },
+  "item.label.Get CallVault": {
+    "message": "CallVaultを入手"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Android app (signed APK)": {
+    "message": "Androidアプリ（署名済みAPK）"
+  },
+  "item.label.CallVault website": {
+    "message": "CallVaultのウェブサイト"
+  },
+  "item.label.All apps": {
+    "message": "すべてのアプリ"
+  }
+}

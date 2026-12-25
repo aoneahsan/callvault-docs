@@ -1,0 +1,29 @@
+{
+  "logo.alt": {
+    "message": "وثائق CallVault"
+  },
+  "item.label.Docs": {
+    "message": "الوثائق"
+  },
+  "item.label.Changelog": {
+    "message": "سجل التغييرات"
+  },
+  "item.label.Updates": {
+    "message": "التحديثات"
+  },
+  "item.label.Get CallVault": {
+    "message": "الحصول على CallVault"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.Android app (signed APK)": {
+    "message": "تطبيق Android (ملف APK موقّع)"
+  },
+  "item.label.CallVault website": {
+    "message": "موقع CallVault"
+  },
+  "item.label.All apps": {
+    "message": "كل التطبيقات"
+  }
+}
