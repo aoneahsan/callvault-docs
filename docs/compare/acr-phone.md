@@ -10,7 +10,7 @@ topics: [compare, moving]
 
 A replacement phone app from NLL Apps, with call recording on supported devices. Facts about it come from <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 20 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/acr-phone).
 
-## Should you move?
+## Should you move? {#should-you-move}
 
 Stay on ACR Phone if one of these is you:
 
@@ -22,13 +22,13 @@ Move if these matter more:
 - You keep the phone app you already use: ACR Phone must be your default phone app.
 - Backup needs no server of your own: turn it on, sign in, and the copies open in CallVault’s web library.
 
-## How do you move?
+## How do you move? {#how-do-you-move}
 
 1. [Install CallVault](/getting-started/install) and record one real call. Play it back before you change anything else. What CallVault hears depends on your phone.
 2. Keep ACR Phone's recordings where they are until that test call sounds right.
 3. To bring old recordings across, [point CallVault at the folder they're in](/user-guide/recording#import-from-another-recorder). CallVault reads those files and never changes them. It's built around phone makers' recorders and BCR-compatible ones, and we haven't tested ACR Phone's files, so try one first.
 
-## How do they differ?
+## How do they differ? {#how-do-they-differ}
 
 | What it does | CallVault | ACR Phone |
 |---|---|---|

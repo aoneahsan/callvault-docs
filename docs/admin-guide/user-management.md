@@ -11,7 +11,7 @@ keywords: [manage users callvault, disable account, delete user, change role]
 Open any account from the [admin dashboard](/admin-guide/dashboard) user list to reach its
 detail screen, where the account's activity and controls live.
 
-## What an admin can do
+## What an admin can do {#what-an-admin-can-do}
 
 - **Change role** — promote a user to admin or demote back to user.
 - **Disable / re-enable** — a disabled user is immediately locked out (they see no data and
@@ -19,7 +19,7 @@ detail screen, where the account's activity and controls live.
 - **Delete the user** — removes the account, its profile, all of its recording metadata,
   and its backed-up audio.
 
-## Safeguards
+## Safeguards {#safeguards}
 
 Every one of these runs through a server-side function that first confirms the caller is a
 current administrator, then performs the change with elevated privileges the app itself

@@ -27,7 +27,7 @@ flowchart TB
 A conditional entry point picks the right composition root at build time, so the two builds
 share the same models, screens, and data code wherever it makes sense.
 
-## The rule that makes it work
+## The rule that makes it work {#the-rule-that-makes-it-work}
 
 Anything that touches the device's file system directly can only run on the phone. If such
 code were reachable from the web build, the web build simply wouldn't compile. So CallVault

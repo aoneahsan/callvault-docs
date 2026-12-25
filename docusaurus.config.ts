@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import type { Config, LoadContext, Plugin } from '@docusaurus/types';
@@ -19,6 +19,13 @@ const structuredData = require('./src/plugins/structured-data.js');
 const SITE_URL = 'https://callvault-docs.aoneahsan.com';
 const APP_URL = platformHref('web');
 const REPO_URL = 'https://github.com/aoneahsan/callvault-docs';
+
+/** The ten languages, in the order every CallVault surface lists them, each in its own script. */
+const LANGUAGES: Record<string, string> = {
+  en: 'English', 'zh-Hans': '简体中文', hi: 'हिन्दी', es: 'Español', ar: 'العربية',
+  fr: 'Français', 'pt-BR': 'Português (Brasil)', ru: 'Русский', ja: '日本語', ur: 'اردو',
+};
+const LIVE_LOCALES = Object.keys(LANGUAGES).filter((locale) => locale === 'en' || existsSync(path.join(__dirname, 'i18n', locale)));
 
 /** A source's last committed edit, not the build day or a post's publication day. */
 function sourceDay(file: string): string {
@@ -263,9 +270,17 @@ const config: Config = {
     ],
   ],
 
+  // A language goes live when its folder stands under `i18n/`; the build then fails on any word it still lacks.
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: LIVE_LOCALES,
+    localeConfigs: Object.fromEntries(
+      LIVE_LOCALES.map((locale) => [locale, {
+        label: LANGUAGES[locale],
+        htmlLang: locale,
+        direction: locale === 'ar' || locale === 'ur' ? 'rtl' : 'ltr',
+      }]),
+    ),
   },
 
   stylesheets: [
@@ -333,7 +348,10 @@ const config: Config = {
             const blogDays = await blogSourceDays();
             const newestPostDay = newestDay(blogDays.values());
             // Slashless, whatever `trailingSlash` puts on the URL, so every date lookup compares one form.
-            const routeOf = (url: string): string => new URL(url).pathname.replace(/(.)\/+$/, '$1');
+            // The language prefix goes too: a translated page keeps its English page's dates.
+            const { baseUrl } = params.siteConfig;
+            const routeOf = (url: string): string =>
+              `/${new URL(url).pathname.slice(baseUrl.length)}`.replace(/(.)\/+$/, '$1');
             const withDates = items.map((item) => {
               const route = routeOf(item.url);
               const blogDay = blogDays.get(route);
@@ -423,6 +441,7 @@ const config: Config = {
           label: 'GitHub',
           position: 'right',
         },
+        ...(LIVE_LOCALES.length > 1 ? [{ type: 'localeDropdown', position: 'right' as const }] : []),
       ],
     },
     footer: {

@@ -13,7 +13,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 Messages are signed the [Standard Webhooks](https://www.standardwebhooks.com/) way, so any library that implements it can check them.
 
-## Adding an address
+## Adding an address {#adding-an-address}
 
 1. Open **Other apps → Webhooks** in the app or the [web library](https://callvault.aoneahsan.com/app/other-apps?tab=webhooks) and choose **Add an address**.
 2. Paste an `https://` address. CallVault doesn't send to plain `http`.
@@ -32,7 +32,7 @@ Your plan sets how many addresses you can have: 3 on Free, 20 on Pro, 40 on Fami
 
 The signing secret follows the [10-minute rule](/developers/authentication#showing-a-key-again-the-10-minute-rule): you can show it again only within 10 minutes of signing in, with a code when two-step is on.
 
-## What a message looks like
+## What a message looks like {#what-a-message-looks-like}
 
 ```http
 POST /hooks/callvault HTTP/1.1
@@ -54,9 +54,9 @@ webhook-signature: v1,KXfyLaCC7f32HlkcICIKQdzHqNy5ZrCVV+Yuevpl9DY=
 | `timestamp` | When the event happened |
 | `data` | The event's details |
 
-## Events
+## Events {#events}
 
-### recording.created
+### recording.created {#recordingcreated}
 
 A recording reached your CallVault account: synced from the phone or imported. `data` has the same fields, under the same names, as a recording in the [API](/developers/api#recordings), minus `has_audio` and `has_note`.
 
@@ -74,7 +74,7 @@ A recording reached your CallVault account: synced from the phone or imported. `
 }
 ```
 
-### recording.upload_finished
+### recording.upload_finished {#recordingupload_finished}
 
 A recording's main audio file finished uploading to your private cloud. From now on `GET /audio_link/{id}` has a file to link to. `id` is the recording's id.
 
@@ -94,7 +94,7 @@ A recording's main audio file finished uploading to your private cloud. From now
 
 The two events for one recording can arrive in either order: on a slow connection the audio may finish before the recording's details reach the server. Don't rely on `recording.created` coming first.
 
-### webhook.test
+### webhook.test {#webhooktest}
 
 Sent only when you choose **Send a test** on an address, to that address alone.
 
@@ -104,11 +104,11 @@ Sent only when you choose **Send a test** on an address, to that address alone.
 
 Nothing is sent for a person whose account is being deleted, and a change that fails to save sends nothing: an event is written in the same database step as the change itself.
 
-## Checking the signature
+## Checking the signature {#checking-the-signature}
 
 The signature is a base64 HMAC-SHA256 over `{webhook-id}.{webhook-timestamp}.{raw body}`, keyed with the base64-decoded part of your secret after `whsec_`. Check it on the **raw bytes** you received; parsing the JSON and serialising it again changes the bytes and the check fails. Refuse a timestamp more than five minutes from your clock, so an old message replayed later is refused too.
 
-### Node
+### Node {#node}
 
 No dependency; Node 18 or newer.
 
@@ -148,7 +148,7 @@ app.post('/hooks/callvault', express.raw({ type: 'application/json' }), (req, re
 });
 ```
 
-### Python
+### Python {#python}
 
 Standard library only; Python 3.9 or newer.
 
@@ -183,7 +183,7 @@ def verify_callvault(secret, headers, raw_body, now=None):
 
 In Flask, pass `request.headers` and `request.get_data()`; in Django, `request.headers` and `request.body`.
 
-### A message to test against
+### A message to test against {#a-message-to-test-against}
 
 Both functions above return true for this message when `now` is `1795269731`, and false if one byte of the body changes. Use it to check your own code before pointing a real address at it. The secret is an example, not one CallVault ever issued.
 
@@ -200,7 +200,7 @@ The body, exactly, on one line:
 {"type":"recording.created","timestamp":"2026-11-21T14:02:11.204Z","data":{"id":"3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91","title":"Incoming call, 21 Nov, 13:49","started_at":"2026-11-21T13:49:37+00:00","duration_seconds":734,"labels":["phone_call","starred","Pixel 8"]}}
 ```
 
-## Answering and retries
+## Answering and retries {#answering-and-retries}
 
 Answer with any `2xx` within 10 seconds. Anything else, or no answer, is a failed try, and CallVault tries again after 5 seconds, 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours: eight tries in all, the last about 28 hours after the first. Each try is listed under **Deliveries** for that address with its status and time, and **Send again** resends one with the same `webhook-id`.
 
@@ -211,10 +211,10 @@ Two answers turn an address off:
 
 CallVault never follows a redirect; a `3xx` counts as a failed try. After you fix the receiver, choose **Turn back on**.
 
-## Replacing the secret
+## Replacing the secret {#replacing-the-secret}
 
 **Replace secret** makes a new one. For the next 24 hours every message carries two signatures, the new secret's first, so your check passes with either. Put the new secret on your server within that day.
 
-## Pausing or removing an address
+## Pausing or removing an address {#pausing-or-removing-an-address}
 
 **Pause** stops sending: events that happen while it's paused aren't sent to that address later. **Resume** sends again from that moment. **Remove address** ends it for good.

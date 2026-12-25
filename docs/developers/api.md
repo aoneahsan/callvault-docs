@@ -19,7 +19,7 @@ export CALLVAULT_API="paste the API address here"
 
 The machine-readable description is the OpenAPI 3.1 document at `$CALLVAULT_API/openapi.json`, also served as Markdown at `$CALLVAULT_API/openapi.md`. Both answer without a key, and both are built from the same definition the routes are, so they can't drift apart.
 
-## Routes
+## Routes {#routes}
 
 | Route | Permission | Answers with |
 |---|---|---|
@@ -34,11 +34,11 @@ The machine-readable description is the OpenAPI 3.1 document at `$CALLVAULT_API/
 
 `{id}` is always a recording's id, the `id` field that `GET /recordings` returns.
 
-## What comes back
+## What comes back {#what-comes-back}
 
 A single record arrives as `{ "data": { … } }`. A list arrives as `{ "data": [ … ], "meta": { "next_cursor": …, "limit": … } }`. Responses are never cached (`cache-control: no-store`).
 
-## Errors
+## Errors {#errors}
 
 An error arrives as:
 
@@ -65,7 +65,7 @@ An error arrives as:
 
 The `message` is written for a person and safe to show. A record that belongs to someone else answers exactly like one that doesn't exist.
 
-## Pages of results
+## Pages of results {#pages-of-results}
 
 Lists return 20 at a time. Ask for up to 50 with `limit`. When `meta.next_cursor` is not `null`, send it back as `cursor` with the same filters and sort to get the next page:
 
@@ -76,11 +76,11 @@ curl "$CALLVAULT_API/recordings?limit=50&cursor=$NEXT" \
 
 A cursor lasts 15 minutes and only works with the filters and sort it was made for. If it expires, start again without it.
 
-## Rate limits
+## Rate limits {#rate-limits}
 
 Every answer carries `ratelimit-limit`, `ratelimit-remaining` and `ratelimit-reset` (seconds until the window resets) for the tighter of your two limits: 120 requests a minute for this key, and your plan's daily allowance across all keys and assistants, which resets at midnight UTC. A `429` also carries `retry-after`. Wait that many seconds before trying again: a refused request still counts, so retrying in a tight loop only keeps you refused.
 
-## Recordings
+## Recordings {#recordings}
 
 ```bash
 curl "$CALLVAULT_API/recordings?started_at.gte=2026-11-01T00:00:00Z&limit=2" \
@@ -129,7 +129,7 @@ curl "$CALLVAULT_API/recordings?started_at.gte=2026-11-01T00:00:00Z&limit=2" \
 
 `GET /recordings/{id}` answers with one of these records.
 
-## Notes
+## Notes {#notes}
 
 ```bash
 curl "$CALLVAULT_API/notes/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
@@ -142,7 +142,7 @@ curl "$CALLVAULT_API/notes/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
 
 The note is the text you typed, or kept after speaking it. A recording with no note answers `404`; check `has_note` first to save a request.
 
-## Audio links
+## Audio links {#audio-links}
 
 ```bash
 curl "$CALLVAULT_API/audio_link/3f6b2c1e-8d4a-4e7b-9c15-2a0d7e6f4b91" \
@@ -174,7 +174,7 @@ The link stops working at `expires_at`, 10 minutes after it was made, or as soon
 
 `asset_kind` says which file you get: `original` for a single-track recording, or the combined or channel file CallVault keeps as the main one for an imported recording. A recording whose audio hasn't finished uploading answers `404`.
 
-## Plan and use
+## Plan and use {#plan-and-use}
 
 ```bash
 curl "$CALLVAULT_API/plan_and_use" \
@@ -183,7 +183,7 @@ curl "$CALLVAULT_API/plan_and_use" \
 
 A list with one record, yours: `plan_id` and `plan_name`, `via` (how you have the plan: `grant`, `household`, `override` or `default`), `plan_ends_at`, your private cloud limits and use in bytes and files, the largest file your plan accepts, and the open-platform limits (`access_keys_max`, `api_requests_per_day`, `webhook_addresses_max`, `assistant_connections_max`) beside `requests_today`. A `null` limit means the plan sets none.
 
-## Household
+## Household {#household}
 
 ```bash
 curl "$CALLVAULT_API/household" \

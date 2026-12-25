@@ -11,7 +11,7 @@ keywords: [callvault api changelog, callvault mcp changes, callvault webhooks ch
 
 Changes to what outside apps can do with CallVault, newest first. The app's own releases are in the [main changelog](/changelog).
 
-## 22 November 2026
+## 22 November 2026 {#22-november-2026}
 
 The first release.
 

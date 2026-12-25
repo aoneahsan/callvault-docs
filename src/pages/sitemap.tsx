@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import Translate, { translate } from '@docusaurus/Translate';
 import { useHistory, useLocation } from '@docusaurus/router';
 import { usePluginData } from '@docusaurus/useGlobalData';
 import { SIBLINGS } from '@site/src/components/MoreFromZaions/roster';
@@ -49,7 +50,7 @@ export default function Sitemap(): React.JSX.Element {
   const query = new URLSearchParams(location.search).get('q') ?? '';
 
   const groups = useMemo(() => {
-    const all: Group[] = [...docGroups, { label: 'Updates', permalink: '/updates', entries: updates }, { label: 'More from Zaions', permalink: '/ecosystem/', entries: PRODUCTS }];
+    const all: Group[] = [...docGroups, { label: translate({ id: 'sitemap.updates', message: 'Updates' }), permalink: '/updates', entries: updates }, { label: translate({ id: 'ecosystem.title', message: 'More from Zaions' }), permalink: '/ecosystem/', entries: PRODUCTS }];
     return all
       .map((group) => ({ ...group, entries: group.entries.filter((e) => matches(e, query)) }))
       .filter((group) => group.entries.length > 0);
@@ -64,15 +65,18 @@ export default function Sitemap(): React.JSX.Element {
   };
 
   return (
-    <Layout title="Sitemap of the CallVault docs" description="Every CallVault documentation page and update on one list: getting started, the user and admin guides, architecture, developers, comparisons and releases.">
+    <Layout
+      title={translate({ id: 'sitemap.title', message: 'Sitemap of the CallVault docs' })}
+      description={translate({ id: 'sitemap.description', message: 'Every CallVault documentation page and update on one list: getting started, the user and admin guides, architecture, developers, comparisons and releases.' })}
+    >
       <main className="container margin-vert--xl">
-        <h1>Sitemap</h1>
+        <h1><Translate id="sitemap.heading">Sitemap</Translate></h1>
         <ul>
           <li>
             <Link to="pathname:///sitemap.xml">sitemap.xml</Link>
           </li>
           <li>
-            <Link to="/feed">Feed</Link>
+            <Link to="/feed"><Translate id="feed.heading">Feed</Translate></Link>
           </li>
           <li>
             <Link href={APP_URL}>CallVault</Link>
@@ -81,12 +85,12 @@ export default function Sitemap(): React.JSX.Element {
         <input
           type="search"
           className={styles.search}
-          aria-label="Filter pages"
-          placeholder="Filter pages"
+          aria-label={translate({ id: 'sitemap.filter', message: 'Filter pages' })}
+          placeholder={translate({ id: 'sitemap.filter', message: 'Filter pages' })}
           value={query}
           onChange={(event) => onSearch(event.target.value)}
         />
-        {groups.length === 0 && <p>No pages match “{query}”.</p>}
+        {groups.length === 0 && <p><Translate id="sitemap.none" values={{ query }}>{'No pages match “{query}”.'}</Translate></p>}
         {groups.map((group) => (
           <section key={group.label}>
             <h2>{group.permalink ? <Link to={group.permalink}>{group.label}</Link> : group.label}</h2>

@@ -13,21 +13,21 @@ keywords: [callvault mcp server, claude call recordings, chatgpt connector callv
 
 Every assistant uses the same address. Copy it from **Other apps → Assistants** in the app or the [web library](https://callvault.aoneahsan.com/app/other-apps?tab=assistants), which also show these steps with the address filled in.
 
-## Connecting one
+## Connecting one {#connecting-one}
 
-### Claude
+### Claude {#claude}
 
 1. In Claude, open **Settings**, then **Connectors**, and choose **Add custom connector**.
 2. Name it CallVault and paste the address you copied.
 3. Choose **Connect**. CallVault opens so you can sign in and pick what Claude may read.
 
-### ChatGPT
+### ChatGPT {#chatgpt}
 
 1. In ChatGPT, open **Settings**, then **Apps & Connectors**, then **Advanced settings**, and turn on **Developer mode**.
 2. Choose **Create**, name it CallVault and paste the address you copied.
 3. Choose **Connect**, sign in to CallVault and pick what ChatGPT may read.
 
-### Claude Code
+### Claude Code {#claude-code}
 
 1. In a terminal, run this with the address you copied:
 
@@ -38,7 +38,7 @@ Every assistant uses the same address. Copy it from **Other apps → Assistants*
 2. Start Claude Code, type `/mcp`, pick **callvault** and choose **Authenticate**.
 3. Your browser opens CallVault so you can sign in and pick what it may read.
 
-### Cursor
+### Cursor {#cursor}
 
 1. In Cursor, open **Settings**, then **MCP**, and choose **Add new MCP server**.
 2. Paste this into `mcp.json`:
@@ -55,7 +55,7 @@ Every assistant uses the same address. Copy it from **Other apps → Assistants*
 
 3. Save, then choose **Connect** next to callvault. CallVault opens so you can sign in and pick what it may read.
 
-## The page that asks you
+## The page that asks you {#the-page-that-asks-you}
 
 Connecting opens CallVault's consent page in your browser. It names the assistant and the site you go back to afterwards, shows the Google account you're signed in with, and lists what the assistant may read with a tick beside each. **Audio downloads** is off unless you tick it, because the file is the whole call, including the other person's voice.
 
@@ -65,7 +65,7 @@ If the page says CallVault doesn't know the app, allow it only if you set it up 
 
 You get an email naming the assistant, what it may read and whether audio is allowed.
 
-## What an assistant can ask for
+## What an assistant can ask for {#what-an-assistant-can-ask-for}
 
 | Tool | What it gets | Needs |
 |---|---|---|
@@ -82,18 +82,18 @@ The fields are the same as the [API's](/developers/api#recordings). Titles look 
 
 Each question an assistant asks uses your plan's daily requests, shared with your access keys, and each assistant may ask 120 times a minute.
 
-## What an assistant can't do
+## What an assistant can't do {#what-an-assistant-cant-do}
 
 - Change, star, rename or delete a recording, a note or anything else.
 - Read a recording's audio unless you ticked **Audio downloads**. With it ticked, it gets a link, not a transcript: CallVault doesn't send call audio to an assistant as text.
 - See your contacts, another household member's recordings, your keys or your two-step settings.
 - Manage keys, webhooks, two-step sign-in or other connections. Those need you, signed in to CallVault.
 
-## Renaming or disconnecting
+## Renaming or disconnecting {#renaming-or-disconnecting}
 
 Connected assistants are listed under **Other apps → Assistants** with the day each connected and when it last asked something. **Rename** changes the name shown in your list. **Disconnect** ends it at once: its next question is refused, and any audio link it asked for stops working. To connect it again, go through the consent page again.
 
-## For people building an MCP client
+## For people building an MCP client {#for-people-building-an-mcp-client}
 
 - **Transport:** Streamable HTTP, stateless, one endpoint. JSON-RPC batches are refused.
 - **Discovery:** an unauthenticated request gets `401` with `WWW-Authenticate` pointing at the protected-resource metadata, at the same address followed by `/.well-known/oauth-protected-resource`.

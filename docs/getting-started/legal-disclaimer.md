@@ -15,7 +15,7 @@ a participant in the conversation. If you plan to do anything beyond keeping a c
 your own reference, confirm the current local rules first, or consult someone who can.
 :::
 
-## The honest points
+## The honest points {#the-honest-points}
 
 - **It depends on jurisdiction, not on the phone.** Many places let a participant record
   a conversation they are part of ("one-party consent"). Others require informing or
@@ -27,7 +27,7 @@ your own reference, confirm the current local rules first, or consult someone wh
   recordings can be involved, and differ from simply keeping a personal record of calls
   you took part in. Check before you use a recording beyond your own reference.
 
-## What CallVault does and doesn't do
+## What CallVault does and doesn't do {#what-callvault-does-and-doesnt-do}
 
 - CallVault is **transparent**: it shows a live banner while recording and keeps a
   persistent notification.

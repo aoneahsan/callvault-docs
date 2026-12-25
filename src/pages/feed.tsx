@@ -1,20 +1,25 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import Translate, { translate } from '@docusaurus/Translate';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { usePluginData } from '@docusaurus/useGlobalData';
 
 type Update = { title: string; description: string; permalink: string; tags: string[]; date: string };
 
-const dateFormat = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' });
-
 /** Human feed: every update, newest first, with the machine-readable feeds linked above it. */
 export default function Feed(): React.JSX.Element {
   const { updates } = usePluginData('callvault-discovery') as { updates: Update[] };
+  const { i18n } = useDocusaurusContext();
+  const dateFormat = new Intl.DateTimeFormat(i18n.currentLocale === 'en' ? 'en-US' : i18n.currentLocale, { dateStyle: 'long', timeZone: 'UTC', numberingSystem: 'latn' });
 
   return (
-    <Layout title="CallVault updates feed" description="Every CallVault release note and announcement, newest first, with the RSS and Atom feeds a feed reader can follow to hear when a new version ships.">
+    <Layout
+      title={translate({ id: 'feed.title', message: 'CallVault updates feed' })}
+      description={translate({ id: 'feed.description', message: 'Every CallVault release note and announcement, newest first, with the RSS and Atom feeds a feed reader can follow to hear when a new version ships.' })}
+    >
       <main className="container container--fluid margin-vert--xl" style={{ maxWidth: '48rem' }}>
-        <h1>Feed</h1>
+        <h1><Translate id="feed.heading">Feed</Translate></h1>
         <ul>
           <li>
             <Link to="pathname:///feed.xml">feed.xml</Link> (RSS)

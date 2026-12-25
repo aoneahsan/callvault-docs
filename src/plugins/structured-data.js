@@ -89,21 +89,25 @@ function articleOf(html) {
 
 /** [{heading, html}] for every rendered H2, in document order. */
 function h2Sections(article) {
-  const heading = /<h2\b[^>]*>([\s\S]*?)<\/h2>/g;
+  const heading = /<h2\b([^>]*)>([\s\S]*?)<\/h2>/g;
   const sections = [];
   let match;
   const marks = [];
   while ((match = heading.exec(article)) !== null) {
-    marks.push({title: textOf(match[1]), start: heading.lastIndex});
+    marks.push({
+      id: (/\bid=["']?([^"'\s>]+)/.exec(match[1]) || [])[1] || '',
+      title: textOf(match[2]),
+      start: heading.lastIndex,
+    });
   }
   marks.forEach((mark, i) => {
     const stop = i + 1 < marks.length ? article.lastIndexOf('<h2', marks[i + 1].start) : article.length;
-    sections.push({heading: mark.title, html: article.slice(mark.start, stop)});
+    sections.push({id: mark.id, heading: mark.title, html: article.slice(mark.start, stop)});
   });
   return sections;
 }
 
-function faqPage(html, route) {
+function faqPage(html, site, route) {
   const article = articleOf(html);
   if (!article) return null;
   const questions = h2Sections(article)
@@ -115,7 +119,7 @@ function faqPage(html, route) {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     name: title,
-    url: `${SITE}/${route}/`,
+    url: `${site}/${route}/`,
     mainEntity: questions.map((q) => ({
       '@type': 'Question',
       name: q.name,
@@ -128,10 +132,10 @@ function faqPage(html, route) {
  * FAQPage for a page whose questions are the H3s under one H2 (the docs home's "Questions about these docs"),
  * built from the rendered text so the markup can only say what the page shows.
  */
-function faqUnderH2(html, route, sectionTitle) {
+function faqUnderH2(html, site, sectionId) {
   const article = articleOf(html);
   if (!article) return null;
-  const section = h2Sections(article).find((s) => s.heading === sectionTitle);
+  const section = h2Sections(article).find((s) => s.id === sectionId);
   if (!section) return null;
   const heading = /<h3\b[^>]*>([\s\S]*?)<\/h3>/g;
   const marks = [];
@@ -149,7 +153,7 @@ function faqUnderH2(html, route, sectionTitle) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    url: route ? `${SITE}/${route}/` : `${SITE}/`,
+    url: `${site}/`,
     mainEntity: questions.map((q) => ({
       '@type': 'Question',
       name: q.name,
@@ -158,7 +162,7 @@ function faqUnderH2(html, route, sectionTitle) {
   };
 }
 
-function howTo(html) {
+function howTo(html, site) {
   const article = articleOf(html);
   if (!article) return null;
   const steps = [];
@@ -181,7 +185,7 @@ function howTo(html) {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     name: title,
-    url: `${SITE}/getting-started/install/`,
+    url: `${site}/getting-started/install/`,
     author: AUTHOR,
     step: steps,
   };
@@ -193,10 +197,10 @@ function howTo(html) {
 
 // `trailingSlash: true`: every page is `<route>/index.html` (callvault-docs#1, SA-P26).
 const PAGES = [
-  ['reference/faq/index.html', (html) => faqPage(html, 'reference/faq')],
-  ['white-label/faq/index.html', (html) => faqPage(html, 'white-label/faq')],
+  ['reference/faq/index.html', (html, site) => faqPage(html, site, 'reference/faq')],
+  ['white-label/faq/index.html', (html, site) => faqPage(html, site, 'white-label/faq')],
   ['getting-started/install/index.html', howTo],
-  ['index.html', (html) => faqUnderH2(html, '', 'Questions about these docs')],
+  ['index.html', (html, site) => faqUnderH2(html, site, 'questions-about-these-docs')],
 ];
 
 // Only utility pages: the search screen and the 404. Public pages are never noindex (owner, 2026-11-27); the tag and
@@ -213,7 +217,9 @@ function htmlFilesUnder(target) {
   });
 }
 
-module.exports = function structuredDataPlugin() {
+module.exports = function structuredDataPlugin({baseUrl, i18n}) {
+  // `/` in English, `/<locale>/` in the others.
+  const site = `${SITE}${baseUrl}`.replace(/\/$/, '');
   return {
     name: 'callvault-structured-data',
     async postBuild({outDir}) {
@@ -231,8 +237,9 @@ module.exports = function structuredDataPlugin() {
         const full = path.join(outDir, file);
         if (!fs.existsSync(full)) continue;
         const html = fs.readFileSync(full, 'utf8');
-        const data = build(html);
+        const data = build(html, site);
         if (!data) continue;
+        data.inLanguage = i18n.currentLocale;
         const json = JSON.stringify(data).replace(/</g, '\\u003C');
         const tag = `<script type="application/ld+json">${json}</script>`;
         fs.writeFileSync(full, html.replace('</head>', `${tag}</head>`), 'utf8');

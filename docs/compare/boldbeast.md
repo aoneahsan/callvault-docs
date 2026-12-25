@@ -10,7 +10,7 @@ topics: [compare, moving]
 
 A long-running Android recorder, offered as an APK from its own site, with options for phones that need root. Facts about it come from <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 20 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/boldbeast).
 
-## Should you move?
+## Should you move? {#should-you-move}
 
 Stay on Boldbeast Call Recorder if one of these is you:
 
@@ -22,13 +22,13 @@ Move if these matter more:
 - Android 12 and newer: Boldbeast states support up to Android 11.
 - Its page lists cloud copies but no way to play them in a browser. CallVault’s web library does that.
 
-## How do you move?
+## How do you move? {#how-do-you-move}
 
 1. [Install CallVault](/getting-started/install) and record one real call. Play it back before you change anything else. What CallVault hears depends on your phone.
 2. Keep Boldbeast Call Recorder's recordings where they are until that test call sounds right.
 3. To bring old recordings across, [point CallVault at the folder they're in](/user-guide/recording#import-from-another-recorder). CallVault reads those files and never changes them. It's built around phone makers' recorders and BCR-compatible ones, and we haven't tested Boldbeast Call Recorder's files, so try one first.
 
-## How do they differ?
+## How do they differ? {#how-do-they-differ}
 
 | What it does | CallVault | Boldbeast Call Recorder |
 |---|---|---|

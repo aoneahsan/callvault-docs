@@ -10,7 +10,7 @@ keywords: [call recorder cloud storage plans, family plan call recorder, callvau
 
 Plans change private cloud backup and nothing else. Recording, import, playback, search, notes, favorites and export are free on every plan.
 
-## How much cloud storage do I get?
+## How much cloud storage do I get? {#how-much-cloud-storage-do-i-get}
 
 Free includes 2 GB, Pro 20 GB and Family 30 GB for each member; an administrator can raise a limit.
 
@@ -22,7 +22,7 @@ Free includes 2 GB, Pro 20 GB and Family 30 GB for each member; an administrator
 
 Every number there sits on a row an administrator maintains. They are the values CallVault launches with, not constants compiled into the app, so an administrator can raise a limit for a single account without shipping a new build.
 
-## How do I request a paid plan?
+## How do I request a paid plan? {#how-do-i-request-a-paid-plan}
 
 1. Sign in on the [CallVault website](https://callvault.aoneahsan.com). Choose Pro or Family and select a month or year. For Family, create a household you own and choose 3 to 5 seats.
 2. Submit the request. CallVault shows the amount and a pending status; submitting it does not charge you or activate a plan.
@@ -31,15 +31,15 @@ Every number there sits on a row an administrator maintains. They are the values
 
 Nothing is sold inside the Android app. A confirmed manual period does not renew automatically. When a plan ends, new backups pause at the lower limit and nothing already stored is deleted; you can request another period.
 
-## How does the Family plan work?
+## How does the Family plan work? {#how-does-the-family-plan-work}
 
 One person owns the household and invites the others by email. A household holds up to 5 members. Family requests start at 3 paid seats, even if fewer people have joined; the owner must create the household before requesting the plan. Each member then gets the Family limits, including 30 GB of cloud backup. Each signs in with their own Google account, the only sign-in method.
 
-## How do invites work?
+## How do invites work? {#how-do-invites-work}
 
 Profile has your invite link. When 3 people you invite sign in with Google, you get 1 month of Pro, up to 6 months a year. CallVault's team can change these numbers, and Profile always shows the current ones. You see how many people joined, never who they are.
 
-## Leaving a household
+## Leaving a household {#leaving-a-household}
 
 Leave or be removed, and the membership goes at once. You return to your own plan or to Free immediately: nothing stored is deleted, and new backups pause at the lower limit. The household keeps its plan until its end date, even below 3 members.
 

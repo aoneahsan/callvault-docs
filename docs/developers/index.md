@@ -19,7 +19,7 @@ You set each one up under **Other apps**:
 
 Both show the same list. A key you turn off on the phone is off in the browser too.
 
-## Three ways in
+## Three ways in {#three-ways-in}
 
 | You want | Use | Page |
 |---|---|---|
@@ -29,7 +29,7 @@ Both show the same list. A key you turn off on the phone is off in the browser t
 
 Each one acts as you and sees only your own account, and only the parts you ticked for it. Your account's row-level rules decide every answer, the same rules the app runs under.
 
-## What they can read
+## What they can read {#what-they-can-read}
 
 You tick these one by one when you make a key or connect an assistant.
 
@@ -47,7 +47,7 @@ An audio file is the call as it was recorded, including the other person's voice
 
 Audio exists outside the phone only for recordings that finished uploading to [private cloud backup](/user-guide/sync-backup). With backup off, an outside app can read the details and notes of what you backed up before, and no audio at all.
 
-## What they can never reach
+## What they can never reach {#what-they-can-never-reach}
 
 - Changing or deleting anything: recordings, notes, labels, your plan, your household or your settings.
 - Your contacts. Names and phone numbers stay with your recordings in CallVault and are never sent out.
@@ -55,7 +55,7 @@ Audio exists outside the phone only for recordings that finished uploading to [p
 - Your keys, webhook secrets, recovery codes and two-step settings.
 - Another person's account, or the admin pages.
 
-## The addresses
+## The addresses {#the-addresses}
 
 | What | Address |
 |---|---|
@@ -66,7 +66,7 @@ Audio exists outside the phone only for recordings that finished uploading to [p
 
 Both OpenAPI addresses answer without a key, so a code generator or an agent can read them directly.
 
-## Limits on each plan
+## Limits on each plan {#limits-on-each-plan}
 
 | Plan | Access keys at once | Requests a day | Webhook addresses | Connected assistants |
 |---|---|---|---|---|
@@ -76,11 +76,11 @@ Both OpenAPI addresses answer without a key, so a code generator or an agent can
 
 Family limits apply to each member's own account. Requests a day count every key and assistant on your account together and reset at midnight UTC. Separately, each key or assistant may make 120 requests a minute, which stops a runaway loop from spending the day in a few seconds. **Other apps → Use** shows where you stand. The plans themselves are on [Plans and Family](/user-guide/plans-and-family).
 
-## Two-step sign-in
+## Two-step sign-in {#two-step-sign-in}
 
 Anyone who can sign in to your Google account could otherwise make a key. [Two-step sign-in](/developers/two-step-sign-in) adds a six-digit code from an authenticator app, and with it on, showing a key again always needs a fresh code.
 
-## Every change is emailed
+## Every change is emailed {#every-change-is-emailed}
 
 CallVault emails you when a key is made, when an assistant connects, when two-step is turned on or off, when a recovery code is used and when a webhook address is turned off after failing. Each email names where the change came from, like "CallVault app on an Android phone", so one you didn't make stands out.
 

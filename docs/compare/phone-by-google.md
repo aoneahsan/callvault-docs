@@ -10,7 +10,7 @@ topics: [compare, moving]
 
 Google’s own phone app, with call recording on certain devices and carriers. Facts about it come from <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 20 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/phone-by-google).
 
-## Should you move?
+## Should you move? {#should-you-move}
 
 Stay on Phone by Google if one of these is you:
 
@@ -22,13 +22,13 @@ Move if these matter more:
 - Backup, if you want a copy that survives a lost phone. Google says its recordings are not saved or backed up off the device.
 - It isn’t limited to Google’s list of devices and carriers, though what it hears still depends on your phone.
 
-## How do you move?
+## How do you move? {#how-do-you-move}
 
 1. [Install CallVault](/getting-started/install) and record one real call. Play it back before you change anything else. What CallVault hears depends on your phone.
 2. Keep Phone by Google's recordings where they are until that test call sounds right.
 3. To bring old recordings across, [point CallVault at the folder they're in](/user-guide/recording#import-from-another-recorder). CallVault reads those files and never changes them. It's built around phone makers' recorders and BCR-compatible ones, and we haven't tested Phone by Google's files, so try one first.
 
-## How do they differ?
+## How do they differ? {#how-do-they-differ}
 
 | What it does | CallVault | Phone by Google |
 |---|---|---|

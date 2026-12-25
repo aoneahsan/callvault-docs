@@ -11,19 +11,19 @@ keywords: [play call recording, playback speed, export recording, share call aud
 Tap any recording in the list to open its detail screen, where you can listen, adjust the
 pace, and manage the file.
 
-## Play a recording
+## Play a recording {#play-a-recording}
 
 The detail screen has an audio player with the usual play/pause and a seek bar. On the
 phone it plays the local file; in the [web app](/user-guide/web-app) it streams the
 backed-up copy from its URL. Direction (incoming/outgoing), number or contact, date,
 duration, and your note are all shown alongside.
 
-## Change the speed
+## Change the speed {#change-the-speed}
 
 Use the playback-speed control to slow a call down to catch a detail or speed it up to
 review a long call quickly. The setting applies to the current playback session.
 
-## Export, share, and save
+## Export, share, and save {#export-share-and-save}
 
 From the detail screen you can:
 
@@ -37,7 +37,7 @@ file the way you'd treat any sensitive recording, and keep in mind the
 
 Looking for one call before you play it? [Search and favorites](/user-guide/search-favorites) finds it by number, contact name or note.
 
-## Delete
+## Delete {#delete}
 
 Deleting is covered on its own — you can remove a recording from just this device or from
 everywhere. See [Account deletion](/user-guide/account-deletion#deleting-a-single-recording).
