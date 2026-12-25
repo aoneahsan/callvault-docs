@@ -29,8 +29,8 @@
     {
       "id": "native-update",
       "name": "Native Update",
-      "url": "https://nativeupdate.aoneahsan.com",
-      "docs": "https://nativeupdate-docs.aoneahsan.com",
+      "url": "https://nativeupdate.com",
+      "docs": "https://docs.nativeupdate.com",
       "home": true,
       "line": "When a Capacitor app fix can't wait for store review, it ships the new bundle over the air.",
       "runsOn": "npm, pub.dev and the web",
@@ -141,8 +141,8 @@
     {
       "id": "empora",
       "name": "Empora",
-      "url": "https://empora.aoneahsan.com",
-      "docs": "https://empora-docs.aoneahsan.com",
+      "url": "https://emporacommerce.com",
+      "docs": "https://docs.emporacommerce.com",
       "home": true,
       "line": "When a WooCommerce store needs several add-ons, one WordPress plugin holds them and you switch on what you use.",
       "runsOn": "WordPress",
