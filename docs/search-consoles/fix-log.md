@@ -3,6 +3,16 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## Inter from this site · 2026-12-26
+
+Status: live, gh-pages d1aa678 (main f873f0f).
+
+SEO-34: every page waited for a Google Fonts stylesheet before it drew. Inter now comes from this site (`src/css/inter.css`: Latin,
+extended Latin and Cyrillic), and the content policy no longer allows the two Google font hosts. Home page, three phone runs each: the
+largest text at 1.8 to 2.9 s before, 1.1 to 1.4 s after. Both gates pass live with nothing open.
+
+Retest: `curl -s https://callvault-docs.aoneahsan.com/ | grep -c googleapis.com/css` prints 0.
+
 ## Lighter first load · 2026-12-23
 
 Status: live, gh-pages 4d937aa7 (main 172cd61); 16 files on the live site equal the build.
@@ -149,6 +159,13 @@ curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 
 ### 2026-12-26 · seo-submit · docs
 
 - IndexNow: 260 new or changed addresses in groups of 100, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-26 · seo-submit · docs
+
+- IndexNow: nothing new or changed since the last submission
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
