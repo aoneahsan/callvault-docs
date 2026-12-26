@@ -778,5 +778,8 @@
   },
   "ecosystem.runsOn.Android and web": {
     "message": "Android और वेब"
+  },
+  "table.label": {
+    "message": "तालिका"
   }
 }

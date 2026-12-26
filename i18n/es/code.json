@@ -778,5 +778,8 @@
   },
   "ecosystem.runsOn.Android and web": {
     "message": "Android y web"
+  },
+  "table.label": {
+    "message": "Tabla"
   }
 }

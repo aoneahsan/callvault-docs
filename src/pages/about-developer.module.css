@@ -15,6 +15,7 @@
 .built dd { margin: .25rem 0 0; }
 .links { padding: 0; list-style: none; }
 .links li { padding: .6rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-300); }
+.links a, .journey p a { text-decoration: underline; text-underline-offset: .2em; }
 .links span { color: var(--ifm-color-emphasis-800); }
 .updated { font-size: .85rem; color: var(--ifm-color-emphasis-700); }
 @media (max-width: 640px) {

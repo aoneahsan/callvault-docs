@@ -778,5 +778,8 @@
   },
   "ecosystem.runsOn.Android and web": {
     "message": "Androidとウェブ"
+  },
+  "table.label": {
+    "message": "表"
   }
 }

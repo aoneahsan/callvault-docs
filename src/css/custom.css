@@ -60,3 +60,23 @@ main p > a:not([class*='button'], [class*='card']) {
 
 /* Words for screen readers only. */
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* A wide table scrolls in its own box, not the page. */
+.table-scroll { overflow-x: auto; margin-block-end: var(--ifm-leading); }
+.markdown .table-scroll > table { display: table; margin: 0; }
+.table-scroll:focus-visible { outline: 3px solid var(--ifm-color-primary); outline-offset: 2px; }
+
+/* A line longer than about 80 letters is hard to follow back to its start. */
+.markdown > :is(p, ul, ol, blockquote) { max-inline-size: 38em; }
+
+/* Big screens are read from further away. */
+@media (min-width: 1600px) { :root { --ifm-font-size-base: 112.5%; } }
+@media (min-width: 2200px) { :root { --ifm-font-size-base: 137.5%; } }
+
+/* The phone menu: every row and button is a thumb wide. */
+.navbar__toggle, .navbar-sidebar__close { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
+.navbar-sidebar .menu__link { display: flex; align-items: center; min-height: 44px; }
+.navbar-sidebar .menu__caret { min-width: 44px; min-height: 44px; }
+
+/* The search shortcut hint was too pale to read. */
+.navbar kbd { color: var(--ifm-color-emphasis-900); }
