@@ -749,7 +749,7 @@ Each page says who should stay where they are, then how to move. Facts about oth
 - Call Recorder Automatic
 
 Edit this page
-Last updated on Dec 21, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -786,7 +786,7 @@ Move if these matter more:
 What it does CallVault ACR Phone Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -821,7 +821,7 @@ Move if these matter more:
 What it does CallVault Automatic Call Recorder Pro Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -862,7 +862,7 @@ Move if these matter more:
 What it does CallVault BCR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes No ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Yes ( source )
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -934,7 +934,7 @@ Move if these matter more:
 What it does CallVault Call Recorder Automatic Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1010,7 +1010,7 @@ Move if these matter more:
 What it does CallVault Cube ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Partly ( source ) Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1047,7 +1047,7 @@ Move if these matter more:
 What it does CallVault Phone by Google Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Partly ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Yes ( source ) Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes No ( source ) Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1082,7 +1082,7 @@ Move if these matter more:
 What it does CallVault Talker ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1119,7 +1119,7 @@ Move if these matter more:
 What it does CallVault TapeACall Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1156,7 +1156,7 @@ Move if these matter more:
 What it does CallVault Truecaller Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Not stated on their site Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes No ( source ) Open source No Not stated on their site
 
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
