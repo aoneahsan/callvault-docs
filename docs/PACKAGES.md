@@ -36,11 +36,13 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 - `resolutions` lift four transitive packages past published advisories: `serialize-javascript` ^7.1.6, `tar` ^8.2.1,
   `tinypool` ^2.2.0 and `websocket-driver` ^0.8.3. They run only while the site is built. Recheck at each Docusaurus
   release and remove a line once `yarn npm audit --all --recursive` is clean without it.
-- `domutils` and `parse5` still show an advisory. The search plugin's `cheerio` breaks with `domutils` 4, and both read
-  only our own pages during a build. Recheck when `@easyops-cn/docusaurus-search-local` updates `cheerio`.
+- `domutils`, `parse5`, `css-what`, `uuid` and `whatwg-encoding` still show an advisory (12 in all, three high). They come
+  with the search plugin's `cheerio` and Docusaurus, which take no fixed version yet, and `cheerio` breaks with `domutils` 4.
+  They read only our own pages during a build. Recheck when `@easyops-cn/docusaurus-search-local`, `cheerio` or Docusaurus updates.
 
 ## History
 
+- 2026-12-26: `semver`, `terser`, `@swc/html` and `postcss-selector-parser` moved to their fixed versions in `yarn.lock`.
 - 2026-12-26: Added the four `resolutions` above. Typecheck, lint, the ten-language build and the SEO contract pass.
 - 2026-12-02: Updated Node 26.13.1 → 26.14.0, Yarn 4.18.1 → 4.19.0 and `@types/react` 19.3.0 → 19.3.3.
   Added type-aware Oxlint, fixed the regex escape warnings it found, and enabled TypeScript `strict`. Immutable

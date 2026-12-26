@@ -1,15 +1,15 @@
 # CallVault Documentation Site Guide
 
-**Last Updated:** 2026-12-18
+**Last Updated:** 2026-12-26
 
 <!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), packages latest — 2026-12-02
 
 
 | Context | Value |
 |---|---|
-| Last optimized | 2026-11-06 |
-| Next routine optimization eligible | 2026-12-06 |
-| Guide bytes | 4,674 B |
+| Last optimized | 2026-12-26 |
+| Next routine optimization eligible | 2027-01-25 |
+| Guide bytes | 6,042 B |
 | Covered subtree | Public Docusaurus repository; dependencies and generated site output excluded |
 | Method | Compact repository router with public product facts resolved from approved sources |
 | Fleet record | `/home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json` |
