@@ -335,19 +335,114 @@
    ]
   },
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (2 open, 0 waived, 3 not run, 10 waiting on consoles)",
-   "pages": 88,
-   "of": 88,
+   "verdict": "GATE SEO: FAIL (2 open, 0 waived, 0 not run, 10 waiting on consoles)",
+   "pages": 500,
+   "of": 880,
    "results": [
     {
      "id": "SEO-01",
      "severity": "blocker",
      "status": "fail",
-     "count": 1,
+     "count": 77,
      "evidence": [
       {
-       "url": "https://callvault-docs.aoneahsan.com/architecture/pipeline/",
-       "measured": "503 ",
+       "url": "https://callvault-docs.aoneahsan.com/ar/compare/automatic-call-recorder-pro/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/compare/boldbeast/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/compare/callapp/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/compare/phone-by-google/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/compare/tapeacall/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/developers/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/developers/api/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/developers/authentication/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/developers/two-step-sign-in/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/getting-started/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/getting-started/legal-disclaimer/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/reference/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/reference/troubleshooting/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/user-guide/account-deletion/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/user-guide/playback/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/user-guide/recording/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/user-guide/sync-backup/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/white-label/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/white-label/faq/",
+       "measured": "0 ",
+       "expected": "200"
+      },
+      {
+       "url": "https://callvault-docs.aoneahsan.com/ar/white-label/setup/",
+       "measured": "0 ",
        "expected": "200"
       }
      ]
@@ -391,8 +486,8 @@
     {
      "id": "SEO-08",
      "severity": "major",
-     "status": "na",
-     "why": "one language"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-09",
@@ -421,8 +516,8 @@
     {
      "id": "SEO-13",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-14",
@@ -433,15 +528,8 @@
     {
      "id": "SEO-15",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://callvault-docs.aoneahsan.com/white-label/updates/",
-       "measured": "65: Updates and renewals for a white-label CallVault | CallVault Docs",
-       "expected": "30-60 characters"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-16",
@@ -548,14 +636,21 @@
     {
      "id": "SEO-33",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-34",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://callvault-docs.aoneahsan.com/",
+       "measured": "TBT 264",
+       "expected": "LCP 2.5 s, TBT 200 ms"
+      }
+     ]
     },
     {
      "id": "SEO-35",
