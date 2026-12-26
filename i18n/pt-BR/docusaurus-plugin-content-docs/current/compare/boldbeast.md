@@ -33,7 +33,7 @@ Migre se estes pontos importarem mais para você:
 | O que faz | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Grava chamadas telefônicas no Android | Sim | Sim (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
-| Começa a gravar sozinho | Sim | Não informado no site deles |
+| Começa a gravar sozinho | Sim | Em parte (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Grava chamadas do WhatsApp e outras pela internet | Não | Não informado no site deles |
 | A outra pessoa fica clara sem o viva-voz | Em parte | Não informado no site deles |
 | Anuncia a gravação na chamada | Não | Não informado no site deles |

@@ -20,7 +20,7 @@ Migre se estes pontos importarem mais para você:
 
 - Ele não precisa ser seu app de SMS nem ler sua agenda. Ele grava chamadas, e esse é todo o trabalho dele.
 - A página do CallApp no Google Play diz que ele contém anúncios. No CallVault não há anúncios de terceiros.
-- A página dele não menciona backup das gravações. O CallVault guarda uma cópia privada, se você quiser, que pode ser reproduzida em um navegador.
+- O backup do CallVault é privado, fica desativado até você ativar e pode ser reproduzido em um navegador.
 
 ## Como migrar? {#how-do-you-move}
 
@@ -40,7 +40,7 @@ Migre se estes pontos importarem mais para você:
 | Funciona sem fazer root no celular | Sim | Não informado no site deles |
 | Instala pelo Google Play | Não | Sim (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Diz que as gravações ficam no celular | Sim | Não informado no site deles |
-| Copia as gravações para fora do celular | Sim | Não informado no site deles |
+| Copia as gravações para fora do celular | Sim | Sim (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Reproduz as gravações em uma biblioteca web | Sim | Não informado no site deles |
 | Importa gravações feitas por outros apps | Sim | Não informado no site deles |
 | Escreve uma transcrição da chamada | Não | Não informado no site deles |

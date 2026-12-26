@@ -11,7 +11,7 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 **Con el inicio de sesión en dos pasos activado, CallVault pide un código de seis dígitos de una app de autenticación, además de tu cuenta de Google. Quien entre en tu cuenta de Google sigue sin poder abrir tus grabaciones.** Es opcional para todos, y obligatorio para el propio equipo de CallVault.
 
-Está en **Seguridad**: en el teléfono, en Configuración → Privacidad y seguridad → Seguridad; en la [biblioteca web](https://callvault.aoneahsan.com/app/security), en la barra lateral, o en la fila **Seguridad** de la pestaña Perfil en una pantalla angosta. Ambos muestran los mismos ajustes.
+Está en **Seguridad**: en el teléfono, en Configuración → Privacidad y seguridad → Seguridad; en la [biblioteca web](https://callvault.aoneahsan.com/app/security), en la barra lateral, o en la fila **Seguridad** de la pestaña Perfil en una pantalla angosta. Ambos muestran los mismos ajustes. La app para Android lo incluye desde la versión 1.8.
 
 ## Configurarlo {#setting-it-up}
 

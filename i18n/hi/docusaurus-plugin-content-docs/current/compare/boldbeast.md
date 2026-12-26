@@ -33,7 +33,7 @@ topics: [तुलना, रिकॉर्डर बदलना]
 | क्या-क्या करता है | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Android पर फ़ोन कॉल रिकॉर्ड करता है | हां | हां (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">स्रोत</a>) |
-| रिकॉर्डिंग अपने-आप शुरू करता है | हां | उनकी साइट पर नहीं बताया गया |
+| रिकॉर्डिंग अपने-आप शुरू करता है | हां | कुछ हद तक (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">स्रोत</a>) |
 | WhatsApp और दूसरी इंटरनेट कॉल रिकॉर्ड करता है | नहीं | उनकी साइट पर नहीं बताया गया |
 | स्पीकर के बिना भी दूसरे व्यक्ति की आवाज़ साफ़ आती है | कुछ हद तक | उनकी साइट पर नहीं बताया गया |
 | कॉल पर रिकॉर्डिंग की घोषणा करता है | नहीं | उनकी साइट पर नहीं बताया गया |

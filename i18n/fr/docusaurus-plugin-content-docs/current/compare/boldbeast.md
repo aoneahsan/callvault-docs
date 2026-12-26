@@ -34,7 +34,7 @@ Changez si ceci compte davantage :
 | Ce que fait l’appli | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Enregistre les appels téléphoniques sur Android | Oui | Oui (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
-| Commence à enregistrer toute seule | Oui | Non précisé sur son site |
+| Commence à enregistrer toute seule | Oui | En partie (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Enregistre les appels WhatsApp et autres appels par Internet | Non | Non précisé sur son site |
 | Le correspondant s’entend nettement sans haut-parleur | En partie | Non précisé sur son site |
 | Annonce l’enregistrement pendant l’appel | Non | Non précisé sur son site |

@@ -113,7 +113,7 @@ After a recording is synced, **Settings → Keep local files** decides how long 
 
 The [web library](./user-guide/web-app.md) shows only backed-up recordings. It doesn't record and keeps no library of its own, so an empty list beside a full phone usually means backup was never on, or you signed in with a different Google account.
 
-### Plans change backup and nothing else {#plans-change-backup-and-nothing-else}
+### Plans change limits, not recording {#plans-change-backup-and-nothing-else}
 
 Free, Pro and Family differ in cloud space, uploads an hour and the open-platform limits. Recording, import, playback, search, notes, favorites and export are the same on every plan. A Family household shares a plan, and each member keeps their own recordings. [Plans and Family](./user-guide/plans-and-family.md) has the numbers.
 

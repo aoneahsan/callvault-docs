@@ -16,7 +16,7 @@ Notes de version de CallVault, de la plus récente à la plus ancienne. Pour un 
 
 Un nouveau logo CallVault : un C qui enserre un V, avec un point d’enregistrement corail. Il apparaît sur l’icône de l’appli, la notification, l’écran de démarrage, les écrans de connexion et le site. Cette version est une préversion pour les tests sur appareil. Elle remplace la 1.3.0, jamais passée en version stable, et reprend tout ce qui figure sous 1.3.0.
 
-## v1.3.0 — 2026-09-17 (préversion) {#v130--2026-09-17-prerelease}
+## v1.3.0 — 2026-09-23 (préversion) {#v130--2026-09-17-prerelease}
 
 Les enregistrements sont sauvegardés sous forme de fichiers privés, à la place des liens publics vers les fichiers. Chaque piste s’écoute et s’exporte séparément, ou sous forme d’enregistrement combiné. Configuration de la capture indique si la capture est prête. En mode invité, vous gardez 100 enregistrements, et rien n’est supprimé à la limite. Les formules Free, Pro et Family fixent les limites de sauvegarde ; tout le reste demeure gratuit. Les mises à jour sont vérifiées par rapport aux règles de mise à jour et à la signature installée. Tous les nouveaux écrans existent en anglais et en ourdou. Cette version est une préversion pour les tests sur appareil ; le bouton de téléchargement apparaît dès qu’une version est stable.
 

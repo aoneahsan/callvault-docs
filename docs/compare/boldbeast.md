@@ -33,7 +33,7 @@ Move if these matter more:
 | What it does | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Records phone calls on Android | Yes | Yes (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
-| Starts recording by itself | Yes | Not stated on their site |
+| Starts recording by itself | Yes | Partly (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Records WhatsApp and other internet calls | No | Not stated on their site |
 | The other person is clear without the speaker | Partly | Not stated on their site |
 | Announces the recording on the call | No | Not stated on their site |

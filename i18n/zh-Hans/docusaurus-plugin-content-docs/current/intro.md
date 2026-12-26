@@ -113,7 +113,7 @@ Android 会询问一次，是否允许你的浏览器或文件应用安装应用
 
 [网页录音库](./user-guide/web-app.md)只显示已备份的录音。它不能录音，也没有另外的录音库，所以手机里存满录音而列表为空，通常说明从未开启备份，或者你登录了另一个 Google 账号。
 
-### 套餐只影响备份 {#plans-change-backup-and-nothing-else}
+### 套餐改变限额，不影响录音 {#plans-change-backup-and-nothing-else}
 
 Free、Pro 和 Family 的区别在于云端空间、每小时上传次数和开放平台的限额。录音、导入、播放、搜索、备注、收藏和导出在每个套餐中都一样。Family 家庭组共享套餐，每位成员各自保有自己的录音。具体数字见[套餐与 Family](./user-guide/plans-and-family.md)。
 

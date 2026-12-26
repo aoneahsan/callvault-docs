@@ -8,7 +8,7 @@ keywords: [call recorder cloud backup, where are recordings stored, wifi only ba
 
 # Backup privado na nuvem
 
-O backup privado na nuvem fica desativado até você ativá-lo. Até lá, todas as gravações ficam neste celular, e nada sobre uma chamada sai dele. Ative-o, e uma cópia chega à biblioteca web. O Speak é à parte: quando você dita uma nota, aquele clipe é enviado para virar texto, e só depois que você concorda.
+O backup privado na nuvem fica desativado até você ativá-lo. Até lá, todas as gravações ficam neste celular, e nada sobre uma chamada sai dele. Ative-o, e uma cópia chega à biblioteca web. O Speak é à parte: quando você dita uma nota, aquele clipe é enviado para virar texto, e só depois que você concorda. O Speak está no app Android a partir da versão 1.8.
 
 :::note
 As leis sobre gravação variam; obter o consentimento exigido onde você está é sua responsabilidade. Estas são informações gerais, não aconselhamento jurídico.

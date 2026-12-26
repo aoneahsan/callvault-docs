@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **Un webhook avisa a tu propio servidor en el momento en que pasa algo en CallVault: se agrega una grabación a tu cuenta o su audio termina de subirse. CallVault envía un `POST` firmado con los detalles de la grabación, nunca un nombre de contacto, un número de teléfono, el texto de una nota ni audio.** Obtén eso con una [clave de acceso](/developers/api) cuando lo necesites.
 
-Los mensajes se firman según [Standard Webhooks](https://www.standardwebhooks.com/), así que cualquier biblioteca que lo implemente puede verificarlos.
+Los mensajes se firman según <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>, así que cualquier biblioteca que lo implemente puede verificarlos.
 
 ## Agregar una dirección {#adding-an-address}
 

@@ -8,7 +8,7 @@ keywords: [call recorder cloud backup, where are recordings stored, wifi only ba
 
 # Sauvegarde cloud privée
 
-La sauvegarde cloud privée est désactivée tant que vous ne l’activez pas. Jusque-là, tous les enregistrements restent sur ce téléphone et rien de ce qui concerne un appel ne le quitte. Activez-la, et une copie arrive dans la bibliothèque web. Speak fonctionne à part. Quand vous dictez une note, cet extrait est envoyé pour être transformé en texte, et seulement après votre accord.
+La sauvegarde cloud privée est désactivée tant que vous ne l’activez pas. Jusque-là, tous les enregistrements restent sur ce téléphone et rien de ce qui concerne un appel ne le quitte. Activez-la, et une copie arrive dans la bibliothèque web. Speak fonctionne à part. Quand vous dictez une note, cet extrait est envoyé pour être transformé en texte, et seulement après votre accord. Speak est disponible dans l’appli Android à partir de la version 1.8.
 
 :::note
 Les lois sur l’enregistrement varient ; il vous appartient d’obtenir le consentement requis là où vous êtes. Ces informations sont générales et ne constituent pas un conseil juridique.

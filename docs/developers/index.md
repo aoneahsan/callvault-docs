@@ -14,7 +14,7 @@ keywords: [callvault api, callvault mcp, call recorder api, callvault webhooks, 
 
 You set each one up under **Other apps**:
 
-- **Android app:** Settings → Privacy & security → Other apps.
+- **Android app:** Settings → Privacy & security → Other apps. The Android app has this from version 1.8.
 - **Web library:** [Other apps](https://callvault.aoneahsan.com/app/other-apps) in the side rail on a wide screen, or the **Other apps** row on the Profile tab on a narrow one.
 
 Both show the same list. A key you turn off on the phone is off in the browser too.

@@ -20,7 +20,7 @@ topics: [比較, 乗り換え]
 
 - SMSアプリにする必要も、アドレス帳を読む必要もありません。通話を録音する。仕事はそれだけです。
 - CallAppのPlayの掲載情報には、広告を含むと記載されています。CallVaultに第三者の広告はありません。
-- CallAppの掲載情報に、録音のバックアップについての記載はありません。CallVaultなら、希望すれば非公開のコピーを保存し、ブラウザーで再生できます。
+- CallVaultのバックアップは非公開で、オンにするまでは動かず、ブラウザーで再生できます。
 
 ## どう乗り換えますか？ {#how-do-you-move}
 
@@ -40,7 +40,7 @@ topics: [比較, 乗り換え]
 | スマートフォンをroot化しなくても動く | はい | 公式サイトに記載なし |
 | Google Playからインストールできる | いいえ | はい（<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | 録音がスマートフォンに残ると明記している | はい | 公式サイトに記載なし |
-| 録音をスマートフォンの外にコピーする | はい | 公式サイトに記載なし |
+| 録音をスマートフォンの外にコピーする | はい | はい（<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | ウェブのライブラリで録音を再生する | はい | 公式サイトに記載なし |
 | ほかのアプリの録音を取り込む | はい | 公式サイトに記載なし |
 | 通話を文字に起こす | いいえ | 公式サイトに記載なし |

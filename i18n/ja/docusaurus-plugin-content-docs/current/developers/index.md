@@ -14,7 +14,7 @@ keywords: [callvault api, callvault mcp, call recorder api, callvault webhooks, 
 
 それぞれの設定は**他のアプリ**で行います。
 
-- **Androidアプリ:** 設定 → プライバシーとセキュリティ → 他のアプリ。
+- **Androidアプリ:** 設定 → プライバシーとセキュリティ → 他のアプリ。Androidアプリではバージョン1.8から使えます。
 - **ウェブのライブラリ:** 幅の広い画面ではサイドレールの[他のアプリ](https://callvault.aoneahsan.com/app/other-apps)、狭い画面では「プロフィール」タブの**他のアプリ**の行。
 
 どちらにも同じ一覧が表示されます。スマートフォンでオフにしたキーは、ブラウザーでもオフになります。

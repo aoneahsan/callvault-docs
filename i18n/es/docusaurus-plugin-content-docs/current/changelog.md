@@ -16,7 +16,7 @@ Notas de versión de CallVault, lo más reciente primero. Si quieres un canal RS
 
 Un nuevo símbolo de CallVault: una C que sostiene una V, con un punto de grabación color coral. Aparece en el ícono de la app, la notificación, la pantalla de inicio, las pantallas de inicio de sesión y el sitio web. Es una versión preliminar para pruebas en dispositivos. Reemplaza a la 1.3.0, que nunca llegó a ser estable, e incluye todo lo indicado en la 1.3.0.
 
-## v1.3.0 — 2026-09-17 (versión preliminar) {#v130--2026-09-17-prerelease}
+## v1.3.0 — 2026-09-23 (versión preliminar) {#v130--2026-09-17-prerelease}
 
 Las grabaciones se copian como archivos privados, en lugar de los enlaces públicos a archivos. Cada pista se reproduce y se exporta por separado, o como grabación combinada. Configuración de captura muestra si la captura está lista. Sin cuenta se guardan 100 grabaciones, y al llegar al límite no se elimina nada. Los planes Free, Pro y Family fijan los límites de la copia; todo lo demás sigue siendo gratis. Las actualizaciones se verifican con la política de versiones y la firma instalada. Todas las pantallas nuevas salen en inglés y urdu. Es una versión preliminar para pruebas en dispositivos; el botón de descarga aparece cuando una versión es estable.
 

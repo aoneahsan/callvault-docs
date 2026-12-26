@@ -113,7 +113,7 @@ Depois que uma gravação é sincronizada, **Configurações → Manter arquivos
 
 A [biblioteca web](./user-guide/web-app.md) mostra apenas gravações com backup. Ela não grava e não tem uma biblioteca própria, então uma lista vazia ao lado de um celular cheio costuma significar que o backup nunca foi ativado ou que você entrou com outra conta Google.
 
-### Os planos mudam o backup e nada mais {#plans-change-backup-and-nothing-else}
+### Os planos mudam os limites, não a gravação {#plans-change-backup-and-nothing-else}
 
 Free, Pro e Family diferem no espaço na nuvem, nos envios por hora e nos limites da plataforma aberta. Gravação, importação, reprodução, busca, notas, favoritos e exportação são iguais em todos os planos. Um grupo familiar do Family compartilha um plano, e cada membro fica com as próprias gravações. [Planos e Family](./user-guide/plans-and-family.md) traz os números.
 

@@ -295,6 +295,9 @@ const config: Config = {
             description: 'Release notes and announcements for CallVault.',
             copyright: `Copyright © ${new Date().getFullYear()} CallVault.`,
             xslt: true,
+            // Posts carry no tags, so each feed item names its kind here.
+            createFeedItems: async ({defaultCreateFeedItems, ...params}) => (await defaultCreateFeedItems(params))
+              .map((item) => ({...item, category: [{name: /\/callvault-\d/.test(item.link) ? 'Release' : 'News'}]})),
           },
           // One author, the CallVault team, written inline in each post; no tag or author pages (SA-P32).
           onInlineTags: 'warn',

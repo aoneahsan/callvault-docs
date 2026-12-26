@@ -11,7 +11,7 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 **With two-step sign-in on, signing in to CallVault asks for a six-digit code from an authenticator app as well as your Google account. Someone who gets into your Google account still can't open your recordings.** It's optional for everyone, and required for CallVault's own team.
 
-It lives under **Security**: on the phone at Settings → Privacy & security → Security, and in the [web library](https://callvault.aoneahsan.com/app/security) in the side rail, or the **Security** row on the Profile tab on a narrow screen. Both show the same settings.
+It lives under **Security**: on the phone at Settings → Privacy & security → Security, and in the [web library](https://callvault.aoneahsan.com/app/security) in the side rail, or the **Security** row on the Profile tab on a narrow screen. Both show the same settings. The Android app has this from version 1.8.
 
 ## Setting it up {#setting-it-up}
 

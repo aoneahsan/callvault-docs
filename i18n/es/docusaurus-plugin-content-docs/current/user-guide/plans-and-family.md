@@ -8,17 +8,19 @@ keywords: [call recorder cloud storage plans, family plan call recorder, callvau
 
 # Planes y Family
 
-Los planes cambian la copia privada en la nube y nada más. Grabar, importar, reproducir, buscar, tomar notas, marcar favoritos y exportar es gratis en todos los planes.
+Los planes aumentan tus límites de copia privada en la nube, notas dictadas y apps conectadas. Grabar, importar, reproducir, buscar, tomar notas, marcar favoritos y exportar es gratis en todos los planes.
 
 ## ¿Cuánto espacio en la nube tengo? {#how-much-cloud-storage-do-i-get}
 
 Free incluye 2 GB, Pro 20 GB y Family 30 GB para cada integrante; un administrador puede aumentar un límite.
 
-| Plan | Precio | Copia en la nube | Por grabación | Subidas por hora |
-|---|---|---|---|---|
-| Free | 0 | 2 GB | 100 MB | 60 |
-| Pro | 4.99 USD al mes o 39 USD al año | 20 GB | 100 MB | 300 |
-| Family | 9.99 USD al mes por lugar o 79 USD al año por lugar; mínimo de 3 lugares | 30 GB para cada integrante | 100 MB | 600 |
+| Plan | Precio | Copia en la nube | Archivos copiados | Por grabación | Subidas por hora |
+|---|---|---|---|---|---|
+| Free | 0 | 2 GB | 2,000 | 100 MB | 60 |
+| Pro | 4.99 USD al mes o 39 USD al año | 20 GB | 20,000 | 100 MB | 300 |
+| Family | 9.99 USD al mes por lugar o 79 USD al año por lugar; mínimo de 3 lugares | 30 GB para cada integrante | 30,000 | 100 MB | 600 |
+
+Las notas que dictas con Speak tienen un límite de 10 al mes en Free, 100 en Pro y 200 en Family. Los límites de claves de acceso, asistentes y webhooks están en [CallVault para desarrolladores](/developers#limits-on-each-plan).
 
 Cada uno de esos números está en una fila que mantiene un administrador. Son los valores con los que se lanza CallVault, no constantes compiladas en la app, así que un administrador puede aumentar el límite de una sola cuenta sin publicar una versión nueva.
 
@@ -37,7 +39,7 @@ Una persona es la titular del grupo familiar e invita a las demás por correo. U
 
 ## ¿Cómo funcionan las invitaciones? {#how-do-invites-work}
 
-En Perfil está tu enlace de invitación. Cuando 3 personas que invitaste inician sesión con Google, recibes 1 mes de Pro, hasta 6 meses al año. El equipo de CallVault puede cambiar estos números, y Perfil siempre muestra los vigentes. Ves cuántas personas se unieron, nunca quiénes son.
+En Perfil está tu enlace de invitación. Cuando 3 personas que invitaste inician sesión con Google, recibes 1 mes de Pro, hasta 6 meses al año. El equipo de CallVault puede cambiar estos números, y Perfil siempre muestra los vigentes. Ves cuántas personas se unieron, nunca quiénes son. La app para Android lo incluye desde la versión 1.8.
 
 ## Salir de un grupo familiar {#leaving-a-household}
 

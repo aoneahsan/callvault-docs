@@ -8,9 +8,9 @@ keywords: [install apk android, sideload call recorder, verify sha256 apk, updat
 
 # Installer CallVault
 
-Téléchargez l’APK signé depuis la page des versions de CallVault, autorisez votre navigateur à installer des applis et ouvrez le fichier. CallVault n’est pas sur Google Play. L’appli est distribuée sous forme d’APK signé, à télécharger depuis le site de CallVault. Il vous faut un téléphone sous Android 8.0 ou version ultérieure.
+Téléchargez l’APK signé depuis la page des versions de CallVault, autorisez votre navigateur à installer des applis et ouvrez le fichier. CallVault n’est pas sur Google Play. Il vous faut un téléphone sous Android 8.0 ou version ultérieure.
 
-La version 1.4.0 est une préversion pour les tests sur appareil ; le bouton de téléchargement du site apparaît dès qu’une version est déclarée stable. D’ici là, prenez l’APK sur la page des versions indiquée ci-dessous.
+La version 1.4.0 est une préversion pour les tests sur appareil. Prenez l’APK sur la page des versions indiquée ci-dessous.
 
 :::note
 Les lois sur l’enregistrement varient ; il vous appartient d’obtenir le consentement requis là où vous êtes. Ces informations sont générales et ne constituent pas un conseil juridique.

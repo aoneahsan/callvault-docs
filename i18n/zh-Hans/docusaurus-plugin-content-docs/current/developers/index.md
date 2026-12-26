@@ -14,7 +14,7 @@ keywords: [callvault api, callvault mcp, call recorder api, callvault webhooks, 
 
 每一种都在**其他应用**中设置：
 
-- **Android 应用**：设置 → 隐私与安全 → 其他应用。
+- **Android 应用**：设置 → 隐私与安全 → 其他应用。Android 应用从 1.8 版开始提供此功能。
 - **网页录音库**：在宽屏幕上，是侧边栏中的[其他应用](https://callvault.aoneahsan.com/app/other-apps)；在窄屏幕上，是“个人资料”标签页中的**其他应用**一行。
 
 两处显示的是同一份列表。在手机上停用的密钥，在浏览器中也会停用。

@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **ویب ہُک آپ کے اپنے سرور کو اسی لمحے بتاتا ہے جب CallVault میں کچھ ہوتا ہے: آپ کے اکاؤنٹ میں کوئی ریکارڈنگ شامل ہو، یا اس کی آڈیو اپ لوڈ مکمل ہو۔ CallVault ریکارڈنگ کی تفصیلات کے ساتھ ایک دستخط شدہ `POST` بھیجتا ہے، جس میں رابطے کا نام، فون نمبر، نوٹ کا متن یا آڈیو کبھی نہیں ہوتی۔** ضرورت پڑنے پر وہ [رسائی کلید](/developers/api) سے حاصل کریں۔
 
-پیغامات پر [Standard Webhooks](https://www.standardwebhooks.com/) کے طریقے سے دستخط ہوتے ہیں، اس لیے اس طریقے پر چلنے والی کوئی بھی لائبریری انہیں جانچ سکتی ہے۔
+پیغامات پر <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> کے طریقے سے دستخط ہوتے ہیں، اس لیے اس طریقے پر چلنے والی کوئی بھی لائبریری انہیں جانچ سکتی ہے۔
 
 ## پتا شامل کرنا {#adding-an-address}
 

@@ -113,7 +113,7 @@ Une fois un enregistrement synchronisé, **Paramètres → Conserver les fichier
 
 La [bibliothèque web](./user-guide/web-app.md) ne montre que les enregistrements sauvegardés. Elle n’enregistre pas et n’a pas de contenu à elle : une liste vide à côté d’un téléphone bien rempli signifie en général que la sauvegarde n’a jamais été activée, ou que vous vous êtes connecté avec un autre compte Google.
 
-### Les formules changent la sauvegarde et rien d’autre {#plans-change-backup-and-nothing-else}
+### Les formules changent les limites, pas l’enregistrement {#plans-change-backup-and-nothing-else}
 
 Free, Pro et Family diffèrent par l’espace cloud, les envois par heure et les limites de la plateforme ouverte. L’enregistrement, l’import, l’écoute, la recherche, les notes, les favoris et l’export sont les mêmes avec toutes les formules. Un foyer Family partage une formule, et chaque membre garde ses propres enregistrements. [Formules et Family](./user-guide/plans-and-family.md) donne les chiffres.
 

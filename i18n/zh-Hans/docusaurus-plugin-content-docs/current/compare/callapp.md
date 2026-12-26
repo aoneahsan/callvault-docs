@@ -20,7 +20,7 @@ topics: [对比, 迁移]
 
 - 它不需要成为你的短信应用，也不读取你的通讯录。它只做一件事：录制通话。
 - CallApp 的 Play 页面注明含有广告。CallVault 没有第三方广告。
-- 它的应用页面没有提到备份录音。如果你需要，CallVault 会保留一份私有副本，可在浏览器中播放。
+- CallVault 的备份是私有的，默认关闭，由你决定是否开启，还可以在浏览器中播放。
 
 ## 如何迁移？ {#how-do-you-move}
 
@@ -40,7 +40,7 @@ topics: [对比, 迁移]
 | 手机无需 root 即可使用 | 是 | 其网站未说明 |
 | 可从 Google Play 安装 | 否 | 是（<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 说明录音保留在手机上 | 是 | 其网站未说明 |
-| 将录音复制到手机以外 | 是 | 其网站未说明 |
+| 将录音复制到手机以外 | 是 | 是（<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 在网页录音库中播放录音 | 是 | 其网站未说明 |
 | 导入其他应用录制的录音 | 是 | 其网站未说明 |
 | 生成通话的文字记录 | 否 | 其网站未说明 |

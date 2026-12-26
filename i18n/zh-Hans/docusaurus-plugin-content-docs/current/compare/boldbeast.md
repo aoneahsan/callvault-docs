@@ -33,7 +33,7 @@ topics: [对比, 迁移]
 | 功能 | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | 录制 Android 手机通话 | 是 | 是（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 自动开始录音 | 是 | 其网站未说明 |
+| 自动开始录音 | 是 | 部分（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 录制 WhatsApp 等网络通话 | 否 | 其网站未说明 |
 | 不开免提也能听清对方 | 部分 | 其网站未说明 |
 | 在通话中播报正在录音 | 否 | 其网站未说明 |

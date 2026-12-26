@@ -20,7 +20,7 @@ Changez si ceci compte davantage :
 
 - Il n’a pas besoin d’être votre appli de SMS ni de lire votre carnet d’adresses. Il enregistre les appels, et c’est tout son travail.
 - La fiche Play de CallApp indique que l’appli contient des annonces. Aucune publicité de tiers dans CallVault.
-- Sa fiche ne parle pas de sauvegarder les enregistrements. CallVault garde une copie privée, si vous en voulez une, qui s’écoute dans un navigateur.
+- La sauvegarde de CallVault est privée, reste désactivée tant que vous ne l’activez pas et s’écoute dans un navigateur.
 
 ## Comment changer ? {#how-do-you-move}
 
@@ -40,7 +40,7 @@ Changez si ceci compte davantage :
 | Fonctionne sans rooter le téléphone | Oui | Non précisé sur son site |
 | S’installe depuis Google Play | Non | Oui (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Indique que les enregistrements restent sur le téléphone | Oui | Non précisé sur son site |
-| Copie les enregistrements hors du téléphone | Oui | Non précisé sur son site |
+| Copie les enregistrements hors du téléphone | Oui | Oui (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Lit les enregistrements dans une bibliothèque web | Oui | Non précisé sur son site |
 | Importe des enregistrements faits par d’autres applis | Oui | Non précisé sur son site |
 | Rédige une transcription de l’appel | Non | Non précisé sur son site |

@@ -14,7 +14,7 @@ keywords: [callvault api, callvault mcp, call recorder api, callvault webhooks, 
 
 Você configura cada um em **Outros apps**:
 
-- **App Android:** Configurações → Privacidade e segurança → Outros apps.
+- **App Android:** Configurações → Privacidade e segurança → Outros apps. O app Android tem isso a partir da versão 1.8.
 - **Biblioteca web:** [Outros apps](https://callvault.aoneahsan.com/app/other-apps) na barra lateral em uma tela larga, ou a linha **Outros apps** na aba Perfil em uma estreita.
 
 Os dois mostram a mesma lista. Uma chave que você desativa no celular também fica desativada no navegador.

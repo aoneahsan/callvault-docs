@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **Webhookを使うと、CallVaultで何かが起きた瞬間に、ご自分のサーバーへ通知できます。録音がアカウントに追加されたとき、またはその音声のアップロードが完了したときです。CallVaultは、録音の詳細を入れた署名付きの`POST`を送ります。連絡先名、電話番号、メモの本文、音声が含まれることは決してありません。** 必要なときは、[アクセスキー](/developers/api)で取得してください。
 
-メッセージには[Standard Webhooks](https://www.standardwebhooks.com/)の方式で署名しているので、それに対応するライブラリならどれでも検証できます。
+メッセージには<a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>の方式で署名しているので、それに対応するライブラリならどれでも検証できます。
 
 ## アドレスを追加する {#adding-an-address}
 

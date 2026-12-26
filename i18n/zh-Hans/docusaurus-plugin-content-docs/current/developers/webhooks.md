@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **CallVault 中发生某件事时，Webhook 会立即告知你自己的服务器：有录音添加到你的账号，或其音频上传完成。CallVault 会发送一个已签名的 `POST`，其中包含录音详情，绝不含联系人姓名、电话号码、备注文字或音频**。需要备注和音频时，请用[访问密钥](/developers/api)获取。
 
-消息按 [Standard Webhooks](https://www.standardwebhooks.com/) 方式签名，任何实现该标准的库都可以校验。
+消息按 <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> 方式签名，任何实现该标准的库都可以校验。
 
 ## 添加地址 {#adding-an-address}
 

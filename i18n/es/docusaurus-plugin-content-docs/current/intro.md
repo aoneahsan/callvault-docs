@@ -113,7 +113,7 @@ Cuando una grabación ya está sincronizada, **Configuración → Conservar arch
 
 La [biblioteca web](./user-guide/web-app.md) muestra solo las grabaciones con copia. No graba ni tiene una biblioteca propia, así que una lista vacía junto a un teléfono lleno suele significar que la copia nunca estuvo activada, o que iniciaste sesión con otra cuenta de Google.
 
-### Los planes cambian la copia y nada más {#plans-change-backup-and-nothing-else}
+### Los planes cambian los límites, no la grabación {#plans-change-backup-and-nothing-else}
 
 Free, Pro y Family se diferencian en el espacio en la nube, las subidas por hora y los límites para otras apps. Grabar, importar, reproducir, buscar, tomar notas, marcar favoritos y exportar es igual en todos los planes. Un grupo familiar con Family comparte un plan, y cada integrante conserva sus propias grabaciones. Las cifras están en [Planes y Family](./user-guide/plans-and-family.md).
 

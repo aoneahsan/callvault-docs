@@ -8,9 +8,9 @@ keywords: [install apk android, sideload call recorder, verify sha256 apk, updat
 
 # 安装 CallVault
 
-从 CallVault 发布页面下载已签名的 APK，允许浏览器安装应用，然后打开文件。CallVault 不在 Google Play 上架，而是以已签名的 APK 形式发布，从 CallVault 网站下载。你需要一部 Android 8.0 或更高版本的手机。
+从 CallVault 发布页面下载已签名的 APK，允许浏览器安装应用，然后打开文件。CallVault 不在 Google Play 上架。你需要一部 Android 8.0 或更高版本的手机。
 
-1.4.0 版是用于真机测试的预发布版。有版本标为稳定版后，网站上才会出现下载按钮；在那之前，请从下面的发布页面获取 APK。
+1.4.0 版是用于真机测试的预发布版。请从下面的发布页面获取 APK。
 
 :::note
 各地关于录音的法律不同，你有责任按所在地的要求取得必要的同意。以上为一般信息，不构成法律意见。

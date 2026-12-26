@@ -55,5 +55,11 @@
   },
   "engines": {
     "node": ">=26.14.0"
+  },
+  "resolutions": {
+    "serialize-javascript": "^7.1.6",
+    "tar": "^8.2.1",
+    "tinypool": "^2.2.0",
+    "websocket-driver": "^0.8.3"
   }
 }

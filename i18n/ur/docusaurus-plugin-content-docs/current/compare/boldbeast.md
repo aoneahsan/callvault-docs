@@ -33,7 +33,7 @@ topics: [موازنہ, منتقلی]
 | کام | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Android پر فون کالیں ریکارڈ کرتا ہے | ہاں | ہاں (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
-| ریکارڈنگ خود شروع کرتا ہے | ہاں | ان کی سائٹ پر درج نہیں |
+| ریکارڈنگ خود شروع کرتا ہے | ہاں | جزوی طور پر (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
 | WhatsApp اور دوسری انٹرنیٹ کالیں ریکارڈ کرتا ہے | نہیں | ان کی سائٹ پر درج نہیں |
 | اسپیکر کے بغیر بھی دوسرے شخص کی آواز صاف آتی ہے | جزوی طور پر | ان کی سائٹ پر درج نہیں |
 | کال پر ریکارڈنگ کا اعلان کرتا ہے | نہیں | ان کی سائٹ پر درج نہیں |

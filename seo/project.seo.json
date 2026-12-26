@@ -38,7 +38,7 @@
     { "name": "Family", "price": 79, "currency": "USD", "unit": "seat per year, 3-seat minimum, up to 5 members", "includes": "30 GB of private cloud backup for each member" }
   ],
   "releaseDate": "2026-07-08",
-  "version": "1.7.0",
+  "version": "1.4.0",
   "themeColor": "#166c7d",
   "author": {
     "name": "Ahsan Mahmood",
@@ -66,5 +66,5 @@
     "product": { "origin": "https://callvault.aoneahsan.com", "indexNowKey": "6cc1125223fee182604ace9607a73e7f", "touchIcon": "/icons/apple-touch-icon.png" },
     "docs": { "origin": "https://callvault-docs.aoneahsan.com", "indexNowKey": "6cc1125223fee182604ace9607a73e7f", "touchIcon": "/img/apple-touch-icon.png", "touchIconSize": "180x180", "ecosystem": "/ecosystem/" }
   },
-  "lastReviewed": "2026-12-21"
+  "lastReviewed": "2026-12-26"
 }

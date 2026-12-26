@@ -8,17 +8,19 @@ keywords: [call recorder cloud storage plans, family plan call recorder, callvau
 
 # Formules et Family
 
-Les formules changent la sauvegarde cloud privée et rien d’autre. L’enregistrement, l’import, l’écoute, la recherche, les notes, les favoris et l’export sont gratuits avec toutes les formules.
+Les formules relèvent vos limites de sauvegarde cloud privée, de notes dictées et d’applis connectées. L’enregistrement, l’import, l’écoute, la recherche, les notes, les favoris et l’export sont gratuits avec toutes les formules.
 
 ## De combien de stockage cloud est-ce que je dispose ? {#how-much-cloud-storage-do-i-get}
 
 Free comprend 2 Go, Pro 20 Go et Family 30 Go pour chaque membre ; un administrateur peut relever une limite.
 
-| Formule | Prix | Sauvegarde cloud | Par enregistrement | Envois par heure |
-|---|---|---|---|---|
-| Free | 0 | 2 Go | 100 Mo | 60 |
-| Pro | 4,99 USD par mois ou 39 USD par an | 20 Go | 100 Mo | 300 |
-| Family | 9,99 USD par place et par mois ou 79 USD par place et par an ; 3 places au minimum | 30 Go pour chaque membre | 100 Mo | 600 |
+| Formule | Prix | Sauvegarde cloud | Fichiers sauvegardés | Par enregistrement | Envois par heure |
+|---|---|---|---|---|---|
+| Free | 0 | 2 Go | 2 000 | 100 Mo | 60 |
+| Pro | 4,99 USD par mois ou 39 USD par an | 20 Go | 20 000 | 100 Mo | 300 |
+| Family | 9,99 USD par place et par mois ou 79 USD par place et par an ; 3 places au minimum | 30 Go pour chaque membre | 30 000 | 100 Mo | 600 |
+
+Les notes dictées avec Speak sont limitées à 10 par mois avec Free, 100 avec Pro et 200 avec Family. Les limites des clés d’accès, des assistants et des webhooks sont sur la page [CallVault pour les développeurs](/developers#limits-on-each-plan).
 
 Chacun de ces chiffres figure sur une ligne tenue à jour par un administrateur. Ce sont les valeurs de lancement de CallVault, pas des constantes inscrites dans l’appli : un administrateur peut donc relever une limite pour un seul compte sans publier de nouvelle version.
 
@@ -37,7 +39,7 @@ Une personne est propriétaire du foyer et invite les autres par e-mail. Un foye
 
 ## Comment fonctionnent les invitations ? {#how-do-invites-work}
 
-Profil contient votre lien d’invitation. Quand 3 personnes que vous invitez se connectent avec Google, vous recevez 1 mois de Pro, jusqu’à 6 mois par an. L’équipe CallVault peut modifier ces chiffres, et Profil affiche toujours ceux en vigueur. Vous voyez combien de personnes ont rejoint CallVault, jamais qui elles sont.
+Profil contient votre lien d’invitation. Quand 3 personnes que vous invitez se connectent avec Google, vous recevez 1 mois de Pro, jusqu’à 6 mois par an. L’équipe CallVault peut modifier ces chiffres, et Profil affiche toujours ceux en vigueur. Vous voyez combien de personnes ont rejoint CallVault, jamais qui elles sont. L’appli Android le propose à partir de la version 1.8.
 
 ## Quitter un foyer {#leaving-a-household}
 

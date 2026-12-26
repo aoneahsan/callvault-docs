@@ -11,7 +11,7 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 **2段階ログインをオンにすると、CallVaultへのログインに、Googleアカウントに加えて認証アプリの6桁のコードが必要になります。誰かがあなたのGoogleアカウントに入れたとしても、録音は開けません。** 誰でも任意で使え、CallVaultのチームには必須です。
 
-設定は**セキュリティ**にあります。スマートフォンでは「設定 → プライバシーとセキュリティ → セキュリティ」、[ウェブのライブラリ](https://callvault.aoneahsan.com/app/security)ではサイドレール、狭い画面では「プロフィール」タブの**セキュリティ**の行です。どちらにも同じ設定が表示されます。
+設定は**セキュリティ**にあります。スマートフォンでは「設定 → プライバシーとセキュリティ → セキュリティ」、[ウェブのライブラリ](https://callvault.aoneahsan.com/app/security)ではサイドレール、狭い画面では「プロフィール」タブの**セキュリティ**の行です。どちらにも同じ設定が表示されます。Androidアプリではバージョン1.8から使えます。
 
 ## 設定する {#setting-it-up}
 

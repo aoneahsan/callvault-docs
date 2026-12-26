@@ -20,7 +20,7 @@ Cámbiate si esto te importa más:
 
 - No necesita ser tu app de SMS ni leer tu libreta de contactos. Graba llamadas, y ese es todo su trabajo.
 - La ficha de CallApp en Play dice que contiene anuncios. En CallVault no hay anuncios de terceros.
-- Su ficha no menciona copias de las grabaciones. CallVault guarda una copia privada, si la quieres, que se reproduce en un navegador.
+- La copia de CallVault es privada, está desactivada hasta que la actives y se reproduce en un navegador.
 
 ## ¿Cómo te cambias? {#how-do-you-move}
 
@@ -40,7 +40,7 @@ Cámbiate si esto te importa más:
 | Funciona sin root en el teléfono | Sí | Su sitio no lo indica |
 | Se instala desde Google Play | No | Sí (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fuente</a>) |
 | Dice que las grabaciones se quedan en el teléfono | Sí | Su sitio no lo indica |
-| Copia las grabaciones fuera del teléfono | Sí | Su sitio no lo indica |
+| Copia las grabaciones fuera del teléfono | Sí | Sí (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fuente</a>) |
 | Reproduce las grabaciones en una biblioteca web | Sí | Su sitio no lo indica |
 | Importa grabaciones hechas por otras apps | Sí | Su sitio no lo indica |
 | Escribe una transcripción de la llamada | No | Su sitio no lo indica |

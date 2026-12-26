@@ -8,7 +8,7 @@ keywords: [call recorder cloud backup, where are recordings stored, wifi only ba
 
 # Copia privada en la nube
 
-La copia privada en la nube está desactivada hasta que la actives. Hasta entonces, todas las grabaciones se quedan en este teléfono y nada de una llamada sale de él. Al activarla, una copia llega a la biblioteca web. Speak va aparte: cuando dictas una nota, ese clip se envía para convertirlo en texto, y solo si aceptas.
+La copia privada en la nube está desactivada hasta que la actives. Hasta entonces, todas las grabaciones se quedan en este teléfono y nada de una llamada sale de él. Al activarla, una copia llega a la biblioteca web. Speak va aparte: cuando dictas una nota, ese clip se envía para convertirlo en texto, y solo si aceptas. Speak está en la app para Android desde la versión 1.8.
 
 :::note
 Las leyes sobre grabación varían; eres responsable de obtener el consentimiento que se exija donde estés. Esto es información general, no asesoría legal.

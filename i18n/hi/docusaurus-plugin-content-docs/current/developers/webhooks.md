@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **CallVault में कुछ होते ही वेबहुक आपके अपने सर्वर को बताता है: आपके खाते में कोई रिकॉर्डिंग जुड़ी, या उसका ऑडियो पूरा अपलोड हुआ। CallVault रिकॉर्डिंग की जानकारी के साथ हस्ताक्षर वाला `POST` भेजता है, संपर्क का नाम, फ़ोन नंबर, नोट का टेक्स्ट या ऑडियो कभी नहीं।** इनकी ज़रूरत हो, तो उन्हें [एक्सेस कुंजी](/developers/api) से लें।
 
-संदेशों पर [Standard Webhooks](https://www.standardwebhooks.com/) के तरीके से हस्ताक्षर होते हैं, इसलिए उसे लागू करने वाली कोई भी लाइब्रेरी उन्हें जांच सकती है।
+संदेशों पर <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> के तरीके से हस्ताक्षर होते हैं, इसलिए उसे लागू करने वाली कोई भी लाइब्रेरी उन्हें जांच सकती है।
 
 ## पता जोड़ना {#adding-an-address}
 

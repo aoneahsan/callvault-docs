@@ -34,7 +34,7 @@ topics: [المقارنة, الانتقال]
 | ما يفعله | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | يسجّل المكالمات الهاتفية على Android | نعم | نعم (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
-| يبدأ التسجيل من تلقاء نفسه | نعم | غير مذكور في موقعه |
+| يبدأ التسجيل من تلقاء نفسه | نعم | جزئيًا (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | يسجّل مكالمات WhatsApp وغيرها من مكالمات الإنترنت | لا | غير مذكور في موقعه |
 | صوت الطرف الآخر واضح من دون مكبر الصوت | جزئيًا | غير مذكور في موقعه |
 | يُعلن التسجيل أثناء المكالمة | لا | غير مذكور في موقعه |

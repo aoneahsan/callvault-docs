@@ -34,7 +34,7 @@ topics: [сравнение, переход]
 | Что умеет | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Записывает телефонные звонки на Android | Да | Да (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
-| Начинает запись само | Да | Не указано на их сайте |
+| Начинает запись само | Да | Частично (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Записывает WhatsApp и другие интернет-звонки | Нет | Не указано на их сайте |
 | Собеседника хорошо слышно без громкой связи | Частично | Не указано на их сайте |
 | Сообщает о записи во время звонка | Нет | Не указано на их сайте |

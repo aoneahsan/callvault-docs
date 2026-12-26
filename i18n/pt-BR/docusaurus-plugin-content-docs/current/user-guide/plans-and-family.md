@@ -8,17 +8,19 @@ keywords: [call recorder cloud storage plans, family plan call recorder, callvau
 
 # Planos e Family
 
-Os planos mudam o backup privado na nuvem e nada mais. Gravação, importação, reprodução, busca, notas, favoritos e exportação são grátis em todos os planos.
+Os planos aumentam seus limites de backup privado na nuvem, notas ditadas e apps conectados. Gravação, importação, reprodução, busca, notas, favoritos e exportação são grátis em todos os planos.
 
 ## Quanto espaço na nuvem eu tenho? {#how-much-cloud-storage-do-i-get}
 
 O Free inclui 2 GB, o Pro 20 GB e o Family 30 GB para cada membro; um administrador pode aumentar um limite.
 
-| Plano | Preço | Backup na nuvem | Por gravação | Envios por hora |
-|---|---|---|---|---|
-| Free | 0 | 2 GB | 100 MB | 60 |
-| Pro | 4,99 USD por mês ou 39 USD por ano | 20 GB | 100 MB | 300 |
-| Family | 9,99 USD por vaga ao mês ou 79 USD por vaga ao ano; mínimo de 3 vagas | 30 GB para cada membro | 100 MB | 600 |
+| Plano | Preço | Backup na nuvem | Arquivos com backup | Por gravação | Envios por hora |
+|---|---|---|---|---|---|
+| Free | 0 | 2 GB | 2.000 | 100 MB | 60 |
+| Pro | 4,99 USD por mês ou 39 USD por ano | 20 GB | 20.000 | 100 MB | 300 |
+| Family | 9,99 USD por vaga ao mês ou 79 USD por vaga ao ano; mínimo de 3 vagas | 30 GB para cada membro | 30.000 | 100 MB | 600 |
+
+As notas ditadas com o Speak têm limite de 10 por mês no Free, 100 no Pro e 200 no Family. Os limites de chaves de acesso, assistentes e webhooks estão em [CallVault para desenvolvedores](/developers#limits-on-each-plan).
 
 Cada número acima fica em um registro que um administrador mantém. São os valores com que o CallVault é lançado, não constantes compiladas no app, então um administrador pode aumentar o limite de uma única conta sem publicar uma nova versão.
 
@@ -37,7 +39,7 @@ Uma pessoa é a responsável pelo grupo familiar e convida as outras por e-mail.
 
 ## Como funcionam os convites? {#how-do-invites-work}
 
-Em Perfil está seu link de convite. Quando 3 pessoas que você convidou entram com o Google, você ganha 1 mês de Pro, até 6 meses por ano. A equipe do CallVault pode mudar esses números, e Perfil sempre mostra os atuais. Você vê quantas pessoas entraram, nunca quem são.
+Em Perfil está seu link de convite. Quando 3 pessoas que você convidou entram com o Google, você ganha 1 mês de Pro, até 6 meses por ano. A equipe do CallVault pode mudar esses números, e Perfil sempre mostra os atuais. Você vê quantas pessoas entraram, nunca quem são. O app Android tem isso a partir da versão 1.8.
 
 ## Sair de um grupo familiar {#leaving-a-household}
 

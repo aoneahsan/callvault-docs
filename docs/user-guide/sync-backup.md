@@ -8,7 +8,7 @@ keywords: [call recorder cloud backup, where are recordings stored, wifi only ba
 
 # Private cloud backup
 
-Private cloud backup is off until you turn it on. Until then, every recording stays on this phone and nothing about a call leaves it. Turn it on and a copy reaches the web library. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree.
+Private cloud backup is off until you turn it on. Until then, every recording stays on this phone and nothing about a call leaves it. Turn it on and a copy reaches the web library. Speak is separate: when you dictate a note, that clip is sent to be turned into text, and only after you agree. Speak is in the Android app from version 1.8.
 
 :::note
 Recording laws vary; you are responsible for getting any consent required where you are. This is general information, not legal advice.

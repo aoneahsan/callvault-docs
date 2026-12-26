@@ -11,7 +11,7 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 **开启两步登录后，登录 CallVault 时除了 Google 账号，还需要输入身份验证器应用中的六位验证码。即使有人进入你的 Google 账号，也无法打开你的录音**。它对所有人都是可选的，对 CallVault 自己的团队则是必需的。
 
-它位于**安全**中：在手机上是“设置 → 隐私与安全 → 安全”；在[网页录音库](https://callvault.aoneahsan.com/app/security)中，它在侧边栏里，窄屏幕上则是“个人资料”标签页中的**安全**一行。两处显示的是相同的设置。
+它位于**安全**中：在手机上是“设置 → 隐私与安全 → 安全”；在[网页录音库](https://callvault.aoneahsan.com/app/security)中，它在侧边栏里，窄屏幕上则是“个人资料”标签页中的**安全**一行。两处显示的是相同的设置。Android 应用从 1.8 版开始提供此功能。
 
 ## 设置两步登录 {#setting-it-up}
 

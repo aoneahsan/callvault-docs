@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **Вебхук сразу сообщает вашему серверу, что в CallVault что-то произошло: в ваш аккаунт добавлена запись или завершилась загрузка её аудио. CallVault отправляет подписанный `POST` со сведениями о записи, но никогда не отправляет имя контакта, номер телефона, текст заметки или аудио.** Заметку и аудио при необходимости можно получить с [ключом доступа](/developers/api).
 
-Сообщения подписаны по стандарту [Standard Webhooks](https://www.standardwebhooks.com/), поэтому проверить их может любая библиотека, которая его поддерживает.
+Сообщения подписаны по стандарту <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>, поэтому проверить их может любая библиотека, которая его поддерживает.
 
 ## Как добавить адрес {#adding-an-address}
 

@@ -33,7 +33,7 @@ topics: [比較, 乗り換え]
 | 機能 | CallVault | Boldbeast Call Recorder |
 |---|---|---|
 | Androidで電話の通話を録音する | はい | はい（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自動で録音を始める | はい | 公式サイトに記載なし |
+| 自動で録音を始める | はい | 一部（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | WhatsAppなどのインターネット通話を録音する | いいえ | 公式サイトに記載なし |
 | スピーカーなしでも相手の声がはっきり入る | 一部 | 公式サイトに記載なし |
 | 録音していることを通話中に音声で知らせる | いいえ | 公式サイトに記載なし |

@@ -11,7 +11,7 @@ keywords: [callvault webhooks, verify webhook signature, standard webhooks node,
 
 **يصل إشعار Webhook إلى خادمك لحظة وقوع حدث في CallVault: إضافة تسجيل إلى حسابك، أو اكتمال رفع صوته. يرسل CallVault طلب `POST` موقّعًا يحمل تفاصيل التسجيل، ولا يحمل أبدًا اسم جهة اتصال أو رقم هاتف أو نص ملاحظة أو صوتًا.** وعند الحاجة إلى هذه البيانات، يمكنك جلبها بـ[مفتاح وصول](/developers/api).
 
-تُوقَّع الرسائل بطريقة [Standard Webhooks](https://www.standardwebhooks.com/)، فتستطيع أي مكتبة تدعم هذا المعيار التحقق منها.
+تُوقَّع الرسائل بطريقة <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>، فتستطيع أي مكتبة تدعم هذا المعيار التحقق منها.
 
 ## إضافة عنوان {#adding-an-address}
 

@@ -11,7 +11,7 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 **Avec la connexion en deux étapes activée, se connecter à CallVault demande un code à six chiffres d’une appli d’authentification en plus de votre compte Google. Quelqu’un qui s’introduit dans votre compte Google ne peut toujours pas ouvrir vos enregistrements.** Elle est facultative pour tout le monde, et obligatoire pour l’équipe de CallVault.
 
-Elle se trouve sous **Sécurité** : sur le téléphone, dans Paramètres → Confidentialité et sécurité → Sécurité, et dans la [bibliothèque web](https://callvault.aoneahsan.com/app/security), dans la barre latérale ou, sur un écran étroit, sur la ligne **Sécurité** de l’onglet Profil. Les deux montrent les mêmes réglages.
+Elle se trouve sous **Sécurité** : sur le téléphone, dans Paramètres → Confidentialité et sécurité → Sécurité, et dans la [bibliothèque web](https://callvault.aoneahsan.com/app/security), dans la barre latérale ou, sur un écran étroit, sur la ligne **Sécurité** de l’onglet Profil. Les deux montrent les mêmes réglages. L’appli Android le propose à partir de la version 1.8.
 
 ## La configurer {#setting-it-up}
 

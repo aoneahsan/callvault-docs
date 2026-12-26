@@ -8,17 +8,19 @@ keywords: [call recorder cloud storage plans, family plan call recorder, callvau
 
 # Plans and Family
 
-Plans change private cloud backup and nothing else. Recording, import, playback, search, notes, favorites and export are free on every plan.
+Plans raise your limits on private cloud backup, dictated notes and connected apps. Recording, import, playback, search, notes, favorites and export are free on every plan.
 
 ## How much cloud storage do I get? {#how-much-cloud-storage-do-i-get}
 
 Free includes 2 GB, Pro 20 GB and Family 30 GB for each member; an administrator can raise a limit.
 
-| Plan | Price | Cloud backup | Per recording | Uploads an hour |
-|---|---|---|---|---|
-| Free | 0 | 2 GB | 100 MB | 60 |
-| Pro | 4.99 USD a month or 39 USD a year | 20 GB | 100 MB | 300 |
-| Family | 9.99 USD per seat a month or 79 USD per seat a year; 3 seats minimum | 30 GB for each member | 100 MB | 600 |
+| Plan | Price | Cloud backup | Backed-up files | Per recording | Uploads an hour |
+|---|---|---|---|---|---|
+| Free | 0 | 2 GB | 2,000 | 100 MB | 60 |
+| Pro | 4.99 USD a month or 39 USD a year | 20 GB | 20,000 | 100 MB | 300 |
+| Family | 9.99 USD per seat a month or 79 USD per seat a year; 3 seats minimum | 30 GB for each member | 30,000 | 100 MB | 600 |
+
+Notes you dictate with Speak are limited to 10 a month on Free, 100 on Pro and 200 on Family. The limits for access keys, assistants and webhooks are on [CallVault for developers](/developers#limits-on-each-plan).
 
 Every number there sits on a row an administrator maintains. They are the values CallVault launches with, not constants compiled into the app, so an administrator can raise a limit for a single account without shipping a new build.
 
@@ -37,7 +39,7 @@ One person owns the household and invites the others by email. A household holds
 
 ## How do invites work? {#how-do-invites-work}
 
-Profile has your invite link. When 3 people you invite sign in with Google, you get 1 month of Pro, up to 6 months a year. CallVault's team can change these numbers, and Profile always shows the current ones. You see how many people joined, never who they are.
+Profile has your invite link. When 3 people you invite sign in with Google, you get 1 month of Pro, up to 6 months a year. CallVault's team can change these numbers, and Profile always shows the current ones. You see how many people joined, never who they are. The Android app has this from version 1.8.
 
 ## Leaving a household {#leaving-a-household}
 
