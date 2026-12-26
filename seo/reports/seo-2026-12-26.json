@@ -335,7 +335,7 @@
    ]
   },
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (2 open, 0 waived, 0 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 500,
    "of": 880,
    "results": [
@@ -534,15 +534,8 @@
     {
      "id": "SEO-33",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://callvault-docs.aoneahsan.com/",
-       "measured": "performance 81",
-       "expected": "performance 90"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-34",
@@ -552,7 +545,7 @@
      "evidence": [
       {
        "url": "https://callvault-docs.aoneahsan.com/",
-       "measured": "TBT 525",
+       "measured": "LCP 2.5",
        "expected": "LCP 2.5 s, TBT 200 ms"
       }
      ]

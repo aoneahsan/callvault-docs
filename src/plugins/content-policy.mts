@@ -17,8 +17,8 @@ function policyFor(html: string): string {
   return [
     "default-src 'self'",
     ["script-src 'self'", ...hashes, 'https://www.googletagmanager.com'].join(' '),
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-    "font-src 'self' data: https://fonts.gstatic.com",
+    "style-src 'self' 'unsafe-inline'",
+    "font-src 'self' data:",
     "img-src 'self' data: https:",
     `connect-src 'self' ${GOOGLE}`,
     "worker-src 'self' blob:",
