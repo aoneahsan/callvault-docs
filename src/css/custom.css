@@ -74,7 +74,8 @@ main p > a:not([class*='button'], [class*='card']) {
 @media (min-width: 2200px) { :root { --ifm-font-size-base: 137.5%; } }
 
 /* The phone menu: every row and button is a thumb wide. */
-.navbar__toggle, .navbar-sidebar__close { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
+@media (width <= 996px) { .navbar__toggle { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; } }
+.navbar-sidebar__close { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
 .navbar-sidebar .menu__link { display: flex; align-items: center; min-height: 44px; }
 .navbar-sidebar .menu__caret { min-width: 44px; min-height: 44px; }
 
