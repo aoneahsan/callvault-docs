@@ -1,6 +1,6 @@
 ---
 title: "从 Truecaller 迁移到 CallVault"
-description: "如何一步步从 Truecaller 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Truecaller。信息核对于 2026年12月20日。"
+description: "如何一步步从 Truecaller 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Truecaller。信息核对于 2026年12月26日。"
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [对比, 迁移]
@@ -8,7 +8,7 @@ topics: [对比, 迁移]
 
 # 从 Truecaller 迁移到 CallVault
 
-来电识别和骚扰拦截应用，通话录音列在其 Premium 套餐中。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月20日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/truecaller)。
+来电识别和骚扰拦截应用，通话录音列在其 Premium 套餐中。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月26日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/truecaller)。
 
 ## 你应该迁移吗？ {#should-you-move}
 

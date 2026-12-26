@@ -1,6 +1,6 @@
 ---
 title: "Переход с Truecaller на CallVault"
-description: "Как шаг за шагом перейти с Truecaller на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 20 декабря 2026 г."
+description: "Как шаг за шагом перейти с Truecaller на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 26 декабря 2026 г."
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [сравнение, переход]
@@ -8,7 +8,7 @@ topics: [сравнение, переход]
 
 # Переход с Truecaller на CallVault
 
-Определитель номера и блокировщик спама, у которого запись звонков указана в тарифе Premium. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 20 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/truecaller).
+Определитель номера и блокировщик спама, у которого запись звонков указана в тарифе Premium. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 26 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/truecaller).
 
 ## Стоит ли переходить? {#should-you-move}
 

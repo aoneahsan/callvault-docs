@@ -1,6 +1,6 @@
 ---
 title: "从 Automatic Call Recorder Pro 迁移到 CallVault"
-description: "如何一步步从 Automatic Call Recorder Pro 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Automatic Call Recorder Pro。信息核对于 2026年12月20日。"
+description: "如何一步步从 Automatic Call Recorder Pro 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Automatic Call Recorder Pro。信息核对于 2026年12月26日。"
 sidebar_label: "Automatic Call Recorder Pro"
 sidebar_position: 8
 topics: [对比, 迁移]
@@ -8,7 +8,7 @@ topics: [对比, 迁移]
 
 # 从 Automatic Call Recorder Pro 迁移到 CallVault
 
-SMSROBOT LTD 推出的通话录音应用，其 Google Play 页面显示上次更新时间为 2022年11月1日。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.smsrobot.callu&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月20日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/automatic-call-recorder-pro)。
+SMSROBOT LTD 推出的通话录音应用，其 Google Play 页面显示上次更新时间为 2022年11月1日。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.smsrobot.callu&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月26日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/automatic-call-recorder-pro)。
 
 ## 你应该迁移吗？ {#should-you-move}
 

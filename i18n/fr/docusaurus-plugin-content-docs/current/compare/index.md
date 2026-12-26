@@ -9,7 +9,7 @@ topics: [comparer, changer]
 
 # Passer d’un autre enregistreur à CallVault
 
-Chaque page dit à qui il vaut mieux ne rien changer, puis comment passer à CallVault. Les informations sur les autres applis viennent de leurs propres pages, vérifiées pour la dernière fois le 20 décembre 2026. Les prix côte à côte sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare).
+Chaque page dit à qui il vaut mieux ne rien changer, puis comment passer à CallVault. Les informations sur les autres applis viennent de leurs propres pages, vérifiées pour la dernière fois le 26 décembre 2026. Les prix côte à côte sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare).
 
 - [Cube ACR](/compare/cube-acr)
 - [ACR Phone](/compare/acr-phone)

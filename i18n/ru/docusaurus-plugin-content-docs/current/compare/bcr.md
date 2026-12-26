@@ -1,6 +1,6 @@
 ---
 title: "Переход с BCR на CallVault"
-description: "Как шаг за шагом перейти с BCR на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 20 декабря 2026 г."
+description: "Как шаг за шагом перейти с BCR на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 26 декабря 2026 г."
 sidebar_label: "BCR"
 sidebar_position: 4
 topics: [сравнение, переход]
@@ -8,7 +8,7 @@ topics: [сравнение, переход]
 
 # Переход с BCR на CallVault
 
-Basic Call Recorder: приложение для записи с открытым исходным кодом для телефонов с root или сторонней прошивкой. Факты о нём взяты с <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 20 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/bcr).
+Basic Call Recorder: приложение для записи с открытым исходным кодом для телефонов с root или сторонней прошивкой. Факты о нём взяты с <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 26 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/bcr).
 
 ## Стоит ли переходить? {#should-you-move}
 

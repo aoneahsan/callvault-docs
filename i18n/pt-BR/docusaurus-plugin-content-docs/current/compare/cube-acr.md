@@ -1,6 +1,6 @@
 ---
 title: "Migrar do Cube ACR para o CallVault"
-description: "Como migrar do Cube ACR para o CallVault, o que muda e para quem é melhor ficar no Cube ACR. Informações conferidas em 20 de dezembro de 2026."
+description: "Como migrar do Cube ACR para o CallVault, o que muda e para quem é melhor ficar no Cube ACR. Informações conferidas em 26 de dezembro de 2026."
 sidebar_label: "Cube ACR"
 sidebar_position: 2
 topics: [comparação, migração]
@@ -8,7 +8,7 @@ topics: [comparação, migração]
 
 # Migrar do Cube ACR para o CallVault
 
-Um gravador de chamadas que também cobre chamadas pela internet, como as do WhatsApp, da Cube Apps Ltd. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 20 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
+Um gravador de chamadas que também cobre chamadas pela internet, como as do WhatsApp, da Cube Apps Ltd. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 26 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
 
 ## Vale a pena migrar? {#should-you-move}
 

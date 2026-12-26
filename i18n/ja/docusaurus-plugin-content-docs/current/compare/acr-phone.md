@@ -1,6 +1,6 @@
 ---
 title: "ACR PhoneからCallVaultへの乗り換え"
-description: "ACR PhoneからCallVaultに乗り換える方法を説明します。乗り換えると変わること、ACR Phoneを使い続けた方がよい人もわかります。情報の確認日: 2026年12月20日。"
+description: "ACR PhoneからCallVaultに乗り換える方法を説明します。乗り換えると変わること、ACR Phoneを使い続けた方がよい人もわかります。情報の確認日: 2026年12月26日。"
 sidebar_label: "ACR Phone"
 sidebar_position: 3
 topics: [比較, 乗り換え]
@@ -8,7 +8,7 @@ topics: [比較, 乗り換え]
 
 # ACR PhoneからCallVaultへの乗り換え
 
-NLL Appsの、標準の電話アプリの代わりに使うアプリ。対応する端末で通話を録音できます。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月20日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/acr-phone)にあります。
+NLL Appsの、標準の電話アプリの代わりに使うアプリ。対応する端末で通話を録音できます。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月26日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/acr-phone)にあります。
 
 ## 乗り換えるべきですか？ {#should-you-move}
 

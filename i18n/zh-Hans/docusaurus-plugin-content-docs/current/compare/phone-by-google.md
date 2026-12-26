@@ -1,6 +1,6 @@
 ---
 title: "从 Phone by Google 迁移到 CallVault"
-description: "如何一步步从 Phone by Google 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Phone by Google。信息核对于 2026年12月20日。"
+description: "如何一步步从 Phone by Google 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Phone by Google。信息核对于 2026年12月26日。"
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [对比, 迁移]
@@ -8,7 +8,7 @@ topics: [对比, 迁移]
 
 # 从 Phone by Google 迁移到 CallVault
 
-Google 自家的电话应用，在特定设备和运营商上可以录音。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月20日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/phone-by-google)。
+Google 自家的电话应用，在特定设备和运营商上可以录音。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月26日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/phone-by-google)。
 
 ## 你应该迁移吗？ {#should-you-move}
 
@@ -33,7 +33,7 @@ Google 自家的电话应用，在特定设备和运营商上可以录音。相�
 | 功能 | CallVault | Phone by Google |
 |---|---|---|
 | 录制 Android 手机通话 | 是 | 部分（<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 自动开始录音 | 是 | 其网站未说明 |
+| 自动开始录音 | 是 | 部分（<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 录制 WhatsApp 等网络通话 | 否 | 其网站未说明 |
 | 不开免提也能听清对方 | 部分 | 其网站未说明 |
 | 在通话中播报正在录音 | 否 | 是（<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |

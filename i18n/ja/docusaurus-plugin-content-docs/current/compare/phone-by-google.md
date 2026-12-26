@@ -1,6 +1,6 @@
 ---
 title: "Phone by GoogleからCallVaultへの乗り換え"
-description: "Phone by GoogleからCallVaultに乗り換える方法を説明します。乗り換えると変わること、Phone by Googleを使い続けた方がよい人もわかります。情報の確認日: 2026年12月20日。"
+description: "Phone by GoogleからCallVaultに乗り換える方法を説明します。乗り換えると変わること、Phone by Googleを使い続けた方がよい人もわかります。情報の確認日: 2026年12月26日。"
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [比較, 乗り換え]
@@ -8,7 +8,7 @@ topics: [比較, 乗り換え]
 
 # Phone by GoogleからCallVaultへの乗り換え
 
-Googleの電話アプリ。一部の端末と通信事業者で通話を録音できます。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月20日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/phone-by-google)にあります。
+Googleの電話アプリ。一部の端末と通信事業者で通話を録音できます。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月26日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/phone-by-google)にあります。
 
 ## 乗り換えるべきですか？ {#should-you-move}
 
@@ -33,7 +33,7 @@ Googleの電話アプリ。一部の端末と通信事業者で通話を録音�
 | 機能 | CallVault | Phone by Google |
 |---|---|---|
 | Androidで電話の通話を録音する | はい | 一部（<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自動で録音を始める | はい | 公式サイトに記載なし |
+| 自動で録音を始める | はい | 一部（<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | WhatsAppなどのインターネット通話を録音する | いいえ | 公式サイトに記載なし |
 | スピーカーなしでも相手の声がはっきり入る | 一部 | 公式サイトに記載なし |
 | 録音していることを通話中に音声で知らせる | いいえ | はい（<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |

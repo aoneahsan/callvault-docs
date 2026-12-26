@@ -1,6 +1,6 @@
 ---
 title: "Переход с Phone by Google на CallVault"
-description: "Как шаг за шагом перейти с Phone by Google на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 20 декабря 2026 г."
+description: "Как шаг за шагом перейти с Phone by Google на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 26 декабря 2026 г."
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [сравнение, переход]
@@ -8,7 +8,7 @@ topics: [сравнение, переход]
 
 # Переход с Phone by Google на CallVault
 
-Собственное приложение «Телефон» от Google с записью звонков на некоторых устройствах и у некоторых операторов. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 20 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
+Собственное приложение «Телефон» от Google с записью звонков на некоторых устройствах и у некоторых операторов. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 26 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
 
 ## Стоит ли переходить? {#should-you-move}
 
@@ -33,7 +33,7 @@ topics: [сравнение, переход]
 | Что умеет | CallVault | Phone by Google |
 |---|---|---|
 | Записывает телефонные звонки на Android | Да | Частично (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
-| Начинает запись само | Да | Не указано на их сайте |
+| Начинает запись само | Да | Частично (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Записывает WhatsApp и другие интернет-звонки | Нет | Не указано на их сайте |
 | Собеседника хорошо слышно без громкой связи | Частично | Не указано на их сайте |
 | Сообщает о записи во время звонка | Нет | Да (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |

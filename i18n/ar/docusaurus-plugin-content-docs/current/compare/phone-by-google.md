@@ -1,6 +1,6 @@
 ---
 title: "الانتقال من ⁨Phone by Google⁩ إلى CallVault"
-description: "كيفية الانتقال من ⁨Phone by Google⁩ إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع ⁨Phone by Google⁩. تم التحقق من الحقائق في 20 ديسمبر 2026."
+description: "كيفية الانتقال من ⁨Phone by Google⁩ إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع ⁨Phone by Google⁩. تم التحقق من الحقائق في 26 ديسمبر 2026."
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [المقارنة, الانتقال]
@@ -8,7 +8,7 @@ topics: [المقارنة, الانتقال]
 
 # الانتقال من ⁨Phone by Google⁩ إلى CallVault
 
-تطبيق الهاتف من Google، مع تسجيل المكالمات على أجهزة وشركات اتصالات معيّنة. الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 20 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
+تطبيق الهاتف من Google، مع تسجيل المكالمات على أجهزة وشركات اتصالات معيّنة. الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 26 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
 
 ## هل ينبغي أن تنتقل؟ {#should-you-move}
 
@@ -33,7 +33,7 @@ topics: [المقارنة, الانتقال]
 | ما يفعله | CallVault | Phone by Google |
 |---|---|---|
 | يسجّل المكالمات الهاتفية على Android | نعم | جزئيًا (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
-| يبدأ التسجيل من تلقاء نفسه | نعم | غير مذكور في موقعه |
+| يبدأ التسجيل من تلقاء نفسه | نعم | جزئيًا (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | يسجّل مكالمات WhatsApp وغيرها من مكالمات الإنترنت | لا | غير مذكور في موقعه |
 | صوت الطرف الآخر واضح من دون مكبر الصوت | جزئيًا | غير مذكور في موقعه |
 | يُعلن التسجيل أثناء المكالمة | لا | نعم (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |

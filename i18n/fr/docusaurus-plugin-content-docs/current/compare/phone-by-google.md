@@ -1,6 +1,6 @@
 ---
 title: "Passer de Phone by Google à CallVault"
-description: "Comment passer de Phone by Google à CallVault, ce qui change et qui a intérêt à garder Phone by Google. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de Phone by Google à CallVault, ce qui change et qui a intérêt à garder Phone by Google. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [comparer, changer]
@@ -8,7 +8,7 @@ topics: [comparer, changer]
 
 # Passer de Phone by Google à CallVault
 
-L’appli de téléphone de Google, avec enregistrement des appels sur certains appareils et chez certains opérateurs. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
+L’appli de téléphone de Google, avec enregistrement des appels sur certains appareils et chez certains opérateurs. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
 
 ## Faut-il changer ? {#should-you-move}
 
@@ -33,7 +33,7 @@ Changez si ceci compte davantage :
 | Ce que fait l’appli | CallVault | Phone by Google |
 |---|---|---|
 | Enregistre les appels téléphoniques sur Android | Oui | En partie (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
-| Commence à enregistrer toute seule | Oui | Non précisé sur son site |
+| Commence à enregistrer toute seule | Oui | En partie (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Enregistre les appels WhatsApp et autres appels par Internet | Non | Non précisé sur son site |
 | Le correspondant s’entend nettement sans haut-parleur | En partie | Non précisé sur son site |
 | Annonce l’enregistrement pendant l’appel | Non | Oui (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |

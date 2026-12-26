@@ -1,6 +1,6 @@
 ---
 title: "Phone by Google سے CallVault پر منتقلی"
-description: "Phone by Google سے CallVault پر منتقل ہونے کے مراحل، اس سے کیا بدلتا ہے، اور کس کے لیے Phone by Google پر رہنا بہتر ہے۔ حقائق 20 دسمبر 2026 کو جانچے گئے۔"
+description: "Phone by Google سے CallVault پر منتقل ہونے کے مراحل، اس سے کیا بدلتا ہے، اور کس کے لیے Phone by Google پر رہنا بہتر ہے۔ حقائق 26 دسمبر 2026 کو جانچے گئے۔"
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [موازنہ, منتقلی]
@@ -8,7 +8,7 @@ topics: [موازنہ, منتقلی]
 
 # Phone by Google سے CallVault پر منتقلی
 
-Google کی اپنی فون ایپ، جس میں کچھ ڈیوائسز اور نیٹ ورک کمپنیوں پر کال ریکارڈنگ ہے۔ اس کے بارے میں حقائق <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">اس کے اپنے صفحے</a> سے لیے گئے ہیں، آخری جانچ 20 دسمبر 2026۔ قیمتیں اور تفصیلی موازنہ [CallVault کی سائٹ](https://callvault.aoneahsan.com/compare/phone-by-google) پر ہیں۔
+Google کی اپنی فون ایپ، جس میں کچھ ڈیوائسز اور نیٹ ورک کمپنیوں پر کال ریکارڈنگ ہے۔ اس کے بارے میں حقائق <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">اس کے اپنے صفحے</a> سے لیے گئے ہیں، آخری جانچ 26 دسمبر 2026۔ قیمتیں اور تفصیلی موازنہ [CallVault کی سائٹ](https://callvault.aoneahsan.com/compare/phone-by-google) پر ہیں۔
 
 ## کیا آپ کو منتقل ہونا چاہیے؟ {#should-you-move}
 
@@ -33,7 +33,7 @@ Google کی اپنی فون ایپ، جس میں کچھ ڈیوائسز اور ن
 | کام | CallVault | Phone by Google |
 |---|---|---|
 | Android پر فون کالیں ریکارڈ کرتا ہے | ہاں | جزوی طور پر (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
-| ریکارڈنگ خود شروع کرتا ہے | ہاں | ان کی سائٹ پر درج نہیں |
+| ریکارڈنگ خود شروع کرتا ہے | ہاں | جزوی طور پر (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
 | WhatsApp اور دوسری انٹرنیٹ کالیں ریکارڈ کرتا ہے | نہیں | ان کی سائٹ پر درج نہیں |
 | اسپیکر کے بغیر بھی دوسرے شخص کی آواز صاف آتی ہے | جزوی طور پر | ان کی سائٹ پر درج نہیں |
 | کال پر ریکارڈنگ کا اعلان کرتا ہے | نہیں | ہاں (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |

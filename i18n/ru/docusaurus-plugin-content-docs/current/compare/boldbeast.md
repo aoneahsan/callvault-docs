@@ -1,7 +1,7 @@
 ---
 title: "Переход с Boldbeast Call Recorder на CallVault"
 title_meta: "С Boldbeast Call Recorder на CallVault"
-description: "Как перейти с Boldbeast Call Recorder на CallVault, что при этом изменится и кому лучше остаться. Факты проверены 20 декабря 2026 г."
+description: "Как перейти с Boldbeast Call Recorder на CallVault, что при этом изменится и кому лучше остаться. Факты проверены 26 декабря 2026 г."
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7
 topics: [сравнение, переход]
@@ -9,7 +9,7 @@ topics: [сравнение, переход]
 
 # Переход с Boldbeast Call Recorder на CallVault
 
-Давно существующее приложение для записи на Android, доступное как APK на собственном сайте, с настройками для телефонов, которым нужен root. Факты о нём взяты с <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 20 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/boldbeast).
+Давно существующее приложение для записи на Android, доступное как APK на собственном сайте, с настройками для телефонов, которым нужен root. Факты о нём взяты с <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 26 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/boldbeast).
 
 ## Стоит ли переходить? {#should-you-move}
 
@@ -36,7 +36,7 @@ topics: [сравнение, переход]
 | Записывает телефонные звонки на Android | Да | Да (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Начинает запись само | Да | Частично (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Записывает WhatsApp и другие интернет-звонки | Нет | Не указано на их сайте |
-| Собеседника хорошо слышно без громкой связи | Частично | Не указано на их сайте |
+| Собеседника хорошо слышно без громкой связи | Частично | Частично (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Сообщает о записи во время звонка | Нет | Не указано на их сайте |
 | Работает без root-доступа | Да | Частично (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Устанавливается из Google Play | Нет | Не указано на их сайте |

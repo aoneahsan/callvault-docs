@@ -1,6 +1,6 @@
 ---
 title: "ACR Phone سے CallVault پر منتقلی"
-description: "ACR Phone سے CallVault پر منتقل ہونے کے مراحل، اس سے کیا بدلتا ہے، اور کس کے لیے ACR Phone پر رہنا بہتر ہے۔ حقائق 20 دسمبر 2026 کو جانچے گئے۔"
+description: "ACR Phone سے CallVault پر منتقل ہونے کے مراحل، اس سے کیا بدلتا ہے، اور کس کے لیے ACR Phone پر رہنا بہتر ہے۔ حقائق 26 دسمبر 2026 کو جانچے گئے۔"
 sidebar_label: "ACR Phone"
 sidebar_position: 3
 topics: [موازنہ, منتقلی]
@@ -8,7 +8,7 @@ topics: [موازنہ, منتقلی]
 
 # ACR Phone سے CallVault پر منتقلی
 
-NLL Apps کی متبادل فون ایپ، جس میں مطابقت رکھنے والی ڈیوائسز پر کال ریکارڈنگ ہے۔ اس کے بارے میں حقائق <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">اس کے اپنے صفحے</a> سے لیے گئے ہیں، آخری جانچ 20 دسمبر 2026۔ قیمتیں اور تفصیلی موازنہ [CallVault کی سائٹ](https://callvault.aoneahsan.com/compare/acr-phone) پر ہیں۔
+NLL Apps کی متبادل فون ایپ، جس میں مطابقت رکھنے والی ڈیوائسز پر کال ریکارڈنگ ہے۔ اس کے بارے میں حقائق <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">اس کے اپنے صفحے</a> سے لیے گئے ہیں، آخری جانچ 26 دسمبر 2026۔ قیمتیں اور تفصیلی موازنہ [CallVault کی سائٹ](https://callvault.aoneahsan.com/compare/acr-phone) پر ہیں۔
 
 ## کیا آپ کو منتقل ہونا چاہیے؟ {#should-you-move}
 

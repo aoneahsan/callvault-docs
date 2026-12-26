@@ -1,6 +1,6 @@
 ---
 title: "Passer de Truecaller à CallVault"
-description: "Comment passer de Truecaller à CallVault, ce qui change et qui a intérêt à garder Truecaller. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de Truecaller à CallVault, ce qui change et qui a intérêt à garder Truecaller. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [comparer, changer]
@@ -8,7 +8,7 @@ topics: [comparer, changer]
 
 # Passer de Truecaller à CallVault
 
-Une appli d’identification de l’appelant et de blocage du spam, où l’enregistrement des appels figure dans la formule Premium. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/truecaller).
+Une appli d’identification de l’appelant et de blocage du spam, où l’enregistrement des appels figure dans la formule Premium. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/truecaller).
 
 ## Faut-il changer ? {#should-you-move}
 

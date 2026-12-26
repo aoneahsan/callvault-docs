@@ -1,6 +1,6 @@
 ---
 title: "从 CallApp 迁移到 CallVault"
-description: "如何一步步从 CallApp 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 CallApp。信息核对于 2026年12月20日。"
+description: "如何一步步从 CallApp 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 CallApp。信息核对于 2026年12月26日。"
 sidebar_label: "CallApp"
 sidebar_position: 11
 topics: [对比, 迁移]
@@ -8,7 +8,7 @@ topics: [对比, 迁移]
 
 # 从 CallApp 迁移到 CallVault
 
-集来电识别、骚扰拦截和短信于一体的应用，带有自动通话录音功能。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月20日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/callapp)。
+集来电识别、骚扰拦截和短信于一体的应用，带有自动通话录音功能。相关信息来自<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月26日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/callapp)。
 
 ## 你应该迁移吗？ {#should-you-move}
 

@@ -9,7 +9,7 @@ topics: [对比, 迁移]
 
 # 从其他录音应用迁移到 CallVault
 
-每一页都先说明哪些人应该留在原来的应用，再说明如何迁移。其他应用的相关信息来自它们自己的页面，最后核对于 2026年12月20日。各应用的价格对照见 [CallVault 网站](https://callvault.aoneahsan.com/compare)。
+每一页都先说明哪些人应该留在原来的应用，再说明如何迁移。其他应用的相关信息来自它们自己的页面，最后核对于 2026年12月26日。各应用的价格对照见 [CallVault 网站](https://callvault.aoneahsan.com/compare)。
 
 - [Cube ACR](/compare/cube-acr)
 - [ACR Phone](/compare/acr-phone)

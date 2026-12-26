@@ -9,7 +9,7 @@ topics: [comparação, migração]
 
 # Migrar para o CallVault de outro gravador
 
-Cada página diz para quem é melhor ficar onde está e, depois, como migrar. As informações sobre outros apps vêm das próprias páginas deles, verificadas pela última vez em 20 de dezembro de 2026. Os preços lado a lado estão no [site do CallVault](https://callvault.aoneahsan.com/compare).
+Cada página diz para quem é melhor ficar onde está e, depois, como migrar. As informações sobre outros apps vêm das próprias páginas deles, verificadas pela última vez em 26 de dezembro de 2026. Os preços lado a lado estão no [site do CallVault](https://callvault.aoneahsan.com/compare).
 
 - [Cube ACR](/compare/cube-acr)
 - [ACR Phone](/compare/acr-phone)

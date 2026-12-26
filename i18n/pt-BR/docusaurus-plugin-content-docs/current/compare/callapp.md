@@ -1,6 +1,6 @@
 ---
 title: "Migrar do CallApp para o CallVault"
-description: "Como migrar do CallApp para o CallVault, o que muda e para quem é melhor ficar no CallApp. Informações conferidas em 20 de dezembro de 2026."
+description: "Como migrar do CallApp para o CallVault, o que muda e para quem é melhor ficar no CallApp. Informações conferidas em 26 de dezembro de 2026."
 sidebar_label: "CallApp"
 sidebar_position: 11
 topics: [comparação, migração]
@@ -8,7 +8,7 @@ topics: [comparação, migração]
 
 # Migrar do CallApp para o CallVault
 
-Um app de identificação de chamadas, bloqueio de spam e mensagens que inclui um gravador de chamadas automático. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 20 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/callapp).
+Um app de identificação de chamadas, bloqueio de spam e mensagens que inclui um gravador de chamadas automático. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 26 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/callapp).
 
 ## Vale a pena migrar? {#should-you-move}
 

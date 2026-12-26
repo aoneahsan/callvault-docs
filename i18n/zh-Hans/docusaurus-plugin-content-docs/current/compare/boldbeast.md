@@ -1,6 +1,6 @@
 ---
 title: "从 Boldbeast Call Recorder 迁移到 CallVault"
-description: "如何一步步从 Boldbeast Call Recorder 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Boldbeast Call Recorder。信息核对于 2026年12月20日。"
+description: "如何一步步从 Boldbeast Call Recorder 迁移到 CallVault、迁移后有哪些变化，以及哪些人应该继续使用 Boldbeast Call Recorder。信息核对于 2026年12月26日。"
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7
 topics: [对比, 迁移]
@@ -8,7 +8,7 @@ topics: [对比, 迁移]
 
 # 从 Boldbeast Call Recorder 迁移到 CallVault
 
-一款历史较久的 Android 录音应用，在自己的网站上提供 APK，并为需要 root 的手机提供选项。相关信息来自<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月20日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/boldbeast)。
+一款历史较久的 Android 录音应用，在自己的网站上提供 APK，并为需要 root 的手机提供选项。相关信息来自<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">它自己的页面</a>，最后核对于 2026年12月26日。价格和更完整的对比见 [CallVault 网站](https://callvault.aoneahsan.com/compare/boldbeast)。
 
 ## 你应该迁移吗？ {#should-you-move}
 
@@ -35,7 +35,7 @@ topics: [对比, 迁移]
 | 录制 Android 手机通话 | 是 | 是（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 自动开始录音 | 是 | 部分（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 录制 WhatsApp 等网络通话 | 否 | 其网站未说明 |
-| 不开免提也能听清对方 | 部分 | 其网站未说明 |
+| 不开免提也能听清对方 | 部分 | 部分（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 在通话中播报正在录音 | 否 | 其网站未说明 |
 | 手机无需 root 即可使用 | 是 | 部分（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 可从 Google Play 安装 | 否 | 其网站未说明 |

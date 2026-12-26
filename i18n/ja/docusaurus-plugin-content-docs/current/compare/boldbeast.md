@@ -1,6 +1,6 @@
 ---
 title: "Boldbeast Call RecorderからCallVaultへの乗り換え"
-description: "Boldbeast Call RecorderからCallVaultに乗り換える方法を説明します。乗り換えると変わること、Boldbeast Call Recorderを使い続けた方がよい人もわかります。情報の確認日: 2026年12月20日。"
+description: "Boldbeast Call RecorderからCallVaultに乗り換える方法を説明します。乗り換えると変わること、Boldbeast Call Recorderを使い続けた方がよい人もわかります。情報の確認日: 2026年12月26日。"
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7
 topics: [比較, 乗り換え]
@@ -8,7 +8,7 @@ topics: [比較, 乗り換え]
 
 # Boldbeast Call RecorderからCallVaultへの乗り換え
 
-長く続いているAndroidの録音アプリ。公式サイトからAPKで配布され、root化が必要なスマートフォン向けの設定もあります。このアプリの情報は、<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月20日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/boldbeast)にあります。
+長く続いているAndroidの録音アプリ。公式サイトからAPKで配布され、root化が必要なスマートフォン向けの設定もあります。このアプリの情報は、<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月26日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/boldbeast)にあります。
 
 ## 乗り換えるべきですか？ {#should-you-move}
 
@@ -35,7 +35,7 @@ topics: [比較, 乗り換え]
 | Androidで電話の通話を録音する | はい | はい（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | 自動で録音を始める | はい | 一部（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | WhatsAppなどのインターネット通話を録音する | いいえ | 公式サイトに記載なし |
-| スピーカーなしでも相手の声がはっきり入る | 一部 | 公式サイトに記載なし |
+| スピーカーなしでも相手の声がはっきり入る | 一部 | 一部（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | 録音していることを通話中に音声で知らせる | いいえ | 公式サイトに記載なし |
 | スマートフォンをroot化しなくても動く | はい | 一部（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | Google Playからインストールできる | いいえ | 公式サイトに記載なし |

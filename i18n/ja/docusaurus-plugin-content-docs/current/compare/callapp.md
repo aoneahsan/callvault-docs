@@ -1,6 +1,6 @@
 ---
 title: "CallAppからCallVaultへの乗り換え"
-description: "CallAppからCallVaultに乗り換える方法を手順を追って説明します。乗り換えると変わること、CallAppを使い続けた方がよい人もわかります。情報の確認日: 2026年12月20日。"
+description: "CallAppからCallVaultに乗り換える方法を手順を追って説明します。乗り換えると変わること、CallAppを使い続けた方がよい人もわかります。情報の確認日: 2026年12月26日。"
 sidebar_label: "CallApp"
 sidebar_position: 11
 topics: [比較, 乗り換え]
@@ -8,7 +8,7 @@ topics: [比較, 乗り換え]
 
 # CallAppからCallVaultへの乗り換え
 
-発信者番号の識別、迷惑電話のブロック、メッセージのアプリ。自動の通話録音機能も備えています。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月20日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/callapp)にあります。
+発信者番号の識別、迷惑電話のブロック、メッセージのアプリ。自動の通話録音機能も備えています。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月26日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/callapp)にあります。
 
 ## 乗り換えるべきですか？ {#should-you-move}
 

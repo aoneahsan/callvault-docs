@@ -1,6 +1,6 @@
 ---
 title: "الانتقال من Truecaller إلى CallVault"
-description: "كيفية الانتقال من Truecaller إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع Truecaller. تم التحقق من الحقائق في 20 ديسمبر 2026."
+description: "كيفية الانتقال من Truecaller إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع Truecaller. تم التحقق من الحقائق في 26 ديسمبر 2026."
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [المقارنة, الانتقال]
@@ -8,7 +8,7 @@ topics: [المقارنة, الانتقال]
 
 # الانتقال من Truecaller إلى CallVault
 
-تطبيق لهوية المتصل وحظر المكالمات المزعجة، ويُدرج تسجيل المكالمات ضمن خطة Premium فيه. الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 20 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/truecaller).
+تطبيق لهوية المتصل وحظر المكالمات المزعجة، ويُدرج تسجيل المكالمات ضمن خطة Premium فيه. الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 26 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/truecaller).
 
 ## هل ينبغي أن تنتقل؟ {#should-you-move}
 

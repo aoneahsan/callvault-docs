@@ -1,6 +1,6 @@
 ---
 title: "Переход с ACR Phone на CallVault"
-description: "Как шаг за шагом перейти с ACR Phone на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 20 декабря 2026 г."
+description: "Как шаг за шагом перейти с ACR Phone на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 26 декабря 2026 г."
 sidebar_label: "ACR Phone"
 sidebar_position: 3
 topics: [сравнение, переход]
@@ -8,7 +8,7 @@ topics: [сравнение, переход]
 
 # Переход с ACR Phone на CallVault
 
-Замена стандартного приложения «Телефон» от NLL Apps с записью звонков на поддерживаемых устройствах. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 20 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/acr-phone).
+Замена стандартного приложения «Телефон» от NLL Apps с записью звонков на поддерживаемых устройствах. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 26 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/acr-phone).
 
 ## Стоит ли переходить? {#should-you-move}
 

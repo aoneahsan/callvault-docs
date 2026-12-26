@@ -1,6 +1,6 @@
 ---
 title: "Passer de BCR à CallVault"
-description: "Comment passer de BCR à CallVault étape par étape, ce qui change et qui a intérêt à garder BCR. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de BCR à CallVault étape par étape, ce qui change et qui a intérêt à garder BCR. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "BCR"
 sidebar_position: 4
 topics: [comparer, changer]
@@ -8,7 +8,7 @@ topics: [comparer, changer]
 
 # Passer de BCR à CallVault
 
-Basic Call Recorder : un enregistreur open source pour les téléphones rootés ou sous firmware personnalisé. Les informations à son sujet viennent de <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/bcr).
+Basic Call Recorder : un enregistreur open source pour les téléphones rootés ou sous firmware personnalisé. Les informations à son sujet viennent de <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/bcr).
 
 ## Faut-il changer ? {#should-you-move}
 

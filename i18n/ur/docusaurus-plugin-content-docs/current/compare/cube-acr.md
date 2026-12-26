@@ -1,6 +1,6 @@
 ---
 title: "Cube ACR سے CallVault پر منتقلی"
-description: "Cube ACR سے CallVault پر منتقل ہونے کے مراحل، اس سے کیا بدلتا ہے، اور کس کے لیے Cube ACR پر رہنا بہتر ہے۔ حقائق 20 دسمبر 2026 کو جانچے گئے۔"
+description: "Cube ACR سے CallVault پر منتقل ہونے کے مراحل، اس سے کیا بدلتا ہے، اور کس کے لیے Cube ACR پر رہنا بہتر ہے۔ حقائق 26 دسمبر 2026 کو جانچے گئے۔"
 sidebar_label: "Cube ACR"
 sidebar_position: 2
 topics: [موازنہ, منتقلی]
@@ -8,7 +8,7 @@ topics: [موازنہ, منتقلی]
 
 # Cube ACR سے CallVault پر منتقلی
 
-Cube Apps Ltd کا کال ریکارڈر جو WhatsApp جیسی انٹرنیٹ کالیں بھی ریکارڈ کرتا ہے۔ اس کے بارے میں حقائق <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">اس کے اپنے صفحے</a> سے لیے گئے ہیں، آخری جانچ 20 دسمبر 2026۔ قیمتیں اور تفصیلی موازنہ [CallVault کی سائٹ](https://callvault.aoneahsan.com/compare/cube-acr) پر ہیں۔
+Cube Apps Ltd کا کال ریکارڈر جو WhatsApp جیسی انٹرنیٹ کالیں بھی ریکارڈ کرتا ہے۔ اس کے بارے میں حقائق <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">اس کے اپنے صفحے</a> سے لیے گئے ہیں، آخری جانچ 26 دسمبر 2026۔ قیمتیں اور تفصیلی موازنہ [CallVault کی سائٹ](https://callvault.aoneahsan.com/compare/cube-acr) پر ہیں۔
 
 ## کیا آپ کو منتقل ہونا چاہیے؟ {#should-you-move}
 

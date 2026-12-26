@@ -1,6 +1,6 @@
 ---
 title: "TruecallerからCallVaultへの乗り換え"
-description: "TruecallerからCallVaultに乗り換える方法を説明します。乗り換えると変わること、Truecallerを使い続けた方がよい人もわかります。情報の確認日: 2026年12月20日。"
+description: "TruecallerからCallVaultに乗り換える方法を説明します。乗り換えると変わること、Truecallerを使い続けた方がよい人もわかります。情報の確認日: 2026年12月26日。"
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [比較, 乗り換え]
@@ -8,7 +8,7 @@ topics: [比較, 乗り換え]
 
 # TruecallerからCallVaultへの乗り換え
 
-発信者番号の識別と迷惑電話のブロックを行うアプリ。通話録音はPremiumプランの機能とされています。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月20日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/truecaller)にあります。
+発信者番号の識別と迷惑電話のブロックを行うアプリ。通話録音はPremiumプランの機能とされています。このアプリの情報は、<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月26日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/truecaller)にあります。
 
 ## 乗り換えるべきですか？ {#should-you-move}
 

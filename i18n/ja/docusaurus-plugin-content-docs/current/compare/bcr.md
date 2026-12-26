@@ -1,6 +1,6 @@
 ---
 title: "BCRからCallVaultへの乗り換え"
-description: "BCRからCallVaultに乗り換える方法を手順を追って説明します。乗り換えると変わること、BCRを使い続けた方がよい人もわかります。情報の確認日: 2026年12月20日。"
+description: "BCRからCallVaultに乗り換える方法を手順を追って説明します。乗り換えると変わること、BCRを使い続けた方がよい人もわかります。情報の確認日: 2026年12月26日。"
 sidebar_label: "BCR"
 sidebar_position: 4
 topics: [比較, 乗り換え]
@@ -8,7 +8,7 @@ topics: [比較, 乗り換え]
 
 # BCRからCallVaultへの乗り換え
 
-Basic Call Recorder。root化したスマートフォンやカスタムファームウェア向けの、オープンソースの録音アプリです。このアプリの情報は、<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月20日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/bcr)にあります。
+Basic Call Recorder。root化したスマートフォンやカスタムファームウェア向けの、オープンソースの録音アプリです。このアプリの情報は、<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">公式ページ</a>によるもので、最終確認日は2026年12月26日です。料金とより詳しい比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare/bcr)にあります。
 
 ## 乗り換えるべきですか？ {#should-you-move}
 

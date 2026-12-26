@@ -1,7 +1,7 @@
 ---
 title: "الانتقال من ⁨Boldbeast Call Recorder⁩ إلى CallVault"
 title_meta: "من ⁨Boldbeast Call Recorder⁩ إلى CallVault"
-description: "كيفية الانتقال من ⁨Boldbeast Call Recorder⁩ إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع ⁨Boldbeast Call Recorder⁩. تم التحقق من الحقائق في 20 ديسمبر 2026."
+description: "كيفية الانتقال من ⁨Boldbeast Call Recorder⁩ إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع ⁨Boldbeast Call Recorder⁩. تم التحقق من الحقائق في 26 ديسمبر 2026."
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7
 topics: [المقارنة, الانتقال]
@@ -9,7 +9,7 @@ topics: [المقارنة, الانتقال]
 
 # الانتقال من ⁨Boldbeast Call Recorder⁩ إلى CallVault
 
-مسجّل لنظام Android متاح منذ سنوات طويلة، يُقدَّم كملف APK من موقعه، مع خيارات للهواتف التي تحتاج إلى روت. الحقائق عنه مأخوذة من <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 20 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/boldbeast).
+مسجّل لنظام Android متاح منذ سنوات طويلة، يُقدَّم كملف APK من موقعه، مع خيارات للهواتف التي تحتاج إلى روت. الحقائق عنه مأخوذة من <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 26 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/boldbeast).
 
 ## هل ينبغي أن تنتقل؟ {#should-you-move}
 
@@ -36,7 +36,7 @@ topics: [المقارنة, الانتقال]
 | يسجّل المكالمات الهاتفية على Android | نعم | نعم (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | يبدأ التسجيل من تلقاء نفسه | نعم | جزئيًا (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | يسجّل مكالمات WhatsApp وغيرها من مكالمات الإنترنت | لا | غير مذكور في موقعه |
-| صوت الطرف الآخر واضح من دون مكبر الصوت | جزئيًا | غير مذكور في موقعه |
+| صوت الطرف الآخر واضح من دون مكبر الصوت | جزئيًا | جزئيًا (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | يُعلن التسجيل أثناء المكالمة | لا | غير مذكور في موقعه |
 | يعمل من دون روت للهاتف | نعم | جزئيًا (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | يُثبَّت من Google Play | لا | غير مذكور في موقعه |

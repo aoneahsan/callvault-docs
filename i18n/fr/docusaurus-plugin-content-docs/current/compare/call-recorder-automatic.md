@@ -1,7 +1,7 @@
 ---
 title: "Passer de Call Recorder Automatic à CallVault"
 title_meta: "De Call Recorder Automatic à CallVault"
-description: "Comment passer de Call Recorder Automatic à CallVault, ce qui change et qui a intérêt à garder Call Recorder Automatic. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de Call Recorder Automatic à CallVault, ce qui change et qui a intérêt à garder Call Recorder Automatic. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "Call Recorder Automatic"
 sidebar_position: 12
 topics: [comparer, changer]
@@ -9,7 +9,7 @@ topics: [comparer, changer]
 
 # Passer de Call Recorder Automatic à CallVault
 
-Un enregistreur d’appels de Tap AI, avec identification de l’appelant et liste de numéros à ignorer. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/call-recorder-automatic).
+Un enregistreur d’appels de Tap AI, avec identification de l’appelant et liste de numéros à ignorer. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/call-recorder-automatic).
 
 ## Faut-il changer ? {#should-you-move}
 

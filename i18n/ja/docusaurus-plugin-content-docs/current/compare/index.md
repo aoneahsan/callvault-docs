@@ -9,7 +9,7 @@ topics: [比較, 乗り換え]
 
 # ほかの録音アプリからCallVaultに乗り換える
 
-各ページでは、まず今のアプリを使い続けた方がよい人を、次に乗り換え方を説明します。ほかのアプリの情報は、それぞれの公式ページによるもので、最終確認日は2026年12月20日です。料金を並べた比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare)にあります。
+各ページでは、まず今のアプリを使い続けた方がよい人を、次に乗り換え方を説明します。ほかのアプリの情報は、それぞれの公式ページによるもので、最終確認日は2026年12月26日です。料金を並べた比較は、[CallVaultのサイト](https://callvault.aoneahsan.com/compare)にあります。
 
 - [Cube ACR](/compare/cube-acr)
 - [ACR Phone](/compare/acr-phone)

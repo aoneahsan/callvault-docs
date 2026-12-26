@@ -1,6 +1,6 @@
 ---
 title: "Passer de TapeACall à CallVault"
-description: "Comment passer de TapeACall à CallVault, ce qui change et qui a intérêt à garder TapeACall. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de TapeACall à CallVault, ce qui change et qui a intérêt à garder TapeACall. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "TapeACall"
 sidebar_position: 10
 topics: [comparer, changer]
@@ -8,7 +8,7 @@ topics: [comparer, changer]
 
 # Passer de TapeACall à CallVault
 
-Un enregistreur d’appels par abonnement, avec transcriptions, de Mosaic Srl. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/tapeacall).
+Un enregistreur d’appels par abonnement, avec transcriptions, de Mosaic Srl. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/tapeacall).
 
 ## Faut-il changer ? {#should-you-move}
 

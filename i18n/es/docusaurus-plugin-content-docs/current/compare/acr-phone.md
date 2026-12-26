@@ -1,6 +1,6 @@
 ---
 title: "Pasar de ACR Phone a CallVault"
-description: "Cómo pasar de ACR Phone a CallVault, qué cambia cuando lo haces y a quién le conviene quedarse con ACR Phone. Datos comprobados el 20 de diciembre de 2026."
+description: "Cómo pasar de ACR Phone a CallVault, qué cambia cuando lo haces y a quién le conviene quedarse con ACR Phone. Datos comprobados el 26 de diciembre de 2026."
 sidebar_label: "ACR Phone"
 sidebar_position: 3
 topics: [comparar, cambiarse]
@@ -8,7 +8,7 @@ topics: [comparar, cambiarse]
 
 # Pasar de ACR Phone a CallVault
 
-Una app de teléfono de NLL Apps que reemplaza a la tuya, con grabación de llamadas en dispositivos compatibles. Los datos sobre ella salen de <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">su propia página</a>, comprobada por última vez el 20 de diciembre de 2026. Los precios y la comparación más amplia están en [el sitio de CallVault](https://callvault.aoneahsan.com/compare/acr-phone).
+Una app de teléfono de NLL Apps que reemplaza a la tuya, con grabación de llamadas en dispositivos compatibles. Los datos sobre ella salen de <a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">su propia página</a>, comprobada por última vez el 26 de diciembre de 2026. Los precios y la comparación más amplia están en [el sitio de CallVault](https://callvault.aoneahsan.com/compare/acr-phone).
 
 ## ¿Te conviene cambiarte? {#should-you-move}
 

@@ -1,6 +1,6 @@
 ---
 title: "From Boldbeast Call Recorder to CallVault"
-description: "How to move from Boldbeast Call Recorder to CallVault, what changes, and who should stay on Boldbeast Call Recorder. Facts checked 20 December 2026."
+description: "How to move from Boldbeast Call Recorder to CallVault, what changes, and who should stay on Boldbeast Call Recorder. Facts checked 26 December 2026."
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7
 topics: [compare, moving]
@@ -8,7 +8,7 @@ topics: [compare, moving]
 
 # Moving from Boldbeast Call Recorder to CallVault
 
-A long-running Android recorder, offered as an APK from its own site, with options for phones that need root. Facts about it come from <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 20 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/boldbeast).
+A long-running Android recorder, offered as an APK from its own site, with options for phones that need root. Facts about it come from <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 26 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/boldbeast).
 
 ## Should you move? {#should-you-move}
 
@@ -35,7 +35,7 @@ Move if these matter more:
 | Records phone calls on Android | Yes | Yes (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Starts recording by itself | Yes | Partly (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Records WhatsApp and other internet calls | No | Not stated on their site |
-| The other person is clear without the speaker | Partly | Not stated on their site |
+| The other person is clear without the speaker | Partly | Partly (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Announces the recording on the call | No | Not stated on their site |
 | Works without rooting the phone | Yes | Partly (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Installs from Google Play | No | Not stated on their site |

@@ -1,6 +1,6 @@
 ---
 title: "Migrar do BCR para o CallVault"
-description: "Como migrar do BCR para o CallVault, o que muda e para quem é melhor ficar no BCR. Informações conferidas em 20 de dezembro de 2026."
+description: "Como migrar do BCR para o CallVault, o que muda e para quem é melhor ficar no BCR. Informações conferidas em 26 de dezembro de 2026."
 sidebar_label: "BCR"
 sidebar_position: 4
 topics: [comparação, migração]
@@ -8,7 +8,7 @@ topics: [comparação, migração]
 
 # Migrar do BCR para o CallVault
 
-Basic Call Recorder: um gravador de código aberto para celulares com root ou firmware personalizado. As informações sobre ele vêm <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 20 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/bcr).
+Basic Call Recorder: um gravador de código aberto para celulares com root ou firmware personalizado. As informações sobre ele vêm <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 26 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/bcr).
 
 ## Vale a pena migrar? {#should-you-move}
 

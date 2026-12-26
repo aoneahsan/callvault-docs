@@ -1,6 +1,6 @@
 ---
 title: "Migrar do Truecaller para o CallVault"
-description: "Como migrar do Truecaller para o CallVault, o que muda e para quem é melhor ficar no Truecaller. Informações conferidas em 20 de dezembro de 2026."
+description: "Como migrar do Truecaller para o CallVault, o que muda e para quem é melhor ficar no Truecaller. Informações conferidas em 26 de dezembro de 2026."
 sidebar_label: "Truecaller"
 sidebar_position: 6
 topics: [comparação, migração]
@@ -8,7 +8,7 @@ topics: [comparação, migração]
 
 # Migrar do Truecaller para o CallVault
 
-Um identificador de chamadas e bloqueador de spam, com a gravação de chamadas listada no plano Premium. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 20 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/truecaller).
+Um identificador de chamadas e bloqueador de spam, com a gravação de chamadas listada no plano Premium. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 26 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/truecaller).
 
 ## Vale a pena migrar? {#should-you-move}
 

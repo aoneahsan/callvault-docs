@@ -1,6 +1,6 @@
 ---
 title: "الانتقال من CallApp إلى CallVault"
-description: "كيفية الانتقال من CallApp إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع CallApp. تم التحقق من الحقائق في 20 ديسمبر 2026."
+description: "كيفية الانتقال من CallApp إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع CallApp. تم التحقق من الحقائق في 26 ديسمبر 2026."
 sidebar_label: "CallApp"
 sidebar_position: 11
 topics: [المقارنة, الانتقال]
@@ -8,7 +8,7 @@ topics: [المقارنة, الانتقال]
 
 # الانتقال من CallApp إلى CallVault
 
-تطبيق لهوية المتصل وحظر المكالمات المزعجة والمراسلة، يتضمن مسجّل مكالمات تلقائيًا. الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 20 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/callapp).
+تطبيق لهوية المتصل وحظر المكالمات المزعجة والمراسلة، يتضمن مسجّل مكالمات تلقائيًا. الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 26 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/callapp).
 
 ## هل ينبغي أن تنتقل؟ {#should-you-move}
 

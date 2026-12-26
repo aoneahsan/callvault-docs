@@ -1,6 +1,6 @@
 ---
 title: "Moving from Phone by Google to CallVault"
-description: "How to move from Phone by Google to CallVault, what changes when you do, and who should stay on Phone by Google instead. Facts checked 20 December 2026."
+description: "How to move from Phone by Google to CallVault, what changes when you do, and who should stay on Phone by Google instead. Facts checked 26 December 2026."
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [compare, moving]
@@ -8,7 +8,7 @@ topics: [compare, moving]
 
 # Moving from Phone by Google to CallVault
 
-Google’s own phone app, with call recording on certain devices and carriers. Facts about it come from <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 20 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/phone-by-google).
+Google’s own phone app, with call recording on certain devices and carriers. Facts about it come from <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">its own page</a>, last checked 26 December 2026. Prices and the wider comparison are on [the CallVault site](https://callvault.aoneahsan.com/compare/phone-by-google).
 
 ## Should you move? {#should-you-move}
 
@@ -33,7 +33,7 @@ Move if these matter more:
 | What it does | CallVault | Phone by Google |
 |---|---|---|
 | Records phone calls on Android | Yes | Partly (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
-| Starts recording by itself | Yes | Not stated on their site |
+| Starts recording by itself | Yes | Partly (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Records WhatsApp and other internet calls | No | Not stated on their site |
 | The other person is clear without the speaker | Partly | Not stated on their site |
 | Announces the recording on the call | No | Yes (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">source</a>) |

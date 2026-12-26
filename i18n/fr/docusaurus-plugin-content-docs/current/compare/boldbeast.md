@@ -1,7 +1,7 @@
 ---
 title: "Passer de Boldbeast Call Recorder à CallVault"
 title_meta: "De Boldbeast Call Recorder à CallVault"
-description: "Comment passer de Boldbeast Call Recorder à CallVault, ce qui change et qui a intérêt à garder Boldbeast Call Recorder. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de Boldbeast Call Recorder à CallVault, ce qui change et qui a intérêt à garder Boldbeast Call Recorder. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "Boldbeast Call Recorder"
 sidebar_position: 7
 topics: [comparer, changer]
@@ -9,7 +9,7 @@ topics: [comparer, changer]
 
 # Passer de Boldbeast Call Recorder à CallVault
 
-Un enregistreur Android de longue date, proposé en APK sur son propre site, avec des options pour les téléphones qui exigent le root. Les informations à son sujet viennent de <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/boldbeast).
+Un enregistreur Android de longue date, proposé en APK sur son propre site, avec des options pour les téléphones qui exigent le root. Les informations à son sujet viennent de <a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/boldbeast).
 
 ## Faut-il changer ? {#should-you-move}
 
@@ -36,7 +36,7 @@ Changez si ceci compte davantage :
 | Enregistre les appels téléphoniques sur Android | Oui | Oui (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Commence à enregistrer toute seule | Oui | En partie (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Enregistre les appels WhatsApp et autres appels par Internet | Non | Non précisé sur son site |
-| Le correspondant s’entend nettement sans haut-parleur | En partie | Non précisé sur son site |
+| Le correspondant s’entend nettement sans haut-parleur | En partie | En partie (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Annonce l’enregistrement pendant l’appel | Non | Non précisé sur son site |
 | Fonctionne sans rooter le téléphone | Oui | En partie (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | S’installe depuis Google Play | Non | Non précisé sur son site |

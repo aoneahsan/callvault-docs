@@ -1,6 +1,6 @@
 ---
 title: "Do Call Recorder Automatic para o CallVault"
-description: "Como migrar do Call Recorder Automatic para o CallVault, o que muda e para quem é melhor ficar nele. Informações conferidas em 20 de dezembro de 2026."
+description: "Como migrar do Call Recorder Automatic para o CallVault, o que muda e para quem é melhor ficar nele. Informações conferidas em 26 de dezembro de 2026."
 sidebar_label: "Call Recorder Automatic"
 sidebar_position: 12
 topics: [comparação, migração]
@@ -8,7 +8,7 @@ topics: [comparação, migração]
 
 # Migrar do Call Recorder Automatic para o CallVault
 
-Um gravador de chamadas da Tap AI com identificador de chamadas e lista de números a ignorar. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 20 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/call-recorder-automatic).
+Um gravador de chamadas da Tap AI com identificador de chamadas e lista de números a ignorar. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 26 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/call-recorder-automatic).
 
 ## Vale a pena migrar? {#should-you-move}
 

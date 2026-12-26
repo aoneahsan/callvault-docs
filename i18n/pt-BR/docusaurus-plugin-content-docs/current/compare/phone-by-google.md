@@ -1,6 +1,6 @@
 ---
 title: "Migrar do Phone by Google para o CallVault"
-description: "Como migrar do Phone by Google para o CallVault, o que muda e para quem é melhor ficar no Phone by Google. Informações conferidas em 20 de dezembro de 2026."
+description: "Como migrar do Phone by Google para o CallVault, o que muda e para quem é melhor ficar no Phone by Google. Informações conferidas em 26 de dezembro de 2026."
 sidebar_label: "Phone by Google"
 sidebar_position: 5
 topics: [comparação, migração]
@@ -8,7 +8,7 @@ topics: [comparação, migração]
 
 # Migrar do Phone by Google para o CallVault
 
-O app de telefone do próprio Google, com gravação de chamadas em certos aparelhos e operadoras. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 20 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
+O app de telefone do próprio Google, com gravação de chamadas em certos aparelhos e operadoras. As informações sobre ele vêm <a href="https://play.google.com/store/apps/details?id=com.google.android.dialer&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">da própria página dele</a>, verificada pela última vez em 26 de dezembro de 2026. Os preços e a comparação mais ampla estão no [site do CallVault](https://callvault.aoneahsan.com/compare/phone-by-google).
 
 ## Vale a pena migrar? {#should-you-move}
 
@@ -33,7 +33,7 @@ Migre se estes pontos importarem mais para você:
 | O que faz | CallVault | Phone by Google |
 |---|---|---|
 | Grava chamadas telefônicas no Android | Sim | Em parte (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
-| Começa a gravar sozinho | Sim | Não informado no site deles |
+| Começa a gravar sozinho | Sim | Em parte (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Grava chamadas do WhatsApp e outras pela internet | Não | Não informado no site deles |
 | A outra pessoa fica clara sem o viva-voz | Em parte | Não informado no site deles |
 | Anuncia a gravação na chamada | Não | Sim (<a href="https://support.google.com/phoneapp/answer/9803950?hl=en" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |

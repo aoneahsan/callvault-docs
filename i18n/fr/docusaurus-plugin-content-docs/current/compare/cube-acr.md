@@ -1,6 +1,6 @@
 ---
 title: "Passer de Cube ACR à CallVault"
-description: "Comment passer de Cube ACR à CallVault étape par étape, ce qui change et qui a intérêt à garder Cube ACR. Faits vérifiés le 20 décembre 2026."
+description: "Comment passer de Cube ACR à CallVault étape par étape, ce qui change et qui a intérêt à garder Cube ACR. Faits vérifiés le 26 décembre 2026."
 sidebar_label: "Cube ACR"
 sidebar_position: 2
 topics: [comparer, changer]
@@ -8,7 +8,7 @@ topics: [comparer, changer]
 
 # Passer de Cube ACR à CallVault
 
-Un enregistreur d’appels de Cube Apps Ltd qui couvre aussi les appels par Internet, comme WhatsApp. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 20 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
+Un enregistreur d’appels de Cube Apps Ltd qui couvre aussi les appels par Internet, comme WhatsApp. Les informations à son sujet viennent de <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">sa propre page</a>, vérifiée pour la dernière fois le 26 décembre 2026. Les prix et la comparaison plus large sont sur [le site de CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
 
 ## Faut-il changer ? {#should-you-move}
 

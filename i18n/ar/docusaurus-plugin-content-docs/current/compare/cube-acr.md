@@ -1,6 +1,6 @@
 ---
 title: "الانتقال من ⁨Cube ACR⁩ إلى CallVault"
-description: "كيفية الانتقال من ⁨Cube ACR⁩ إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع ⁨Cube ACR⁩. تم التحقق من الحقائق في 20 ديسمبر 2026."
+description: "كيفية الانتقال من ⁨Cube ACR⁩ إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع ⁨Cube ACR⁩. تم التحقق من الحقائق في 26 ديسمبر 2026."
 sidebar_label: "Cube ACR"
 sidebar_position: 2
 topics: [المقارنة, الانتقال]
@@ -8,7 +8,7 @@ topics: [المقارنة, الانتقال]
 
 # الانتقال من ⁨Cube ACR⁩ إلى CallVault
 
-مسجّل مكالمات يشمل أيضًا مكالمات الإنترنت مثل WhatsApp، من ⁨Cube Apps Ltd.⁩ الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 20 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
+مسجّل مكالمات يشمل أيضًا مكالمات الإنترنت مثل WhatsApp، من ⁨Cube Apps Ltd.⁩ الحقائق عنه مأخوذة من <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 26 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
 
 ## هل ينبغي أن تنتقل؟ {#should-you-move}
 

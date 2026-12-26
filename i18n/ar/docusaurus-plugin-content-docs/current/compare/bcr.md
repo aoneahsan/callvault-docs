@@ -1,6 +1,6 @@
 ---
 title: "الانتقال من BCR إلى CallVault"
-description: "كيفية الانتقال من BCR إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع BCR. تم التحقق من الحقائق في 20 ديسمبر 2026."
+description: "كيفية الانتقال من BCR إلى CallVault خطوة بخطوة، وما الذي يتغير عند انتقالك، ومن ينبغي أن يبقى مع BCR. تم التحقق من الحقائق في 26 ديسمبر 2026."
 sidebar_label: "BCR"
 sidebar_position: 4
 topics: [المقارنة, الانتقال]
@@ -8,7 +8,7 @@ topics: [المقارنة, الانتقال]
 
 # الانتقال من BCR إلى CallVault
 
-‏Basic Call Recorder: مسجّل مفتوح المصدر للهواتف التي عليها روت أو نظام مخصص. الحقائق عنه مأخوذة من <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 20 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/bcr).
+‏Basic Call Recorder: مسجّل مفتوح المصدر للهواتف التي عليها روت أو نظام مخصص. الحقائق عنه مأخوذة من <a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">صفحته</a>، وآخر تحقق منها في 26 ديسمبر 2026. والأسعار والمقارنة الأوسع في [موقع CallVault](https://callvault.aoneahsan.com/compare/bcr).
 
 ## هل ينبغي أن تنتقل؟ {#should-you-move}
 

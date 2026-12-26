@@ -1,6 +1,6 @@
 ---
 title: "Переход с Cube ACR на CallVault"
-description: "Как шаг за шагом перейти с Cube ACR на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 20 декабря 2026 г."
+description: "Как шаг за шагом перейти с Cube ACR на CallVault, что при этом изменится и кому лучше остаться с прежним приложением. Факты проверены 26 декабря 2026 г."
 sidebar_label: "Cube ACR"
 sidebar_position: 2
 topics: [сравнение, переход]
@@ -8,7 +8,7 @@ topics: [сравнение, переход]
 
 # Переход с Cube ACR на CallVault
 
-Приложение для записи звонков от Cube Apps Ltd, которое записывает и интернет-звонки, например WhatsApp. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 20 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
+Приложение для записи звонков от Cube Apps Ltd, которое записывает и интернет-звонки, например WhatsApp. Факты о нём взяты с <a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">его собственной страницы</a>, последняя проверка: 26 декабря 2026 г. Цены и более подробное сравнение есть на [сайте CallVault](https://callvault.aoneahsan.com/compare/cube-acr).
 
 ## Стоит ли переходить? {#should-you-move}
 
