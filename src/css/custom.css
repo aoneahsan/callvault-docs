@@ -78,6 +78,8 @@ main p > a:not([class*='button'], [class*='card']) {
 .navbar-sidebar__close { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
 .navbar-sidebar .menu__link { display: flex; align-items: center; min-height: 44px; }
 .navbar-sidebar .menu__caret { min-width: 44px; min-height: 44px; }
+.navbar-sidebar :is(.navbar__brand, .navbar-sidebar__back) { min-height: 44px; }
+.navbar-sidebar__brand [class*='toggle'] button { min-width: 44px; min-height: 44px; }
 
 /* The search shortcut hint was too pale to read. */
 .navbar kbd { color: var(--ifm-color-emphasis-900); }
