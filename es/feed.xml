@@ -21,6 +21,7 @@
 <p>Con el audio tuvimos especial cuidado, porque una llamada contiene la voz de la otra persona. Una app o un asistente recibe audio solo si marcas <strong>Descargas de audio</strong> para él, y aun así solo como un enlace a una de tus propias grabaciones con copia que deja de funcionar a los 10 minutos.</p>
 <p>El inicio de sesión en dos pasos llegó junto con esto, en el teléfono y en la biblioteca web. Con él activado, nadie que tenga solo tu cuenta de Google puede crear una clave.</p>
 <p>Todo está en <strong>Otras apps</strong> y <strong>Seguridad</strong>, en la app de Android y ahora también en la biblioteca web. La <a class="" href="https://callvault-docs.aoneahsan.com/es/developers/">documentación para desarrolladores</a> explica la API, la configuración de cada cliente para asistentes, la verificación de la firma de los webhooks en Node y Python, y el inicio de sesión en dos pasos.</p>]]></content:encoded>
+            <category>News</category>
         </item>
         <item>
             <title><![CDATA[CallVault ya puede llevar tu nombre]]></title>
@@ -33,12 +34,13 @@
 <p>La app se entrega tal como se distribuye CallVault hoy: un APK firmado desde el sitio de quien compra, con la misma actualización automática. También graba igual, por la vía del micrófono que puede usar una app común de Android, así que los usuarios de esa empresa deberían probar con una llamada real antes de confiar en la app.</p>
 <p>Con una licencia, el código fuente se queda con nosotros. Una compra total entrega el repositorio y termina nuestra venta de CallVault a cualquier otra persona o empresa, a cambio de una regalía del 7% sobre los ingresos brutos que genere, mientras los genere; las licencias vendidas antes conservan sus términos. Cualquiera de las dos incluye seis meses de actualizaciones, y las renovaciones los extienden.</p>
 <p>El precio está en la <a href="https://callvault.aoneahsan.com/white-label/pricing" target="_blank" rel="noopener noreferrer" class="">página de precios de marca blanca</a>, en vivo desde nuestro servicio de licencias. La <a class="" href="https://callvault-docs.aoneahsan.com/es/white-label/">documentación de marca blanca</a> explica qué se entrega, la configuración y la comprobación de licencias.</p>]]></content:encoded>
+            <category>News</category>
         </item>
         <item>
             <title><![CDATA[CallVault 1.3.0]]></title>
             <link>https://callvault-docs.aoneahsan.com/es/updates/callvault-1-3-0/</link>
             <guid>https://callvault-docs.aoneahsan.com/es/updates/callvault-1-3-0/</guid>
-            <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+            <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[La copia privada en la nube reemplaza los enlaces públicos. Reproducción y exportación por pista, Configuración de captura y actualizaciones verificadas.]]></description>
             <content:encoded><![CDATA[<p>Tres cosas destacan en la 1.3.0, una versión preliminar para pruebas en dispositivos. Una copia en la nube ahora es un archivo privado, una llamada se abre con las pistas separadas que encontró CallVault, y una sola pantalla te dice si la captura está lista antes de la llamada que importa.</p>
 <!-- -->
@@ -57,6 +59,7 @@
 <p>Comprueba el APK con SHA256SUMS, instálalo y abre Configuración de captura hasta que diga La captura está lista. Después haz una llamada de prueba. Tu teléfono decide qué fuentes de audio puede oír una app normal, y en muchos teléfonos la otra persona solo se oye con claridad con el altavoz. Escucha antes de confiar en esta versión para una llamada que importe.</p>
 <p>Las leyes sobre grabación varían; eres responsable de obtener el consentimiento que se exija donde estés. Esto es información general, no asesoría legal.</p>
 <p><a class="" href="https://callvault-docs.aoneahsan.com/es/getting-started/install/">Lee la instalación</a> para ver los pasos y la comprobación del SHA-256, o el <a class="" href="https://callvault-docs.aoneahsan.com/es/changelog/">registro de cambios</a> para la versión corta.</p>]]></content:encoded>
+            <category>Release</category>
         </item>
         <item>
             <title><![CDATA[CallVault 1.2.0]]></title>
@@ -75,6 +78,7 @@
 <li class=""><strong>Fiabilidad</strong>: mejoras internas en el proceso de grabación y sincronización.</li>
 </ul>
 <p>Consulta el <a class="" href="https://callvault-docs.aoneahsan.com/es/changelog/">registro de cambios</a> completo, o empieza por la <a class="" href="https://callvault-docs.aoneahsan.com/es/getting-started/install/">guía de instalación</a>.</p>]]></content:encoded>
+            <category>Release</category>
         </item>
         <item>
             <title><![CDATA[CallVault 1.1.0: primera versión pública]]></title>
@@ -92,6 +96,7 @@
 <li class=""><strong>Copia opcional</strong> en tu almacenamiento privado en la nube, primero sin conexión, así que no se pierde nada si no tienes red.</li>
 </ul>
 <p>CallVault no está en Google Play; instálalo <a class="" href="https://callvault-docs.aoneahsan.com/es/getting-started/install/">descargando el APK</a>.</p>]]></content:encoded>
+            <category>Release</category>
         </item>
     </channel>
 </rss>

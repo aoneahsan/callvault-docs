@@ -24,6 +24,7 @@
             <name>CallVault ٹیم</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="News"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault اب آپ کے نام سے چل سکتا ہے]]></title>
@@ -40,12 +41,13 @@
             <name>CallVault ٹیم</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="News"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 1.3.0]]></title>
         <id>https://callvault-docs.aoneahsan.com/ur/updates/callvault-1-3-0/</id>
         <link href="https://callvault-docs.aoneahsan.com/ur/updates/callvault-1-3-0/"/>
-        <updated>2026-09-17T00:00:00.000Z</updated>
+        <updated>2026-09-23T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[فائلوں کے عوامی لنکس کی جگہ نجی کلاؤڈ بیک اپ۔ ہر ٹریک کا الگ پلے بیک اور برآمد، کیپچر سیٹ اپ، اور تصدیق شدہ اپ ڈیٹس۔ ڈیوائس ٹیسٹنگ کے لیے پری ریلیز۔]]></summary>
         <content type="html"><![CDATA[<p>1.3.0 میں، جو ڈیوائس ٹیسٹنگ کے لیے پری ریلیز ہے، تین باتیں نمایاں ہیں۔ کلاؤڈ کاپی اب نجی فائل ہے، کال ان الگ الگ ٹریکس کی صورت میں کھلتی ہے جو CallVault کو ملے، اور ایک اسکرین اہم کال سے پہلے بتا دیتی ہے کہ کیپچر تیار ہے یا نہیں۔</p>
 <!-- -->
@@ -68,6 +70,7 @@
             <name>CallVault ٹیم</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="Release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 1.2.0]]></title>
@@ -90,6 +93,7 @@
             <name>CallVault ٹیم</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="Release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 1.1.0 — پہلی عوامی ریلیز]]></title>
@@ -111,5 +115,6 @@
             <name>CallVault ٹیم</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="Release"/>
     </entry>
 </feed>

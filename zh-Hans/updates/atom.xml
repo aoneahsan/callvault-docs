@@ -24,6 +24,7 @@
             <name>CallVault 团队</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="News"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 现在可以用你的名称运行]]></title>
@@ -40,12 +41,13 @@
             <name>CallVault 团队</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="News"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 1.3.0]]></title>
         <id>https://callvault-docs.aoneahsan.com/zh-Hans/updates/callvault-1-3-0/</id>
         <link href="https://callvault-docs.aoneahsan.com/zh-Hans/updates/callvault-1-3-0/"/>
-        <updated>2026-09-17T00:00:00.000Z</updated>
+        <updated>2026-09-23T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[私有云备份取代公开文件链接。逐条音轨播放和导出、“录音设置”，以及经过验证的更新。用于真机测试的预发布版。]]></summary>
         <content type="html"><![CDATA[<p>1.3.0 是用于真机测试的预发布版，有三点最值得一提：云端副本现在是私有文件；打开一次通话，看到的是 CallVault 找到的各条独立音轨；还有一个页面，会在重要通话之前告诉你录音是否已就绪。</p>
 <!-- -->
@@ -68,6 +70,7 @@
             <name>CallVault 团队</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="Release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 1.2.0]]></title>
@@ -90,6 +93,7 @@
             <name>CallVault 团队</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="Release"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[CallVault 1.1.0——首个公开版本]]></title>
@@ -111,5 +115,6 @@
             <name>CallVault 团队</name>
             <uri>https://callvault.aoneahsan.com</uri>
         </author>
+        <category label="Release"/>
     </entry>
 </feed>
