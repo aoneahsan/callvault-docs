@@ -98,7 +98,7 @@ Outside apps read a CallVault account and never change or delete anything. Conta
 - [The API](https://callvault-docs.aoneahsan.com/developers/api/): REST routes with curl examples. The API address is in the app under Other apps → Access keys; the OpenAPI 3.1 document is at that address plus /openapi.json.
 - [Assistants (MCP)](https://callvault-docs.aoneahsan.com/developers/assistants/): Claude, ChatGPT, Claude Code and Cursor, six read-only tools.
 - [Webhooks](https://callvault-docs.aoneahsan.com/developers/webhooks/): recording.created and recording.upload_finished, Standard Webhooks signatures, Node and Python checks.
-- [Two-step sign-in](https://callvault-docs.aoneahsan.com/developers/two-step-sign-in/): authenticator codes, ten recovery codes, a seven-day remembered phone or browser.
+- [Two-step sign-in](https://callvault-docs.aoneahsan.com/developers/two-step-sign-in/): authenticator codes, ten recovery codes, a 30-day remembered browser.
 - [Developer changelog](https://callvault-docs.aoneahsan.com/developers/changelog/)
 
 ## Contact

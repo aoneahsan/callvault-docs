@@ -1663,7 +1663,7 @@ You can show a key again with Show again , but only within 10 minutes of signing
 
 With two-step sign-in on, that fresh sign-in must include a code from your authenticator. Two things never show a key, on purpose:
 
-- A remembered phone or browser. It skips the code for ordinary sign-ins, not for showing a secret.
+- A remembered browser. It skips the code for ordinary sign-ins, not for showing a secret.
 
 - A recovery code. It gets you into your account so you can set up a new phone. It does not show keys or webhook secrets.
 
@@ -1738,11 +1738,11 @@ Two-step is on once the codes are made, and CallVault emails you that it was tur
 
 After you sign in with Google, CallVault asks for the six-digit code from your authenticator, on the phone and in the browser alike. Type it and choose Continue .
 
-## Remembering a phone or browser for seven days
+## Remembering a browser for 30 days
 
-Under the code there is a box: Remember this phone for 7 days in the app, Remember this browser for 7 days in the web library. It's unticked every time. Leave it unticked on a shared device.
+In the web library there is a box under the code: Remember this browser for 30 days . It's unticked every time. Leave it unticked on a shared device.
 
-Ticked, that phone or browser skips the code on sign-in for seven days from that moment. Signing in again doesn't extend it; after seven days it asks once more. Three things still ask for a code on a remembered device:
+Ticked, that browser skips the code on sign-in for 30 days from that moment. Signing in again doesn't extend it; after 30 days it asks once more. Three things still ask for a code in a remembered browser:
 
 - showing an access key or a webhook secret again;
 
@@ -1752,7 +1752,7 @@ Ticked, that phone or browser skips the code on sign-in for seven days from that
 
 A remembered browser can Allow an assistant on the consent page without a code, because an assistant can only read.
 
-Security → Remembered phones and browsers lists each one with the day it stops being remembered. Forget ends one; Forget all ends every one. Signing out on a remembered phone or browser forgets it too.
+Security → Remembered phones and browsers lists each one with the day it stops being remembered. Forget ends one; Forget all ends every one. Signing out in a remembered browser forgets it too.
 
 ## Recovery codes
 
