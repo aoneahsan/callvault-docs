@@ -1,6 +1,13 @@
 # Packages — CallVault docs
 
-Last Updated: 2026-12-26
+Last Updated: 2026-12-31
+
+## 2026-12-31: every package at its latest
+
+- **`package.json`:** 2 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `rtlcss` stays at 4.5: 4.6 silently drops the right-to-left layout in Docusaurus 3.10.
+- This section replaces older notes below that say otherwise.
 
 ## 2026-12-02 update plan
 
