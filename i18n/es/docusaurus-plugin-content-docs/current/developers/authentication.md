@@ -73,7 +73,7 @@ Puedes ver otra vez una clave con **Volver a mostrar**, pero solo dentro de los 
 
 Con el [inicio de sesión en dos pasos](/developers/two-step-sign-in) activado, ese inicio de sesión reciente debe incluir un código de tu app de autenticación. Hay dos cosas que nunca muestran una clave, a propósito:
 
-- **Un teléfono o navegador recordado.** Se salta el código en los inicios de sesión comunes, no para mostrar un secreto.
+- **Un navegador recordado.** Se salta el código en los inicios de sesión comunes, no para mostrar un secreto.
 - **Un código de recuperación.** Te deja entrar en tu cuenta para que puedas configurar un teléfono nuevo. No muestra claves ni secretos de webhooks.
 
 La regla existe porque una sesión que otra persona encontró abierta en una computadora compartida no debería bastar para leer todas tus claves.

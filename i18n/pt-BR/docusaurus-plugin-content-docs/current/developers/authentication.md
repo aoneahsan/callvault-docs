@@ -73,7 +73,7 @@ Você pode ver uma chave outra vez com **Mostrar de novo**, mas só até 10 minu
 
 Com o [login em duas etapas](/developers/two-step-sign-in) ativado, esse novo login precisa incluir um código do seu autenticador. Duas coisas nunca mostram uma chave, de propósito:
 
-- **Um celular ou navegador lembrado.** Ele dispensa o código nos logins comuns, não para mostrar um segredo.
+- **Um navegador lembrado.** Ele dispensa o código nos logins comuns, não para mostrar um segredo.
 - **Um código de recuperação.** Ele dá acesso à sua conta para você configurar um novo celular. Não mostra chaves nem segredos de webhooks.
 
 A regra existe porque uma sessão que outra pessoa encontrou aberta em um computador compartilhado não deveria bastar para ler todas as suas chaves.

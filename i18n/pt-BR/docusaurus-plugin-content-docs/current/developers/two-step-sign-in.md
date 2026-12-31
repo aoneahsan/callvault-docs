@@ -1,6 +1,6 @@
 ---
 title: "Login em duas etapas"
-description: "Ative o login em duas etapas no CallVault: um código do autenticador depois do Google, dez códigos de recuperação e a opção de lembrar o aparelho por sete dias."
+description: "Ative o login em duas etapas no CallVault: um código do autenticador depois do Google, dez códigos de recuperação e a opção de lembrar o navegador por 30 dias."
 sidebar_label: Login em duas etapas
 sidebar_position: 6
 topics: [desenvolvedores, segurança, duas etapas, mfa, códigos de recuperação]
@@ -28,11 +28,11 @@ As duas etapas ficam ativadas assim que os códigos são criados, e o CallVault 
 
 Depois que você entra com o Google, o CallVault pede o código de seis dígitos do seu autenticador, tanto no celular quanto no navegador. Digite-o e escolha **Continuar**.
 
-## Lembrar um celular ou navegador por sete dias {#remembering-a-phone-or-browser-for-seven-days}
+## Lembrar um navegador por 30 dias {#remembering-a-browser-for-30-days}
 
-Abaixo do código há uma caixa: **Lembrar este celular por 7 dias** no app, **Lembrar este navegador por 7 dias** na biblioteca web. Ela vem desmarcada todas as vezes. Deixe-a desmarcada em um aparelho compartilhado.
+Na biblioteca web há uma caixa abaixo do código: **Lembrar este navegador por 30 dias**. Ela vem desmarcada todas as vezes. Deixe-a desmarcada em um aparelho compartilhado.
 
-Marcada, aquele celular ou navegador dispensa o código no login por sete dias a partir daquele momento. Entrar de novo não estende o prazo; depois de sete dias, ele volta a pedir. Três coisas ainda pedem um código em um aparelho lembrado:
+Marcada, aquele navegador dispensa o código no login por 30 dias a partir daquele momento. Entrar de novo não estende o prazo; depois de 30 dias, ele volta a pedir. Três coisas ainda pedem um código em um navegador lembrado:
 
 - mostrar de novo uma [chave de acesso](/developers/authentication) ou o segredo de um webhook;
 - as páginas de administração;
@@ -40,7 +40,7 @@ Marcada, aquele celular ou navegador dispensa o código no login por sete dias a
 
 Um navegador lembrado pode **Permitir** um assistente na [página de consentimento](/developers/assistants#the-page-that-asks-you) sem código, porque um assistente só pode ler.
 
-**Segurança → Celulares e navegadores lembrados** lista cada um com o dia em que deixa de ser lembrado. **Esquecer** remove um; **Esquecer todos** remove todos. Sair da conta em um celular ou navegador lembrado também o esquece.
+**Segurança → Celulares e navegadores lembrados** lista cada um com o dia em que deixa de ser lembrado. **Esquecer** remove um; **Esquecer todos** remove todos. Sair da conta em um navegador lembrado também o esquece.
 
 ## Códigos de recuperação {#recovery-codes}
 

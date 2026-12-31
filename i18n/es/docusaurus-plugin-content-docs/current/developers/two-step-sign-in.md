@@ -1,6 +1,6 @@
 ---
 title: "Inicio de sesión en dos pasos"
-description: "Activa los dos pasos en CallVault: un código de seis dígitos después de Google, diez códigos de recuperación de un solo uso y un dispositivo recordado siete días."
+description: "Activa los dos pasos en CallVault: un código de seis dígitos después de Google, diez códigos de recuperación de un solo uso y un navegador recordado 30 días."
 sidebar_label: Inicio de sesión en dos pasos
 sidebar_position: 6
 topics: [desarrolladores, seguridad, dos pasos, mfa, códigos de recuperación]
@@ -28,11 +28,11 @@ Los dos pasos quedan activados cuando se crean los códigos, y CallVault te avis
 
 Después de iniciar sesión con Google, CallVault pide el código de seis dígitos de tu app de autenticación, tanto en el teléfono como en el navegador. Escríbelo y elige **Continuar**.
 
-## Recordar un teléfono o navegador durante siete días {#remembering-a-phone-or-browser-for-seven-days}
+## Recordar un navegador durante 30 días {#remembering-a-browser-for-30-days}
 
-Debajo del código hay una casilla: **Recordar este teléfono durante 7 días** en la app, **Recordar este navegador durante 7 días** en la biblioteca web. Siempre aparece sin marcar. Déjala así en un dispositivo compartido.
+En la biblioteca web hay una casilla debajo del código: **Recordar este navegador durante 30 días**. Siempre aparece sin marcar. Déjala así en un dispositivo compartido.
 
-Si la marcas, ese teléfono o navegador se salta el código al iniciar sesión durante siete días desde ese momento. Volver a iniciar sesión no extiende el plazo; a los siete días lo pide una vez más. Hay tres cosas que siguen pidiendo un código en un dispositivo recordado:
+Si la marcas, ese navegador se salta el código al iniciar sesión durante 30 días desde ese momento. Volver a iniciar sesión no extiende el plazo; a los 30 días lo pide una vez más. Hay tres cosas que siguen pidiendo un código en un navegador recordado:
 
 - volver a mostrar una [clave de acceso](/developers/authentication) o el secreto de un webhook;
 - las páginas de administración;
@@ -40,7 +40,7 @@ Si la marcas, ese teléfono o navegador se salta el código al iniciar sesión d
 
 Un navegador recordado puede **Permitir** un asistente en la [página de consentimiento](/developers/assistants#the-page-that-asks-you) sin un código, porque un asistente solo puede leer.
 
-**Seguridad → Teléfonos y navegadores recordados** muestra cada uno con el día en que deja de recordarse. **Olvidar** termina uno; **Olvidar todos** termina todos. Cerrar sesión en un teléfono o navegador recordado también hace que se olvide.
+**Seguridad → Teléfonos y navegadores recordados** muestra cada uno con el día en que deja de recordarse. **Olvidar** termina uno; **Olvidar todos** termina todos. Cerrar sesión en un navegador recordado también hace que se olvide.
 
 ## Códigos de recuperación {#recovery-codes}
 

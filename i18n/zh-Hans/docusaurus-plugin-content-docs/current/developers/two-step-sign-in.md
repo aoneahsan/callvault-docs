@@ -1,6 +1,6 @@
 ---
 title: "两步登录"
-description: "为 CallVault 开启两步登录：Google 登录之后输入身份验证器的六位验证码，有十个一次性恢复代码，还可选择记住设备七天。"
+description: "为 CallVault 开启两步登录：Google 登录之后输入身份验证器的六位验证码，有十个一次性恢复代码，还可选择让浏览器记住 30 天。"
 sidebar_label: "两步登录"
 sidebar_position: 6
 topics: [开发者, 安全, 两步登录, mfa, 恢复代码]
@@ -28,11 +28,11 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 使用 Google 登录后，CallVault 会要求输入身份验证器中的六位验证码，手机和浏览器都是如此。输入后选择**继续**。
 
-## 记住手机或浏览器七天 {#remembering-a-phone-or-browser-for-seven-days}
+## 记住浏览器 30 天 {#remembering-a-browser-for-30-days}
 
-验证码下方有一个勾选框：应用中是**记住这部手机 7 天**，网页录音库中是**记住此浏览器 7 天**。它每次都默认不勾选。在共用的设备上，请不要勾选。
+网页录音库中，验证码下方有一个勾选框：**记住此浏览器 30 天**。它每次都默认不勾选。在共用的设备上，请不要勾选。
 
-勾选后，这部手机或浏览器从那一刻起七天内登录时可跳过验证码。再次登录不会延长期限，七天后会再要求一次。在已记住的设备上，仍有三种情况需要验证码：
+勾选后，这个浏览器从那一刻起 30 天内登录时可跳过验证码。再次登录不会延长期限，30 天后会再要求一次。在已记住的浏览器上，仍有三种情况需要验证码：
 
 - 再次显示[访问密钥](/developers/authentication)或 Webhook 密钥；
 - 管理页面；
@@ -40,7 +40,7 @@ keywords: [callvault two-step sign-in, callvault 2fa, authenticator app callvaul
 
 已记住的浏览器可以在[授权页面](/developers/assistants#the-page-that-asks-you)上**允许**助手，无需验证码，因为助手只能读取。
 
-**安全 → 已记住的手机和浏览器**列出每一项及其记住的截止日期。**不再记住**会清除其中一项，**全部不再记住**会清除所有项。在已记住的手机或浏览器上退出登录，也会将它清除。
+**安全 → 已记住的手机和浏览器**列出每一项及其记住的截止日期。**不再记住**会清除其中一项，**全部不再记住**会清除所有项。在已记住的浏览器上退出登录，也会将它清除。
 
 ## 恢复代码 {#recovery-codes}
 

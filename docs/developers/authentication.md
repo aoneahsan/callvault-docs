@@ -73,7 +73,7 @@ You can show a key again with **Show again**, but only within 10 minutes of sign
 
 With [two-step sign-in](/developers/two-step-sign-in) on, that fresh sign-in must include a code from your authenticator. Two things never show a key, on purpose:
 
-- **A remembered phone or browser.** It skips the code for ordinary sign-ins, not for showing a secret.
+- **A remembered browser.** It skips the code for ordinary sign-ins, not for showing a secret.
 - **A recovery code.** It gets you into your account so you can set up a new phone. It does not show keys or webhook secrets.
 
 The rule is there because a session someone else picked up on a shared computer should not be enough to read every key you own.

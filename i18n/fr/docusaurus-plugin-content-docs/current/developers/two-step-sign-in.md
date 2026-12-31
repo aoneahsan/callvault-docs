@@ -1,6 +1,6 @@
 ---
 title: "Connexion en deux étapes"
-description: "La connexion en deux étapes de CallVault : un code à six chiffres après Google, dix codes de récupération à usage unique et un appareil mémorisé sept jours."
+description: "La connexion en deux étapes de CallVault : un code à six chiffres après Google, dix codes de récupération à usage unique et un navigateur mémorisé 30 jours."
 sidebar_label: "Connexion en deux étapes"
 sidebar_position: 6
 topics: [développeurs, sécurité, deux-étapes, mfa, codes-de-récupération]
@@ -28,11 +28,11 @@ La connexion en deux étapes est active dès que les codes sont créés, et Call
 
 Après votre connexion avec Google, CallVault demande le code à six chiffres de votre appli d’authentification, sur le téléphone comme dans le navigateur. Saisissez-le et choisissez **Continuer**.
 
-## Mémoriser un téléphone ou un navigateur pendant sept jours {#remembering-a-phone-or-browser-for-seven-days}
+## Mémoriser un navigateur pendant 30 jours {#remembering-a-browser-for-30-days}
 
-Sous le code se trouve une case : **Mémoriser ce téléphone pendant 7 jours** dans l’appli, **Mémoriser ce navigateur pendant 7 jours** dans la bibliothèque web. Elle est décochée à chaque fois. Laissez-la ainsi sur un appareil partagé.
+Dans la bibliothèque web, une case se trouve sous le code : **Mémoriser ce navigateur pendant 30 jours**. Elle est décochée à chaque fois. Laissez-la ainsi sur un appareil partagé.
 
-Une fois la case cochée, ce téléphone ou ce navigateur est dispensé du code à la connexion pendant sept jours à partir de ce moment. Se connecter de nouveau ne prolonge pas ce délai ; au bout de sept jours, le code est redemandé. Trois choses demandent quand même un code sur un appareil mémorisé :
+Une fois la case cochée, ce navigateur est dispensé du code à la connexion pendant 30 jours à partir de ce moment. Se connecter de nouveau ne prolonge pas ce délai ; au bout de 30 jours, le code est redemandé. Trois choses demandent quand même un code sur un navigateur mémorisé :
 
 - réafficher une [clé d’accès](/developers/authentication) ou le secret d’un webhook ;
 - les pages d’administration ;
@@ -40,7 +40,7 @@ Une fois la case cochée, ce téléphone ou ce navigateur est dispensé du code 
 
 Un navigateur mémorisé permet d’**Autoriser** un assistant sur la [page de consentement](/developers/assistants#the-page-that-asks-you) sans code, parce qu’un assistant peut seulement lire.
 
-**Sécurité → Téléphones et navigateurs mémorisés** liste chacun d’eux avec le jour où il cesse d’être mémorisé. **Oublier** met fin à l’un d’eux ; **Tout oublier** met fin à tous. Se déconnecter sur un téléphone ou un navigateur mémorisé l’oublie aussi.
+**Sécurité → Téléphones et navigateurs mémorisés** liste chacun d’eux avec le jour où il cesse d’être mémorisé. **Oublier** met fin à l’un d’eux ; **Tout oublier** met fin à tous. Se déconnecter sur un navigateur mémorisé l’oublie aussi.
 
 ## Codes de récupération {#recovery-codes}
 

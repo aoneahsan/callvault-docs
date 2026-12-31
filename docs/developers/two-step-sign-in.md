@@ -1,6 +1,6 @@
 ---
 title: "Two-step sign-in"
-description: "Turn on two-step sign-in for CallVault: a six-digit authenticator code after Google, ten single-use recovery codes, and an optional seven-day remembered device."
+description: "Turn on two-step sign-in for CallVault: a six-digit authenticator code after Google, ten single-use recovery codes, and an optional 30-day remembered browser."
 sidebar_label: Two-step sign-in
 sidebar_position: 6
 topics: [developers, security, two-step, mfa, recovery-codes]
@@ -28,11 +28,11 @@ Two-step is on once the codes are made, and CallVault emails you that it was tur
 
 After you sign in with Google, CallVault asks for the six-digit code from your authenticator, on the phone and in the browser alike. Type it and choose **Continue**.
 
-## Remembering a phone or browser for seven days {#remembering-a-phone-or-browser-for-seven-days}
+## Remembering a browser for 30 days {#remembering-a-browser-for-30-days}
 
-Under the code there is a box: **Remember this phone for 7 days** in the app, **Remember this browser for 7 days** in the web library. It's unticked every time. Leave it unticked on a shared device.
+In the web library there is a box under the code: **Remember this browser for 30 days**. It's unticked every time. Leave it unticked on a shared device.
 
-Ticked, that phone or browser skips the code on sign-in for seven days from that moment. Signing in again doesn't extend it; after seven days it asks once more. Three things still ask for a code on a remembered device:
+Ticked, that browser skips the code on sign-in for 30 days from that moment. Signing in again doesn't extend it; after 30 days it asks once more. Three things still ask for a code in a remembered browser:
 
 - showing an [access key](/developers/authentication) or a webhook secret again;
 - admin pages;
@@ -40,7 +40,7 @@ Ticked, that phone or browser skips the code on sign-in for seven days from that
 
 A remembered browser can **Allow** an assistant on the [consent page](/developers/assistants#the-page-that-asks-you) without a code, because an assistant can only read.
 
-**Security → Remembered phones and browsers** lists each one with the day it stops being remembered. **Forget** ends one; **Forget all** ends every one. Signing out on a remembered phone or browser forgets it too.
+**Security → Remembered phones and browsers** lists each one with the day it stops being remembered. **Forget** ends one; **Forget all** ends every one. Signing out in a remembered browser forgets it too.
 
 ## Recovery codes {#recovery-codes}
 

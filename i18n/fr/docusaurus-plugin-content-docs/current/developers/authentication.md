@@ -73,7 +73,7 @@ Vous pouvez revoir une clé avec **Réafficher**, mais seulement dans les 10 min
 
 Avec la [connexion en deux étapes](/developers/two-step-sign-in) activée, cette nouvelle connexion doit comprendre un code de votre appli d’authentification. Deux choses ne permettent jamais d’afficher une clé, et c’est voulu :
 
-- **Un téléphone ou un navigateur mémorisé.** Il dispense du code pour les connexions ordinaires, pas pour afficher un secret.
+- **Un navigateur mémorisé.** Il dispense du code pour les connexions ordinaires, pas pour afficher un secret.
 - **Un code de récupération.** Il vous fait entrer dans votre compte pour configurer un nouveau téléphone. Il n’affiche ni les clés ni les secrets des webhooks.
 
 Cette règle existe parce qu’une session récupérée par quelqu’un d’autre sur un ordinateur partagé ne doit pas suffire pour lire toutes vos clés.
