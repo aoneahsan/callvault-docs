@@ -227,7 +227,7 @@ Every version is in the changelog , and CallVault updates carries the longer rel
 
 Last updated: 21 December 2026. Built by Ahsan Mahmood and published by Zaions . No third-party ads in CallVault. It counts usage with analytics services, and they never receive recordings, notes, numbers or names.
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -787,7 +787,7 @@ What it does CallVault ACR Phone Records phone calls on Android Yes Partly ( sou
 
 Next comparison: CallVault or BCR
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -823,7 +823,7 @@ What it does CallVault Automatic Call Recorder Pro Records phone calls on Androi
 
 Next comparison: CallVault or Talker ACR
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -865,7 +865,7 @@ What it does CallVault BCR Records phone calls on Android Yes Yes ( source ) Sta
 
 Next comparison: CallVault or Phone by Google
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -903,7 +903,7 @@ What it does CallVault Boldbeast Call Recorder Records phone calls on Android Ye
 
 Next comparison: CallVault or Automatic Call Recorder Pro
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -939,7 +939,7 @@ What it does CallVault Call Recorder Automatic Records phone calls on Android Ye
 
 Next comparison: CallVault or Cube ACR
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -977,7 +977,7 @@ What it does CallVault CallApp Records phone calls on Android Yes Yes ( source )
 
 Next comparison: CallVault or Call Recorder Automatic
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1017,7 +1017,7 @@ What it does CallVault Cube ACR Records phone calls on Android Yes Yes ( source 
 
 Next comparison: CallVault or ACR Phone
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1055,7 +1055,7 @@ What it does CallVault Phone by Google Records phone calls on Android Yes Partly
 
 Next comparison: CallVault or Truecaller
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1091,7 +1091,7 @@ What it does CallVault Talker ACR Records phone calls on Android Yes Yes ( sourc
 
 Next comparison: CallVault or TapeACall
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1129,7 +1129,7 @@ What it does CallVault TapeACall Records phone calls on Android Yes Yes ( source
 
 Next comparison: CallVault or CallApp
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1167,7 +1167,7 @@ What it does CallVault Truecaller Records phone calls on Android Yes Partly ( so
 
 Next comparison: CallVault or Boldbeast Call Recorder
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Jan 1, 2027 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1753,11 +1753,9 @@ After you sign in with Google, CallVault asks for the six-digit code from your a
 
 In the web library there is a box under the code: Remember this browser for 30 days . It's unticked every time. Leave it unticked on a shared device.
 
-Ticked, that browser skips the code on sign-in for 30 days from that moment. Signing in again doesn't extend it; after 30 days it asks once more. Three things still ask for a code in a remembered browser:
+Ticked, that browser skips the code on sign-in for 30 days from that moment. Signing in again doesn't extend it; after 30 days it asks once more. Two things still ask for a code in a remembered browser:
 
 - showing an access key or a webhook secret again;
-
-- admin pages;
 
 - turning two-step off or making new recovery codes.
 
@@ -1797,7 +1795,7 @@ Team accounts can't turn it off: admin pages stay locked until two-step is on.
 
 Security → Recent sign-ins lists where your account signed in and how: Google, Google and a code, or Google and a recovery code. Sign out everywhere else ends every other session and keeps this one.
 Edit this page
-Last updated on Dec 31, 2026 by Ahsan Mahmood
+Last updated on Jan 1, 2027 by Ahsan Mahmood
 
 ---
 
