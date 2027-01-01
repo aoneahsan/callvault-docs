@@ -785,6 +785,7 @@ Move if these matter more:
 
 What it does CallVault ACR Phone Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or BCR
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -820,6 +821,7 @@ Move if these matter more:
 
 What it does CallVault Automatic Call Recorder Pro Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or Talker ACR
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -861,6 +863,7 @@ Move if these matter more:
 
 What it does CallVault BCR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes No ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Yes ( source )
 
+Next comparison: CallVault or Phone by Google
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -898,6 +901,7 @@ Move if these matter more:
 
 What it does CallVault Boldbeast Call Recorder Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Partly ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Partly ( source ) Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Partly ( source ) Installs from Google Play No Not stated on their site Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Yes ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or Automatic Call Recorder Pro
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -933,6 +937,7 @@ Move if these matter more:
 
 What it does CallVault Call Recorder Automatic Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or Cube ACR
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -970,6 +975,7 @@ Move if these matter more:
 
 What it does CallVault CallApp Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or Call Recorder Automatic
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -1009,6 +1015,7 @@ Move if these matter more:
 
 What it does CallVault Cube ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Partly ( source ) Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or ACR Phone
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -1046,6 +1053,7 @@ Move if these matter more:
 
 What it does CallVault Phone by Google Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Partly ( source ) Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Yes ( source ) Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes No ( source ) Plays recordings in a web library Yes No ( source ) Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
+Next comparison: CallVault or Truecaller
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -1081,6 +1089,7 @@ Move if these matter more:
 
 What it does CallVault Talker ACR Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Yes ( source ) Records WhatsApp and other internet calls No Yes ( source ) The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Partly ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Not stated on their site No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or TapeACall
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -1118,6 +1127,7 @@ Move if these matter more:
 
 What it does CallVault TapeACall Records phone calls on Android Yes Yes ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Yes ( source ) Copies recordings off the phone Yes Yes ( source ) Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes Not stated on their site Open source No Not stated on their site
 
+Next comparison: CallVault or CallApp
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -1155,6 +1165,7 @@ Move if these matter more:
 
 What it does CallVault Truecaller Records phone calls on Android Yes Partly ( source ) Starts recording by itself Yes Not stated on their site Records WhatsApp and other internet calls No Not stated on their site The other person is clear without the speaker Partly Not stated on their site Announces the recording on the call No Not stated on their site Works without rooting the phone Yes Not stated on their site Installs from Google Play No Yes ( source ) Says recordings stay on the phone Yes Not stated on their site Copies recordings off the phone Yes Not stated on their site Plays recordings in a web library Yes Not stated on their site Imports recordings other apps made Yes Not stated on their site Writes a transcript of the call No Yes ( source ) No third-party ads Yes No ( source ) Open source No Not stated on their site
 
+Next comparison: CallVault or Boldbeast Call Recorder
 Edit this page
 Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -1681,7 +1692,7 @@ Turn off ends a key at once. The next request with it is refused with invalid_to
 
 Your plan sets how many keys you can have at once: 5 on Free, 25 on Pro, 50 on Family. At the limit, Make an access key tells you so; turn one off to make another. Requests from every key share your plan's daily allowance, described on the overview .
 Edit this page
-Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 31, 2026 by Ahsan Mahmood
 
 ---
 
@@ -1786,7 +1797,7 @@ Team accounts can't turn it off: admin pages stay locked until two-step is on.
 
 Security → Recent sign-ins lists where your account signed in and how: Google, Google and a code, or Google and a recovery code. Sign out everywhere else ends every other session and keeps this one.
 Edit this page
-Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 31, 2026 by Ahsan Mahmood
 
 ---
 
@@ -2074,7 +2085,7 @@ Last updated on Dec 26, 2026 by Ahsan Mahmood (aoneahsan)
 
 Source: https://callvault-docs.aoneahsan.com/ecosystem/
 
-This documentation covers CallVault, one of 25 products Ahsan Mahmood builds and publishes under Zaions. Below are the other 24, each described by the problem it starts from. They are separate apps with their own accounts; none of them can read your CallVault recordings.
+This documentation covers CallVault, one of 26 products Ahsan Mahmood builds and publishes under Zaions. Below are the other 25, each described by the problem it starts from. They are separate apps with their own accounts; none of them can read your CallVault recordings.
 
 -
 
@@ -2220,7 +2231,13 @@ When one message has to reach many Pakistani numbers, it sends from your own And
 
 When an app stores data in several places, one API covers localStorage, IndexedDB, cookies and native storage. npm Visit Strata Storage (opens in a new tab) Details about Strata Storage
 
-Built by Ahsan Mahmood and published by Zaions . Last updated 25 December 2026.
+-
+
+## LearnQuest
+
+When a hard question stops a child, a hint appears and the answer stays theirs to find. Web Visit LearnQuest (opens in a new tab) Details about LearnQuest
+
+Built by Ahsan Mahmood and published by Zaions . Last updated 1 January 2027.
 
 ---
 
@@ -2389,6 +2406,27 @@ A missing escalation. Until it is recorded, the release stays blocked.
 
 As a second version. The first remains on file as it was released. Reports go out as frozen copies with an end date, and you can withdraw one.
 Runs on: Web and Android. Checked against its own pages on 22 December 2026. All products from Zaions Next: Video Controls Plus
+
+---
+
+# LearnQuest: what the child sees and what you see
+
+Source: https://callvault-docs.aoneahsan.com/ecosystem/learnquest/
+
+A child and a parent open LearnQuest for different reasons. Here is which part is whose. Visit LearnQuest (opens in a new tab) Read its documentation (opens in a new tab)
+
+## What does the child get?
+
+Short quests, made for ages 1 to 15. When one is hard, a hint comes up and the answer stays theirs to find.
+
+## What does the parent get?
+
+A journal, every week, of what each child practised.
+
+## What does a class need?
+
+One code. Students join with it, without an email address. They can send each other stamps, but not typed messages.
+Runs on: Web. Checked against its own pages on 1 January 2027. All products from Zaions Next: Rent Party
 
 ---
 
@@ -2598,7 +2636,7 @@ Into the Keychain on iOS. On Android they are encrypted with a key from the Keys
 ## What comes along with it?
 
 No other packages. It runs on the web, iOS and Android.
-Runs on: npm. Checked against its own pages on 24 December 2026. All products from Zaions Next: Rent Party
+Runs on: npm. Checked against its own pages on 24 December 2026. All products from Zaions Next: LearnQuest
 
 ---
 
@@ -2606,7 +2644,7 @@ Runs on: npm. Checked against its own pages on 24 December 2026. All products fr
 
 Source: https://callvault-docs.aoneahsan.com/ecosystem/tilawah/
 
-Tilawah has two halves, and it is easier to begin when you know which one you want. Visit Tilawah (opens in a new tab)
+Tilawah has two halves, and it is easier to begin when you know which one you want. Visit Tilawah (opens in a new tab) Read its documentation (opens in a new tab)
 
 ## What can you do on your own?
 
@@ -2619,7 +2657,7 @@ When you want someone to hear you recite. You book a session for one, and the ti
 ## How does a child join?
 
 Through a parent, who looks after the profile.
-Runs on: Web. Checked against its own pages on 22 December 2026. All products from Zaions Next: macleanup
+Runs on: Web. Checked against its own pages on 31 December 2026. All products from Zaions Next: macleanup
 
 ---
 
