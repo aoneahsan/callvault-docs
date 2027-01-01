@@ -4,9 +4,9 @@
  "checklist": "1.0.0",
  "runs": {
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 3 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: PASS (0 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 500,
-   "of": 880,
+   "of": 890,
    "results": [
     {
      "id": "SEO-01",
@@ -83,8 +83,8 @@
     {
      "id": "SEO-13",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-14",
@@ -203,14 +203,14 @@
     {
      "id": "SEO-33",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-34",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-35",
@@ -245,15 +245,8 @@
     {
      "id": "BL-02",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://callvault-docs.aoneahsan.com/ecosystem/",
-       "measured": "lacks LearnQuest",
-       "expected": "every product"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "BL-03",
