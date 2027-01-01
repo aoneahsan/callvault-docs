@@ -47,3 +47,5 @@ topics: [المقارنة, الانتقال]
 | يكتب نص المكالمة | لا | غير مذكور في موقعه |
 | لا إعلانات من جهات خارجية | نعم | نعم (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | مفتوح المصدر | لا | غير مذكور في موقعه |
+
+[المقارنة التالية: ⁨CallVault⁩ أم ⁨Automatic Call Recorder Pro⁩](/compare/automatic-call-recorder-pro)

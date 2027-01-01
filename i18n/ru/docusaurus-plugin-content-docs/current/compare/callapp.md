@@ -46,3 +46,5 @@ topics: [сравнение, переход]
 | Делает текстовую расшифровку звонка | Нет | Не указано на их сайте |
 | Без сторонней рекламы | Да | Нет (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Открытый исходный код | Нет | Не указано на их сайте |
+
+[Следующее сравнение: CallVault или Call Recorder Automatic](/compare/call-recorder-automatic)

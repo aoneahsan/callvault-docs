@@ -734,6 +734,9 @@
   "ecosystem.line.strata-storage": {
     "message": "Когда приложение хранит данные в нескольких местах, один API охватывает localStorage, IndexedDB, cookie и нативное хранилище."
   },
+  "ecosystem.line.learnquest": {
+    "message": "Когда трудный вопрос останавливает ребёнка, появляется подсказка, а ответ остаётся найти ему самому."
+  },
   "ecosystem.runsOn.Web and Android": {
     "message": "Веб и Android"
   },

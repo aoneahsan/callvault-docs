@@ -232,7 +232,7 @@ Sim, se ele salva os arquivos em uma pasta do celular. O CallVault importa do gr
 
 ### Quais páginas são para administradores? {#which-pages-are-for-administrators}
 
-O guia de administração trata do painel, do gerenciamento de usuários, das funções e de como os planos e as versões para Android são publicados. O responsável por um Family só precisa da página de planos e Family.
+O [guia de administração](/admin-guide) trata do painel, do gerenciamento de usuários, das funções e de como os planos e as versões para Android são publicados. O responsável por um Family só precisa da página de planos e Family.
 
 ### Existe uma API do CallVault? {#is-there-an-api-for-callvault}
 

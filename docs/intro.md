@@ -232,7 +232,7 @@ Yes, if it saves files to a folder on the phone. CallVault imports from a phone 
 
 ### Which pages are for administrators? {#which-pages-are-for-administrators}
 
-The admin guide covers the dashboard, user management, roles, and how plans and Android releases are published. A Family owner needs only the plans and Family page.
+The [admin guide](/admin-guide) covers the dashboard, user management, roles, and how plans and Android releases are published. A Family owner needs only the plans and Family page.
 
 ### Is there an API for CallVault? {#is-there-an-api-for-callvault}
 

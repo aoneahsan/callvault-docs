@@ -46,3 +46,5 @@ Move if these matter more:
 | Writes a transcript of the call | No | Not stated on their site |
 | No third-party ads | Yes | Yes (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |
+
+[Next comparison: CallVault or Automatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

@@ -48,3 +48,5 @@ Basic Call Recorder 是一款开源录音应用，适用于已 root 或刷了第
 | 生成通话的文字记录 | 否 | 其网站未说明 |
 | 无第三方广告 | 是 | 其网站未说明 |
 | 开源 | 否 | 是（<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+
+[下一篇对比：CallVault 与 Phone by Google](/compare/phone-by-google)

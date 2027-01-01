@@ -46,3 +46,5 @@ Migre se estes pontos importarem mais para você:
 | Escreve uma transcrição da chamada | Não | Não informado no site deles |
 | Sem anúncios de terceiros | Sim | Sim (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Código aberto | Não | Não informado no site deles |
+
+[Próxima comparação: CallVault ou Automatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

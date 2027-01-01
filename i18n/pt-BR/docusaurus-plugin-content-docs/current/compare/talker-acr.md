@@ -45,3 +45,5 @@ Migre se estes pontos importarem mais para você:
 | Escreve uma transcrição da chamada | Não | Não informado no site deles |
 | Sem anúncios de terceiros | Sim | Não (<a href="https://play.google.com/store/apps/details?id=com.talker.acr&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Código aberto | Não | Não informado no site deles |
+
+[Próxima comparação: CallVault ou TapeACall](/compare/tapeacall)

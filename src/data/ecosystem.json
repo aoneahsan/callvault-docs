@@ -1,7 +1,7 @@
 {
   "source": "projects-finalization-record/ecosystem/products.json, rows with showcase: true, minus CallVault",
-  "sourceCommit": "61dd55661c2896b8102856f9e1c295bd9be8ef93",
-  "vendoredOn": "2026-12-25",
+  "sourceCommit": "b516cbf97cd0ab76a6b17bb430f4f0a01253c185",
+  "vendoredOn": "2027-01-01",
   "angle": "The problem each product starts from. Every line is built from the roster's own sourced facts; nothing is added.",
   "products": [
     {
@@ -175,12 +175,12 @@
       "id": "tilawah",
       "name": "Tilawah",
       "url": "https://tilawah.aoneahsan.com",
-      "docs": null,
+      "docs": "https://tilawah-docs.aoneahsan.com",
       "home": true,
       "line": "When learning Quran recitation, recorded Tajweed and Tafseer lessons sit beside live one-on-one sessions.",
       "runsOn": "Web",
       "category": "EducationalApplication",
-      "checked": "2026-12-22"
+      "checked": "2026-12-31"
     },
     {
       "id": "macleanup",
@@ -270,6 +270,17 @@
       "runsOn": "npm",
       "category": "DeveloperApplication",
       "checked": "2026-12-24"
+    },
+    {
+      "id": "learnquest",
+      "name": "LearnQuest",
+      "url": "https://learnqai.aoneahsan.com",
+      "docs": "https://learnqai-docs.aoneahsan.com",
+      "home": false,
+      "line": "When a hard question stops a child, a hint appears and the answer stays theirs to find.",
+      "runsOn": "Web",
+      "category": "EducationalApplication",
+      "checked": "2027-01-01"
     }
   ]
 }

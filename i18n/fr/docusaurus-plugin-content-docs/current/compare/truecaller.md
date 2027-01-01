@@ -46,3 +46,5 @@ Changez si ceci compte davantage :
 | Rédige une transcription de l’appel | Non | Oui (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Aucune publicité de tiers | Oui | Non (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | Non | Non précisé sur son site |
+
+[Comparaison suivante : CallVault ou Boldbeast Call Recorder](/compare/boldbeast)

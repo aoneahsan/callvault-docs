@@ -46,3 +46,5 @@ topics: [موازنہ, منتقلی]
 | کال کی گفتگو تحریر میں لاتا ہے | نہیں | ان کی سائٹ پر درج نہیں |
 | کسی اور کمپنی کے اشتہار نہیں | ہاں | نہیں (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
 | اوپن سورس | نہیں | ان کی سائٹ پر درج نہیں |
+
+[اگلا موازنہ: CallVault یا Call Recorder Automatic](/compare/call-recorder-automatic)

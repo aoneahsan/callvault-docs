@@ -46,3 +46,5 @@ Move if these matter more:
 | Writes a transcript of the call | No | Not stated on their site |
 | No third-party ads | Yes | Not stated on their site |
 | Open source | No | Not stated on their site |
+
+[Next comparison: CallVault or Truecaller](/compare/truecaller)

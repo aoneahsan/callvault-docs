@@ -734,6 +734,9 @@
   "ecosystem.line.strata-storage": {
     "message": "Cuando una app guarda datos en varios lugares, una sola API cubre localStorage, IndexedDB, cookies y el almacenamiento nativo."
   },
+  "ecosystem.line.learnquest": {
+    "message": "Cuando una pregunta difícil frena a un niño, aparece una pista y la respuesta queda para que la encuentre."
+  },
   "ecosystem.runsOn.Web and Android": {
     "message": "Web y Android"
   },

@@ -46,3 +46,5 @@ Cámbiate si esto te importa más:
 | Escribe una transcripción de la llamada | No | Sí (<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fuente</a>) |
 | Sin anuncios de terceros | Sí | Su sitio no lo indica |
 | Código abierto | No | Su sitio no lo indica |
+
+[Siguiente comparación: CallVault o CallApp](/compare/callapp)

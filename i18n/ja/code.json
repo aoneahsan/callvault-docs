@@ -734,6 +734,9 @@
   "ecosystem.line.strata-storage": {
     "message": "アプリがデータをあちこちに保存するとき、1つのAPIでlocalStorage、IndexedDB、Cookie、ネイティブの保存領域を扱えます。"
   },
+  "ecosystem.line.learnquest": {
+    "message": "難しい問題で子どもの手が止まると、ヒントが出ます。答えを見つけるのは子ども自身です。"
+  },
   "ecosystem.runsOn.Web and Android": {
     "message": "ウェブとAndroid"
   },

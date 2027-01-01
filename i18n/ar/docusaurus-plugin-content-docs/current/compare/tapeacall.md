@@ -46,3 +46,5 @@ topics: [المقارنة, الانتقال]
 | يكتب نص المكالمة | لا | نعم (<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | لا إعلانات من جهات خارجية | نعم | غير مذكور في موقعه |
 | مفتوح المصدر | لا | غير مذكور في موقعه |
+
+[المقارنة التالية: ⁨CallVault⁩ أم ⁨CallApp⁩](/compare/callapp)

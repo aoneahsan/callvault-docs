@@ -232,7 +232,7 @@ Sí, si guarda los archivos en una carpeta del teléfono. CallVault importa desd
 
 ### ¿Qué páginas son para administradores? {#which-pages-are-for-administrators}
 
-La guía de administración cubre el panel, la gestión de usuarios, los roles y cómo se publican los planes y las versiones de Android. Al titular de un grupo con Family le basta la página de planes y Family.
+La [guía de administración](/admin-guide) cubre el panel, la gestión de usuarios, los roles y cómo se publican los planes y las versiones de Android. Al titular de un grupo con Family le basta la página de planes y Family.
 
 ### ¿CallVault tiene una API? {#is-there-an-api-for-callvault}
 

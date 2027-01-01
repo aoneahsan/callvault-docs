@@ -46,3 +46,5 @@ topics: [сравнение, переход]
 | Делает текстовую расшифровку звонка | Нет | Да (<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Без сторонней рекламы | Да | Не указано на их сайте |
 | Открытый исходный код | Нет | Не указано на их сайте |
+
+[Следующее сравнение: CallVault или CallApp](/compare/callapp)

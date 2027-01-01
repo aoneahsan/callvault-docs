@@ -48,3 +48,5 @@ Basic Call Recorder: روٹ شدہ فونز یا کسٹم فرم ویئر کے �
 | کال کی گفتگو تحریر میں لاتا ہے | نہیں | ان کی سائٹ پر درج نہیں |
 | کسی اور کمپنی کے اشتہار نہیں | ہاں | ان کی سائٹ پر درج نہیں |
 | اوپن سورس | نہیں | ہاں (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
+
+[اگلا موازنہ: CallVault یا Phone by Google](/compare/phone-by-google)

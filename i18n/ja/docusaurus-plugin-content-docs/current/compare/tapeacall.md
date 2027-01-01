@@ -46,3 +46,5 @@ Mosaic Srlの、サブスクリプション制の通話録音アプリ。文字�
 | 通話を文字に起こす | いいえ | はい（<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | 第三者の広告なし | はい | 公式サイトに記載なし |
 | オープンソース | いいえ | 公式サイトに記載なし |
+
+[次の比較: CallVaultとCallApp](/compare/callapp)

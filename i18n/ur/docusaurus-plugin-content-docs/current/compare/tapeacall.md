@@ -46,3 +46,5 @@ Mosaic Srl کا سبسکرپشن والا کال ریکارڈر، تحریری �
 | کال کی گفتگو تحریر میں لاتا ہے | نہیں | ہاں (<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
 | کسی اور کمپنی کے اشتہار نہیں | ہاں | ان کی سائٹ پر درج نہیں |
 | اوپن سورس | نہیں | ان کی سائٹ پر درج نہیں |
+
+[اگلا موازنہ: CallVault یا CallApp](/compare/callapp)

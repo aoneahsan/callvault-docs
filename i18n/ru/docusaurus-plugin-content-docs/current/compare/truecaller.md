@@ -46,3 +46,5 @@ topics: [сравнение, переход]
 | Делает текстовую расшифровку звонка | Нет | Да (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Без сторонней рекламы | Да | Нет (<a href="https://play.google.com/store/apps/details?id=com.truecaller&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Открытый исходный код | Нет | Не указано на их сайте |
+
+[Следующее сравнение: CallVault или Boldbeast Call Recorder](/compare/boldbeast)

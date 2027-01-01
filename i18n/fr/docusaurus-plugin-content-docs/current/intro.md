@@ -232,7 +232,7 @@ Oui, s’il range ses fichiers dans un dossier du téléphone. CallVault importe
 
 ### Quelles pages s’adressent aux administrateurs ? {#which-pages-are-for-administrators}
 
-Le guide de l’administrateur couvre le tableau de bord, la gestion des utilisateurs, les rôles et la façon dont les formules et les versions Android sont publiées. Un propriétaire de foyer Family n’a besoin que de la page sur les formules et Family.
+Le [guide de l’administrateur](/admin-guide) couvre le tableau de bord, la gestion des utilisateurs, les rôles et la façon dont les formules et les versions Android sont publiées. Un propriétaire de foyer Family n’a besoin que de la page sur les formules et Family.
 
 ### CallVault a-t-il une API ? {#is-there-an-api-for-callvault}
 

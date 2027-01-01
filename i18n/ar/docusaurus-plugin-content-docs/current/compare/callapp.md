@@ -46,3 +46,5 @@ topics: [المقارنة, الانتقال]
 | يكتب نص المكالمة | لا | غير مذكور في موقعه |
 | لا إعلانات من جهات خارجية | نعم | لا (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
 | مفتوح المصدر | لا | غير مذكور في موقعه |
+
+[المقارنة التالية: ⁨CallVault⁩ أم ⁨Call Recorder Automatic⁩](/compare/call-recorder-automatic)

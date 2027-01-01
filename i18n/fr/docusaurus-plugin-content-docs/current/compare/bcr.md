@@ -48,3 +48,5 @@ Changez si ceci compte davantage :
 | Rédige une transcription de l’appel | Non | Non précisé sur son site |
 | Aucune publicité de tiers | Oui | Non précisé sur son site |
 | Open source | Non | Oui (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
+
+[Comparaison suivante : CallVault ou Phone by Google](/compare/phone-by-google)

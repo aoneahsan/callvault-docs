@@ -46,3 +46,5 @@ topics: [موازنہ, منتقلی]
 | کال کی گفتگو تحریر میں لاتا ہے | نہیں | ان کی سائٹ پر درج نہیں |
 | کسی اور کمپنی کے اشتہار نہیں | ہاں | ہاں (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
 | اوپن سورس | نہیں | ان کی سائٹ پر درج نہیں |
+
+[اگلا موازنہ: CallVault یا Automatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

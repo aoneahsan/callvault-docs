@@ -46,3 +46,5 @@ topics: [比較, 乗り換え]
 | 通話を文字に起こす | いいえ | 公式サイトに記載なし |
 | 第三者の広告なし | はい | はい（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | オープンソース | いいえ | 公式サイトに記載なし |
+
+[次の比較: CallVaultとAutomatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

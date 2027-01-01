@@ -46,3 +46,5 @@ Cámbiate si esto te importa más:
 | Escribe una transcripción de la llamada | No | Su sitio no lo indica |
 | Sin anuncios de terceros | Sí | No (<a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fuente</a>) |
 | Código abierto | No | Su sitio no lo indica |
+
+[Siguiente comparación: CallVault o Cube ACR](/compare/cube-acr)

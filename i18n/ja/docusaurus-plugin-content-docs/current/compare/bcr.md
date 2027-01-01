@@ -48,3 +48,5 @@ Basic Call Recorder。root化したスマートフォンやカスタムファー
 | 通話を文字に起こす | いいえ | 公式サイトに記載なし |
 | 第三者の広告なし | はい | 公式サイトに記載なし |
 | オープンソース | いいえ | はい（<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+
+[次の比較: CallVaultとPhone by Google](/compare/phone-by-google)

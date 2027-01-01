@@ -46,3 +46,5 @@ Cámbiate si esto te importa más:
 | Escribe una transcripción de la llamada | No | Su sitio no lo indica |
 | Sin anuncios de terceros | Sí | Su sitio no lo indica |
 | Código abierto | No | Su sitio no lo indica |
+
+[Siguiente comparación: CallVault o Truecaller](/compare/truecaller)

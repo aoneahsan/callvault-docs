@@ -48,3 +48,5 @@ Basic Call Recorder: रूट किए हुए फ़ोन या कस्
 | कॉल की ट्रांसक्रिप्ट लिखता है | नहीं | उनकी साइट पर नहीं बताया गया |
 | किसी और कंपनी के विज्ञापन नहीं | हां | उनकी साइट पर नहीं बताया गया |
 | ओपन सोर्स | नहीं | हां (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">स्रोत</a>) |
+
+[अगली तुलना: CallVault या Phone by Google](/compare/phone-by-google)

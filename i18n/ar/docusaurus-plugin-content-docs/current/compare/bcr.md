@@ -48,3 +48,5 @@ topics: [المقارنة, الانتقال]
 | يكتب نص المكالمة | لا | غير مذكور في موقعه |
 | لا إعلانات من جهات خارجية | نعم | غير مذكور في موقعه |
 | مفتوح المصدر | لا | نعم (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>) |
+
+[المقارنة التالية: ⁨CallVault⁩ أم ⁨Phone by Google⁩](/compare/phone-by-google)

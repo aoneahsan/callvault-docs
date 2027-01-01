@@ -47,3 +47,5 @@ topics: [сравнение, переход]
 | Делает текстовую расшифровку звонка | Нет | Не указано на их сайте |
 | Без сторонней рекламы | Да | Да (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
 | Открытый исходный код | Нет | Не указано на их сайте |
+
+[Следующее сравнение: CallVault или Automatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

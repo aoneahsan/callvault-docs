@@ -46,3 +46,5 @@ Migre se estes pontos importarem mais para você:
 | Escreve uma transcrição da chamada | Não | Sim (<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
 | Sem anúncios de terceiros | Sim | Não informado no site deles |
 | Código aberto | Não | Não informado no site deles |
+
+[Próxima comparação: CallVault ou CallApp](/compare/callapp)

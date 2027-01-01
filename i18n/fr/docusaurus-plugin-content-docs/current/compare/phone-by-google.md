@@ -46,3 +46,5 @@ Changez si ceci compte davantage :
 | Rédige une transcription de l’appel | Non | Non précisé sur son site |
 | Aucune publicité de tiers | Oui | Non précisé sur son site |
 | Open source | Non | Non précisé sur son site |
+
+[Comparaison suivante : CallVault ou Truecaller](/compare/truecaller)

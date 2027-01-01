@@ -47,3 +47,5 @@ Cube Apps Ltd. का कॉल रिकॉर्डर, जो WhatsApp जै
 | कॉल की ट्रांसक्रिप्ट लिखता है | नहीं | उनकी साइट पर नहीं बताया गया |
 | किसी और कंपनी के विज्ञापन नहीं | हां | नहीं (<a href="https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">स्रोत</a>) |
 | ओपन सोर्स | नहीं | उनकी साइट पर नहीं बताया गया |
+
+[अगली तुलना: CallVault या ACR Phone](/compare/acr-phone)

@@ -46,3 +46,5 @@ Move if these matter more:
 | Writes a transcript of the call | No | Yes (<a href="https://play.google.com/store/apps/details?id=com.tapeacall.com&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | No third-party ads | Yes | Not stated on their site |
 | Open source | No | Not stated on their site |
+
+[Next comparison: CallVault or CallApp](/compare/callapp)

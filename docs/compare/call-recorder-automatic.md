@@ -45,3 +45,5 @@ Move if these matter more:
 | Writes a transcript of the call | No | Not stated on their site |
 | No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |
+
+[Next comparison: CallVault or Cube ACR](/compare/cube-acr)

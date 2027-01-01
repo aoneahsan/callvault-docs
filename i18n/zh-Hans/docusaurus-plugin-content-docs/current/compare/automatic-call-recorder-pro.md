@@ -45,3 +45,5 @@ SMSROBOT LTD 推出的通话录音应用，其 Google Play 页面显示上次更
 | 生成通话的文字记录 | 否 | 其网站未说明 |
 | 无第三方广告 | 是 | 否（<a href="https://play.google.com/store/apps/details?id=com.smsrobot.callu&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 开源 | 否 | 其网站未说明 |
+
+[下一篇对比：CallVault 与 Talker ACR](/compare/talker-acr)

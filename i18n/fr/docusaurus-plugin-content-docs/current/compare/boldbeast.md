@@ -47,3 +47,5 @@ Changez si ceci compte davantage :
 | Rédige une transcription de l’appel | Non | Non précisé sur son site |
 | Aucune publicité de tiers | Oui | Oui (<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | Non | Non précisé sur son site |
+
+[Comparaison suivante : CallVault ou Automatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

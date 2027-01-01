@@ -46,3 +46,5 @@ Move if these matter more:
 | Writes a transcript of the call | No | Not stated on their site |
 | No third-party ads | Yes | No (<a href="https://play.google.com/store/apps/details?id=com.callapp.contacts&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">source</a>) |
 | Open source | No | Not stated on their site |
+
+[Next comparison: CallVault or Call Recorder Automatic](/compare/call-recorder-automatic)

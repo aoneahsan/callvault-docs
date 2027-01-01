@@ -48,3 +48,5 @@ Basic Call Recorder: приложение для записи с открыты�
 | Делает текстовую расшифровку звонка | Нет | Не указано на их сайте |
 | Без сторонней рекламы | Да | Не указано на их сайте |
 | Открытый исходный код | Нет | Да (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">источник</a>) |
+
+[Следующее сравнение: CallVault или Phone by Google](/compare/phone-by-google)

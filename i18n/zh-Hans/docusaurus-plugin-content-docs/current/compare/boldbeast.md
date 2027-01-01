@@ -46,3 +46,5 @@ topics: [对比, 迁移]
 | 生成通话的文字记录 | 否 | 其网站未说明 |
 | 无第三方广告 | 是 | 是（<a href="https://www.boldbeast.com/android/call_recorder.html" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 开源 | 否 | 其网站未说明 |
+
+[下一篇对比：CallVault 与 Automatic Call Recorder Pro](/compare/automatic-call-recorder-pro)

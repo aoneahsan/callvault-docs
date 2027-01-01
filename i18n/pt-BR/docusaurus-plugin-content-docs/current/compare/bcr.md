@@ -48,3 +48,5 @@ Migre se estes pontos importarem mais para você:
 | Escreve uma transcrição da chamada | Não | Não informado no site deles |
 | Sem anúncios de terceiros | Sim | Não informado no site deles |
 | Código aberto | Não | Sim (<a href="https://github.com/chenxiaolong/BCR" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) |
+
+[Próxima comparação: CallVault ou Phone by Google](/compare/phone-by-google)

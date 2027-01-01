@@ -232,7 +232,7 @@ CallVault 无法承诺在每部手机上都能听清双方，因为普通 Androi
 
 ### 哪些页面是给管理员看的？ {#which-pages-are-for-administrators}
 
-管理员指南讲解管理后台、用户管理、角色，以及套餐和 Android 版本如何发布。Family 所有者只需要看“套餐与 Family”页面。
+[管理员指南](/admin-guide)讲解管理后台、用户管理、角色，以及套餐和 Android 版本如何发布。Family 所有者只需要看“套餐与 Family”页面。
 
 ### CallVault 有 API 吗？ {#is-there-an-api-for-callvault}
 

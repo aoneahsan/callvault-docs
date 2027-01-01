@@ -46,3 +46,5 @@ Migre se estes pontos importarem mais para você:
 | Escreve uma transcrição da chamada | Não | Não informado no site deles |
 | Sem anúncios de terceiros | Sim | Não informado no site deles |
 | Código aberto | Não | Não informado no site deles |
+
+[Próxima comparação: CallVault ou Truecaller](/compare/truecaller)

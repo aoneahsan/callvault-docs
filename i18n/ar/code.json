@@ -734,6 +734,9 @@
   "ecosystem.line.strata-storage": {
     "message": "حين يخزّن التطبيق بياناته في أماكن عدة، تغطي واجهة برمجية واحدة localStorage وIndexedDB وملفات تعريف الارتباط والتخزين الأصلي."
   },
+  "ecosystem.line.learnquest": {
+    "message": "حين يوقف سؤال صعب طفلًا، يظهر تلميح وتبقى الإجابة له كي يجدها."
+  },
   "ecosystem.runsOn.Web and Android": {
     "message": "الويب وAndroid"
   },

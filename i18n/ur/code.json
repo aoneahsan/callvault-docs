@@ -734,6 +734,9 @@
   "ecosystem.line.strata-storage": {
     "message": "جب ایپ کئی جگہ ڈیٹا رکھتی ہو، ایک ہی API میں localStorage، IndexedDB، کوکیز اور نیٹو اسٹوریج سب آ جاتے ہیں۔"
   },
+  "ecosystem.line.learnquest": {
+    "message": "جب کوئی مشکل سوال بچے کو روک دے تو ایک اشارہ آتا ہے، اور جواب ڈھونڈنا بچے کے لیے رہ جاتا ہے۔"
+  },
   "ecosystem.runsOn.Web and Android": {
     "message": "ویب اور Android"
   },

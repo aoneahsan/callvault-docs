@@ -46,3 +46,5 @@ NLL Appsの、標準の電話アプリの代わりに使うアプリ。対応す
 | 通話を文字に起こす | いいえ | 公式サイトに記載なし |
 | 第三者の広告なし | はい | いいえ（<a href="https://play.google.com/store/apps/details?id=com.nll.cb&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | オープンソース | いいえ | 公式サイトに記載なし |
+
+[次の比較: CallVaultとBCR](/compare/bcr)

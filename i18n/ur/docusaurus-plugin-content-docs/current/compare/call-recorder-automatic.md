@@ -45,3 +45,5 @@ Tap AI کا کال ریکارڈر، کالر آئی ڈی اور نظرانداز
 | کال کی گفتگو تحریر میں لاتا ہے | نہیں | ان کی سائٹ پر درج نہیں |
 | کسی اور کمپنی کے اشتہار نہیں | ہاں | نہیں (<a href="https://play.google.com/store/apps/details?id=il.co.smedia.callrecorder.yoni&amp;hl=en_US&amp;gl=US" target="_blank" rel="noopener noreferrer nofollow">ماخذ</a>) |
 | اوپن سورس | نہیں | ان کی سائٹ پر درج نہیں |
+
+[اگلا موازنہ: CallVault یا Cube ACR](/compare/cube-acr)

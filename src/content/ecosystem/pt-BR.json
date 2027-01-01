@@ -454,5 +454,24 @@
         "Nenhum outro pacote. Ele roda na web, no iOS e no Android."
       ]
     ]
+  },
+  "learnquest": {
+    "title": "LearnQuest: o que a criança vê e o que você vê",
+    "description": "Os dois lados do LearnQuest. Crianças recebem missões curtas, dicas e carimbos. Os pais, um diário semanal. A turma, um código, sem e-mail.",
+    "intro": "A criança e os pais abrem o LearnQuest por motivos diferentes. Veja qual parte é de quem.",
+    "sections": [
+      [
+        "O que a criança recebe?",
+        "Missões curtas, feitas para idades de 1 a 15 anos. Quando uma é difícil, aparece uma dica e a resposta fica para ela descobrir."
+      ],
+      [
+        "O que os pais recebem?",
+        "Um diário, toda semana, do que cada criança praticou."
+      ],
+      [
+        "Do que uma turma precisa?",
+        "De um código. Os alunos entram com ele, sem endereço de e-mail. Podem enviar carimbos uns aos outros, mas não mensagens digitadas."
+      ]
+    ]
   }
 }

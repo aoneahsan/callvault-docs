@@ -454,5 +454,24 @@
         "Aucun autre paquet. Il fonctionne sur le web, iOS et Android."
       ]
     ]
+  },
+  "learnquest": {
+    "title": "LearnQuest : ce que voit l’enfant et ce que vous voyez",
+    "description": "Les deux côtés de LearnQuest. Aux enfants, de courtes quêtes, des indices, des tampons. Aux parents, un journal hebdomadaire. À la classe, un code sans e-mail.",
+    "intro": "Un enfant et un parent n’ouvrent pas LearnQuest pour les mêmes raisons. Voici quelle partie est à qui.",
+    "sections": [
+      [
+        "Que reçoit l’enfant ?",
+        "De courtes quêtes, faites pour les 1 à 15 ans. Quand l’une est difficile, un indice apparaît et la réponse lui reste à trouver."
+      ],
+      [
+        "Que reçoit le parent ?",
+        "Un journal, chaque semaine, de ce que chaque enfant a travaillé."
+      ],
+      [
+        "De quoi une classe a-t-elle besoin ?",
+        "D’un code. Les élèves entrent avec lui, sans adresse e-mail. Ils peuvent s’envoyer des tampons, mais pas de messages écrits."
+      ]
+    ]
   }
 }

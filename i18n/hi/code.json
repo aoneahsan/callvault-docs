@@ -734,6 +734,9 @@
   "ecosystem.line.strata-storage": {
     "message": "जब ऐप कई जगह डेटा रखता हो, एक ही API localStorage, IndexedDB, कुकी और नेटिव स्टोरेज संभालता है।"
   },
+  "ecosystem.line.learnquest": {
+    "message": "जब कोई कठिन सवाल बच्चे को रोक दे, तो एक संकेत आता है और जवाब खोजना बच्चे के लिए बचा रहता है।"
+  },
   "ecosystem.runsOn.Web and Android": {
     "message": "वेब और Android"
   },
