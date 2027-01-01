@@ -32,10 +32,9 @@ Après votre connexion avec Google, CallVault demande le code à six chiffres de
 
 Dans la bibliothèque web, une case se trouve sous le code : **Mémoriser ce navigateur pendant 30 jours**. Elle est décochée à chaque fois. Laissez-la ainsi sur un appareil partagé.
 
-Une fois la case cochée, ce navigateur est dispensé du code à la connexion pendant 30 jours à partir de ce moment. Se connecter de nouveau ne prolonge pas ce délai ; au bout de 30 jours, le code est redemandé. Trois choses demandent quand même un code sur un navigateur mémorisé :
+Une fois la case cochée, ce navigateur est dispensé du code à la connexion pendant 30 jours à partir de ce moment. Se connecter de nouveau ne prolonge pas ce délai ; au bout de 30 jours, le code est redemandé. Deux choses demandent quand même un code sur un navigateur mémorisé :
 
 - réafficher une [clé d’accès](/developers/authentication) ou le secret d’un webhook ;
-- les pages d’administration ;
 - désactiver la connexion en deux étapes ou créer de nouveaux codes de récupération.
 
 Un navigateur mémorisé permet d’**Autoriser** un assistant sur la [page de consentement](/developers/assistants#the-page-that-asks-you) sans code, parce qu’un assistant peut seulement lire.

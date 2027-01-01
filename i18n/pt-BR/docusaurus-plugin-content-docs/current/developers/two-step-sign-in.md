@@ -32,10 +32,9 @@ Depois que você entra com o Google, o CallVault pede o código de seis dígitos
 
 Na biblioteca web há uma caixa abaixo do código: **Lembrar este navegador por 30 dias**. Ela vem desmarcada todas as vezes. Deixe-a desmarcada em um aparelho compartilhado.
 
-Marcada, aquele navegador dispensa o código no login por 30 dias a partir daquele momento. Entrar de novo não estende o prazo; depois de 30 dias, ele volta a pedir. Três coisas ainda pedem um código em um navegador lembrado:
+Marcada, aquele navegador dispensa o código no login por 30 dias a partir daquele momento. Entrar de novo não estende o prazo; depois de 30 dias, ele volta a pedir. Duas coisas ainda pedem um código em um navegador lembrado:
 
 - mostrar de novo uma [chave de acesso](/developers/authentication) ou o segredo de um webhook;
-- as páginas de administração;
 - desativar as duas etapas ou criar novos códigos de recuperação.
 
 Um navegador lembrado pode **Permitir** um assistente na [página de consentimento](/developers/assistants#the-page-that-asks-you) sem código, porque um assistente só pode ler.

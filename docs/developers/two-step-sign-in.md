@@ -32,10 +32,9 @@ After you sign in with Google, CallVault asks for the six-digit code from your a
 
 In the web library there is a box under the code: **Remember this browser for 30 days**. It's unticked every time. Leave it unticked on a shared device.
 
-Ticked, that browser skips the code on sign-in for 30 days from that moment. Signing in again doesn't extend it; after 30 days it asks once more. Three things still ask for a code in a remembered browser:
+Ticked, that browser skips the code on sign-in for 30 days from that moment. Signing in again doesn't extend it; after 30 days it asks once more. Two things still ask for a code in a remembered browser:
 
 - showing an [access key](/developers/authentication) or a webhook secret again;
-- admin pages;
 - turning two-step off or making new recovery codes.
 
 A remembered browser can **Allow** an assistant on the [consent page](/developers/assistants#the-page-that-asks-you) without a code, because an assistant can only read.
